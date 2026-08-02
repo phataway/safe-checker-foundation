@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-03-18T21:42:41.026883",
+  "benchmark_name": "SafeChecker-Bench v2",
+  "dataset_path": "E:\\大四\\毕设\\safe_checker\\workflow\\benchmark\\datasets\\benchmark_data.jsonl",
+  "dataset_size": 1,
+  "split_counts": {
+    "train": 1
+  },
+  "strict_scope_samples": 1,
+  "strict_scope_enabled": true,
+  "model_version": "qwen3-vl-plus",
+  "rulepack_version": "rulepack.sqlite3@1772970277",
+  "prompt_version": "safe_checker_prompt_unversioned",
+  "workflow_commit": "304681c0fc945a46fc35412c98a9362d488c24ed",
+  "latency_p95_sla_ms": 8000,
+  "execution_status_counts": {
+    "full_success": 1,
+    "fallback_success": 0,
+    "failed": 0
+  },
+  "run_dir": "E:\\大四\\毕设\\safe_checker\\workflow\\benchmark\\benchmark_results\\20260318_213920"
+}

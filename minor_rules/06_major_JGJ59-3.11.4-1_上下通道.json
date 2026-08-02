@@ -1,0 +1,34 @@
+{
+  "major_rule_id": "JGJ59-3.11.4-1",
+  "major_rule_name": "上下通道",
+  "source": "JGJ 59-2011 第3.11.4(1)条",
+  "total_count": 2,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-11.2.6-01",
+      "content": "基坑内应设置作业人员上下坡道或爬梯，数量不应少于2个",
+      "source": "JGJ 311-2013 第11.2.6条",
+      "judge_boundary": {
+        "compliant": "基坑内设置不少于2个上下坡道或爬梯",
+        "non_compliant": "基坑内上下通道少于2个",
+        "doubtful": "无法确认通道数量或安全性"
+      },
+      "keywords": ["上下坡道", "爬梯", "2个"],
+      "triggers": ["基坑-触发器7"],
+      "disposal_suggestion": "基坑内设置不少于2个人员上下坡道或爬梯"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.5.1-01",
+      "content": "人工挖孔桩孔内必须设置应急软爬梯供人员上下",
+      "source": "JGJ 311-2013 第6.5.1(1)条",
+      "judge_boundary": {
+        "compliant": "人工挖孔桩孔内已设置应急软爬梯",
+        "non_compliant": "人工挖孔桩孔内未设置应急软爬梯",
+        "doubtful": "爬梯不牢固或不满足要求"
+      },
+      "keywords": ["人工挖孔桩", "应急软爬梯"],
+      "triggers": ["基坑-触发器7"],
+      "disposal_suggestion": "人工挖孔桩孔内设置应急软爬梯供人员上下"
+    }
+  ]
+}

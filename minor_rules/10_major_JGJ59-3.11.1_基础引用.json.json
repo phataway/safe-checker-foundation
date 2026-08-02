@@ -1,0 +1,203 @@
+{
+  "major_rule_id": "JGJ59-3.11.1",
+  "major_rule_name": "基坑工程基础引用规范",
+  "source": "JGJ 59-2011 第3.11.1条",
+  "total_count": 15,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-3.0.2-01",
+      "content": "基坑工程施工前应具备环境调查报告",
+      "source": "JGJ 311-2013 第3.0.2(1)条",
+      "judge_boundary": {
+        "compliant": "已具备基坑环境调查报告",
+        "non_compliant": "未具备基坑环境调查报告",
+        "doubtful": "环境调查报告内容不完整"
+      },
+      "keywords": ["环境调查报告", "施工前"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "基坑工程施工前完成环境调查报告"
+    },
+    {
+      "minor_rule_id": "JGJ311-3.0.2-02",
+      "content": "基坑工程施工前应具备支护及降水设计施工图",
+      "source": "JGJ 311-2013 第3.0.2(2)条",
+      "judge_boundary": {
+        "compliant": "已具备支护及降水设计施工图",
+        "non_compliant": "未具备支护及降水设计施工图",
+        "doubtful": "设计施工图不完整"
+      },
+      "keywords": ["支护设计", "降水设计", "施工图"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "基坑工程施工前完成支护及降水设计施工图"
+    },
+    {
+      "minor_rule_id": "JGJ311-3.0.3-01",
+      "content": "基坑工程设计施工图必须通过专家评审",
+      "source": "JGJ 311-2013 第3.0.3条",
+      "judge_boundary": {
+        "compliant": "基坑工程设计施工图已通过专家评审",
+        "non_compliant": "基坑工程设计施工图未通过专家评审",
+        "doubtful": "评审意见不完整"
+      },
+      "keywords": ["专家评审", "设计施工图"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "基坑工程设计施工图通过专家评审"
+    },
+    {
+      "minor_rule_id": "JGJ311-3.0.3-02",
+      "content": "基坑工程施工组织设计必须通过专家论证",
+      "source": "JGJ 311-2013 第3.0.3条",
+      "judge_boundary": {
+        "compliant": "基坑工程施工组织设计已通过专家论证",
+        "non_compliant": "基坑工程施工组织设计未通过专家论证",
+        "doubtful": "论证意见不完整"
+      },
+      "keywords": ["施工组织设计", "专家论证"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "基坑工程施工组织设计通过专家论证"
+    },
+    {
+      "minor_rule_id": "JGJ311-4.2.1-01",
+      "content": "勘查与调查范围应超过基坑开挖边线之外，且不得小于基坑深度的2倍",
+      "source": "JGJ 311-2013 第4.2.1(1)条",
+      "judge_boundary": {
+        "compliant": "勘查与调查范围≥基坑深度2倍",
+        "non_compliant": "勘查与调查范围<基坑深度2倍",
+        "doubtful": "无法确认勘查范围"
+      },
+      "keywords": ["勘查范围", "调查范围", "2倍"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "勘查与调查范围超过基坑开挖边线之外，不小于基坑深度的2倍"
+    },
+    {
+      "minor_rule_id": "JGJ311-4.2.1-02",
+      "content": "应查明既有建（构）筑物的基础形式、埋深、沉降变形等情况",
+      "source": "JGJ 311-2013 第4.2.1(2)条",
+      "judge_boundary": {
+        "compliant": "已查明既有建（构）筑物的基础形式和埋深等",
+        "non_compliant": "未查明既有建（构）筑物的基础形式和埋深等",
+        "doubtful": "调查资料不完整"
+      },
+      "keywords": ["既有建（构）筑物", "基础形式", "埋深", "沉降变形"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "查明既有建（构）筑物的基础形式、埋深、沉降变形等情况"
+    },
+    {
+      "minor_rule_id": "JGJ311-4.2.1-03",
+      "content": "应查明各类地下管线的类型、材质、分布、使用情况",
+      "source": "JGJ 311-2013 第4.2.1(3)条",
+      "judge_boundary": {
+        "compliant": "已查明地下管线的类型、材质、分布和使用情况",
+        "non_compliant": "未查明地下管线的类型、材质、分布和使用情况",
+        "doubtful": "管线调查资料不完整"
+      },
+      "keywords": ["地下管线", "类型", "材质", "分布"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "查明各类地下管线的类型、材质、分布和使用情况"
+    },
+    {
+      "minor_rule_id": "JGJ311-4.2.1-04",
+      "content": "应查明地面和地下贮水、输水设施的渗漏情况",
+      "source": "JGJ 311-2013 第4.2.1(3)条",
+      "judge_boundary": {
+        "compliant": "已查明贮水、输水设施渗漏情况",
+        "non_compliant": "未查明贮水、输水设施渗漏情况",
+        "doubtful": "渗漏调查不完整"
+      },
+      "keywords": ["贮水设施", "输水设施", "渗漏"],
+      "triggers": ["基坑-触发器1", "基坑-触发器5"],
+      "disposal_suggestion": "查明地面和地下贮水、输水设施的渗漏情况"
+    },
+    {
+      "minor_rule_id": "JGJ311-4.2.1-05",
+      "content": "应查明旧建（构）物基础、人防工程、洞穴、地裂缝等分布",
+      "source": "JGJ 311-2013 第4.2.1(4)条",
+      "judge_boundary": {
+        "compliant": "已查明旧基础、人防工程、洞穴、地裂缝等分布",
+        "non_compliant": "未查明旧基础、人防工程、洞穴、地裂缝等分布",
+        "doubtful": "调查资料不完整"
+      },
+      "keywords": ["旧建（构）物基础", "人防工程", "洞穴", "地裂缝"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "查明旧建（构）物基础、人防工程、洞穴、地裂缝等空间分布"
+    },
+    {
+      "minor_rule_id": "JGJ311-4.2.1-06",
+      "content": "应查明地表水的汇集和排泄情况",
+      "source": "JGJ 311-2013 第4.2.1(6)条",
+      "judge_boundary": {
+        "compliant": "已查明地表水汇集和排泄情况",
+        "non_compliant": "未查明地表水汇集和排泄情况",
+        "doubtful": "调查资料不完整"
+      },
+      "keywords": ["地表水", "汇集", "排泄"],
+      "triggers": ["基坑-触发器1", "基坑-触发器5"],
+      "disposal_suggestion": "查明地表水的汇集和排泄情况"
+    },
+    {
+      "minor_rule_id": "JGJ311-4.2.1-07",
+      "content": "邻近场地抽降地下水时，应查明降深、影响范围",
+      "source": "JGJ 311-2013 第4.2.1(7)条",
+      "judge_boundary": {
+        "compliant": "已查明邻近场地抽降地下水的影响范围",
+        "non_compliant": "未查明邻近场地抽降地下水的影响范围",
+        "doubtful": "调查资料不完整"
+      },
+      "keywords": ["邻近场地", "抽降地下水", "影响范围"],
+      "triggers": ["基坑-触发器1", "基坑-触发器5"],
+      "disposal_suggestion": "查明邻近场地抽降地下水的降深和影响范围"
+    },
+    {
+      "minor_rule_id": "JGJ311-4.2.1-08",
+      "content": "邻近场地有振动荷载时，应查明其影响范围和程度",
+      "source": "JGJ 311-2013 第4.2.1(8)条",
+      "judge_boundary": {
+        "compliant": "已查明邻近场地振动荷载的影响范围和程度",
+        "non_compliant": "未查明邻近场地振动荷载的影响范围和程度",
+        "doubtful": "调查资料不完整"
+      },
+      "keywords": ["振动荷载", "影响范围"],
+      "triggers": ["基坑-触发器1", "基坑-触发器8"],
+      "disposal_suggestion": "查明邻近场地振动荷载的影响范围和程度"
+    },
+    {
+      "minor_rule_id": "JGJ311-4.3.1-01",
+      "content": "调查报告应包含基坑轮廓线与周围建（构）筑物荷载、基础类型、埋深",
+      "source": "JGJ 311-2013 第4.3.1(2)条",
+      "judge_boundary": {
+        "compliant": "调查报告包含基坑轮廓线、建（构）筑物荷载、基础类型、埋深",
+        "non_compliant": "调查报告缺失关键信息",
+        "doubtful": "调查报告内容不完整"
+      },
+      "keywords": ["基坑轮廓线", "建（构）筑物荷载", "基础类型", "埋深"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "调查报告包含基坑轮廓线及周围建（构）筑物荷载、基础类型、埋深"
+    },
+    {
+      "minor_rule_id": "JGJ311-4.3.1-02",
+      "content": "调查报告应包含相关地下管线的分布现状、渗漏等情况",
+      "source": "JGJ 311-2013 第4.3.1(3)条",
+      "judge_boundary": {
+        "compliant": "调查报告包含地下管线分布现状和渗漏情况",
+        "non_compliant": "调查报告缺少地下管线信息",
+        "doubtful": "调查报告内容不完整"
+      },
+      "keywords": ["地下管线分布", "渗漏情况"],
+      "triggers": ["基坑-触发器1", "基坑-触发器5"],
+      "disposal_suggestion": "调查报告包含地下管线分布现状和渗漏等情况"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.1.6-01",
+      "content": "应根据环境调查结果，在基坑施工前对周边敏感的建筑物及管线采取加固措施",
+      "source": "JGJ 311-2013 第10.1.6条",
+      "judge_boundary": {
+        "compliant": "根据环境调查结果已对敏感建筑物及管线采取加固措施",
+        "non_compliant": "未根据环境调查结果采取加固措施",
+        "doubtful": "加固措施不完整"
+      },
+      "keywords": ["环境调查", "敏感建筑物", "管线加固"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "根据环境调查结果对敏感建筑物及管线采取加固措施"
+    }
+  ]
+}

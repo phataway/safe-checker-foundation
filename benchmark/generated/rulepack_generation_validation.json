@@ -1,0 +1,154 @@
+{
+  "inputs": {
+    "legacy_path": "/Users/sisyphush/Downloads/safe_checker-safe_checker_v3_hzy/RulePack/gb50194_peidianxiang_rulepack_triggers_dump.json",
+    "runtime_path": "/Users/sisyphush/Downloads/safe_checker-safe_checker_v3_hzy/RulePack/generated/gb50194_rulepack_runtime.json",
+    "canonical_path": "/Users/sisyphush/Downloads/safe_checker-safe_checker_v3_hzy/RulePack/generated/gb50194_rulepack_canonical.json",
+    "critic_dir": "/Users/sisyphush/Downloads/safe_checker-safe_checker_v3_hzy/benchmark/critic"
+  },
+  "counts": {
+    "legacy_rules": 48,
+    "runtime_rules": 58,
+    "canonical_rules": 339
+  },
+  "runtime_family_distribution": {
+    "visual_direct": 20,
+    "ledger_only": 18,
+    "system_topology": 10,
+    "visual_structural": 3,
+    "hybrid": 7
+  },
+  "target_clause_summary": {
+    "6.3.13": {
+      "legacy_rule_count": 1,
+      "runtime_rule_count": 1,
+      "legacy_rich_score": 0.0,
+      "runtime_rich_score": 1.0,
+      "runtime_rule_ids": [
+        "GB50194-2-6.3.13"
+      ]
+    },
+    "6.3.16": {
+      "legacy_rule_count": 1,
+      "runtime_rule_count": 1,
+      "legacy_rich_score": 0.0,
+      "runtime_rich_score": 1.0,
+      "runtime_rule_ids": [
+        "GB50194-2-6.3.16"
+      ]
+    },
+    "6.3.3": {
+      "legacy_rule_count": 1,
+      "runtime_rule_count": 1,
+      "legacy_rich_score": 0.0,
+      "runtime_rich_score": 1.0,
+      "runtime_rule_ids": [
+        "GB50194-2-6.3.3"
+      ]
+    },
+    "6.3.4": {
+      "legacy_rule_count": 1,
+      "runtime_rule_count": 1,
+      "legacy_rich_score": 0.0,
+      "runtime_rich_score": 1.0,
+      "runtime_rule_ids": [
+        "GB50194-2-6.3.4"
+      ]
+    },
+    "6.4.7": {
+      "legacy_rule_count": 1,
+      "runtime_rule_count": 1,
+      "legacy_rich_score": 0.0,
+      "runtime_rich_score": 1.0,
+      "runtime_rule_ids": [
+        "GB50194-2-6.4.7@overall_coordination"
+      ]
+    },
+    "6.4.7(1)": {
+      "legacy_rule_count": 0,
+      "runtime_rule_count": 1,
+      "legacy_rich_score": 0.0,
+      "runtime_rich_score": 0.7143,
+      "runtime_rule_ids": [
+        "GB50194-2-6.4.7(1)@terminal_rcd"
+      ]
+    },
+    "6.4.7(2)": {
+      "legacy_rule_count": 0,
+      "runtime_rule_count": 1,
+      "legacy_rich_score": 0.0,
+      "runtime_rich_score": 0.7143,
+      "runtime_rule_ids": [
+        "GB50194-2-6.4.7(2)@distribution_coordination"
+      ]
+    },
+    "6.4.7(3)": {
+      "legacy_rule_count": 0,
+      "runtime_rule_count": 1,
+      "legacy_rich_score": 0.0,
+      "runtime_rich_score": 0.7143,
+      "runtime_rule_ids": [
+        "GB50194-2-6.4.7(3)@main_coordination"
+      ]
+    },
+    "9.2.2(3)": {
+      "legacy_rule_count": 1,
+      "runtime_rule_count": 3,
+      "legacy_rich_score": 0.0,
+      "runtime_rich_score": 0.8571,
+      "runtime_rule_ids": [
+        "GB50194-2-9.2.2(3)@applicability",
+        "GB50194-2-9.2.2(3)@terminal_rcd",
+        "GB50194-2-9.2.2(3)@tool_pe"
+      ]
+    }
+  },
+  "critic_coverage": {
+    "critic_rulepack_count": 32,
+    "runtime_covered_target_clause_count": 9,
+    "critic_rule_counts_for_targets": {
+      "6.3.13": {
+        "EVIDENCE_GAP": 5,
+        "INTERNAL_CONFLICT": 13,
+        "RULE_MISAPPLY": 29,
+        "DUPLICATE_EVIDENCE": 8,
+        "OVER_GENERALIZATION": 7
+      },
+      "6.3.16": {
+        "INTERNAL_CONFLICT": 7,
+        "EVIDENCE_GAP": 12,
+        "OVER_GENERALIZATION": 11,
+        "DUPLICATE_EVIDENCE": 5,
+        "RULE_MISAPPLY": 2,
+        "OTHER": 1
+      },
+      "6.3.3": {
+        "EVIDENCE_GAP": 2,
+        "INTERNAL_CONFLICT": 1,
+        "RULE_MISAPPLY": 2
+      },
+      "6.3.4": {
+        "OVER_GENERALIZATION": 1,
+        "RULE_MISAPPLY": 1
+      },
+      "6.4.7": {
+        "INTERNAL_CONFLICT": 3,
+        "RULE_MISAPPLY": 1,
+        "OVER_GENERALIZATION": 1
+      },
+      "6.4.7(1)": {},
+      "6.4.7(2)": {},
+      "6.4.7(3)": {},
+      "9.2.2(3)": {
+        "RULE_MISAPPLY": 4,
+        "OVER_GENERALIZATION": 1,
+        "EVIDENCE_GAP": 1
+      }
+    }
+  },
+  "high_level_checks": {
+    "target_clauses_all_covered": true,
+    "runtime_rich_score_improved_for_targets": true,
+    "atomic_split_present_for_6_4_7": true,
+    "atomic_split_present_for_9_2_2_3": true
+  }
+}

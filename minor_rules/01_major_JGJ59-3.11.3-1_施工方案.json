@@ -1,0 +1,255 @@
+{
+  "major_rule_id": "JGJ59-3.11.3-1",
+  "major_rule_name": "施工方案",
+  "source": "JGJ 59-2011 第3.11.3(1)条",
+  "total_count": 19,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-3.0.4-01",
+      "content": "基坑施工中发现地质或环境条件与原报告不符时，应暂停施工，经补充勘察或设计修改后方可恢复",
+      "source": "JGJ 311-2013 第3.0.4条",
+      "judge_boundary": {
+        "compliant": "发现地质或环境条件变化时，已暂停施工并完成补充勘察或设计修改",
+        "non_compliant": "发现地质或环境条件变化，未暂停施工或未经补充勘察/设计修改即继续施工",
+        "doubtful": "无法确认是否进行了补充勘察或设计修改"
+      },
+      "keywords": ["地质条件变化", "补充勘察", "设计修改"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "发现地质或环境条件不符时立即暂停施工，通知勘察、设计单位进行补充勘察和设计复核"
+    },
+    {
+      "minor_rule_id": "JGJ311-3.0.5-01",
+      "content": "支护结构未达到设计强度前，严禁在设计预计的滑裂面范围内堆载",
+      "source": "JGJ 311-2013 第3.0.5条",
+      "judge_boundary": {
+        "compliant": "支护结构达到设计强度前，滑裂面范围内无堆载",
+        "non_compliant": "支护结构未达到设计强度，在滑裂面范围内存在堆载",
+        "doubtful": "无法确认滑裂面范围内是否存在堆载"
+      },
+      "keywords": ["支护结构强度", "滑裂面", "堆载"],
+      "triggers": ["基坑-触发器1", "基坑-触发器6"],
+      "disposal_suggestion": "确保支护结构达到设计强度前，滑裂面范围内不得堆载"
+    },
+    {
+      "minor_rule_id": "JGJ311-3.0.5-02",
+      "content": "临时土石方堆放应进行自身稳定性、邻近建筑地基承载力、变形和基坑稳定性验算",
+      "source": "JGJ 311-2013 第3.0.5条",
+      "judge_boundary": {
+        "compliant": "临时土石方堆放已进行稳定性验算，结果满足要求",
+        "non_compliant": "临时土石方堆放未进行验算，或验算结果不满足要求",
+        "doubtful": "无法确认是否进行了验算，或验算资料不完整"
+      },
+      "keywords": ["临时土石方堆放", "稳定性验算", "地基承载力"],
+      "triggers": ["基坑-触发器1", "基坑-触发器6"],
+      "disposal_suggestion": "临时土石方堆放前完成稳定性、地基承载力、变形和基坑稳定性验算"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.1.1-01",
+      "content": "应根据施工、使用与维护过程的危险源分析结果编制基坑工程施工安全专项方案",
+      "source": "JGJ 311-2013 第5.1.1条",
+      "judge_boundary": {
+        "compliant": "已编制基坑工程施工安全专项方案，包含危险源分析",
+        "non_compliant": "未编制基坑工程施工安全专项方案，或未包含危险源分析",
+        "doubtful": "安全专项方案存在但不完整，或危险源分析不全面"
+      },
+      "keywords": ["危险源分析", "安全专项方案"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "编制包含危险源分析的基坑工程施工安全专项方案"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.1.2-01",
+      "content": "施工安全专项方案应针对危险源及其特征制定具体安全技术措施",
+      "source": "JGJ 311-2013 第5.1.2(1)条",
+      "judge_boundary": {
+        "compliant": "安全专项方案针对危险源制定了具体安全技术措施",
+        "non_compliant": "安全专项方案未针对危险源制定具体安全技术措施",
+        "doubtful": "安全技术措施内容不具体或针对性不强"
+      },
+      "keywords": ["安全技术措施", "危险源"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "安全专项方案中针对各危险源制定具体、可操作的安全技术措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.1.2-02",
+      "content": "对重大危险源应论证安全技术方案的可靠性和可行性",
+      "source": "JGJ 311-2013 第5.1.2(3)条",
+      "judge_boundary": {
+        "compliant": "对重大危险源已论证安全技术方案的可靠性和可行性",
+        "non_compliant": "对重大危险源未论证安全技术方案的可靠性和可行性",
+        "doubtful": "论证资料不完整或论证结论不明确"
+      },
+      "keywords": ["重大危险源", "论证", "可靠性"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "对重大危险源进行安全技术方案的可靠性、可行性论证，形成书面记录"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.1.2-03",
+      "content": "施工安全专项方案应包括基坑安全使用与维护全过程",
+      "source": "JGJ 311-2013 第5.1.2(5)条",
+      "judge_boundary": {
+        "compliant": "安全专项方案包含基坑安全使用与维护全过程的措施",
+        "non_compliant": "安全专项方案未包含基坑安全使用与维护的内容",
+        "doubtful": "安全使用与维护的内容不完整"
+      },
+      "keywords": ["安全使用", "维护", "全过程"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "安全专项方案中补充基坑安全使用与维护全过程的措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.1.2-04",
+      "content": "设计和施工发生变更或调整时，施工安全专项方案应进行相应的调整和补充",
+      "source": "JGJ 311-2013 第5.1.2(6)条",
+      "judge_boundary": {
+        "compliant": "设计或施工变更后，安全专项方案已同步调整和补充",
+        "non_compliant": "设计或施工变更后，安全专项方案未作调整",
+        "doubtful": "安全专项方案调整记录不完整"
+      },
+      "keywords": ["设计变更", "方案调整"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "设计或施工变更后及时调整和补充施工安全专项方案"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.1.4-01",
+      "content": "施工安全专项方案应通过专家论证",
+      "source": "JGJ 311-2013 第5.1.4条",
+      "judge_boundary": {
+        "compliant": "施工安全专项方案已通过专家论证",
+        "non_compliant": "施工安全专项方案未通过专家论证",
+        "doubtful": "专家论证意见不完整或论证程序不规范"
+      },
+      "keywords": ["专家论证", "专项方案"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "施工安全专项方案按规定组织专家论证，按论证意见修改完善"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.2.2-02",
+      "content": "安全专项方案应包含各施工阶段与危险源控制相对应的安全技术措施",
+      "source": "JGJ 311-2013 第5.2.2(4)条",
+      "judge_boundary": {
+        "compliant": "安全专项方案包含各施工阶段的安全技术措施",
+        "non_compliant": "安全专项方案未分阶段制定安全技术措施",
+        "doubtful": "安全技术措施与施工阶段对应不明确"
+      },
+      "keywords": ["施工阶段", "安全技术措施"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "分阶段制定与危险源控制相对应的安全技术措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.2.2-03",
+      "content": "安全专项方案应包含对突发事件的应急响应机制",
+      "source": "JGJ 311-2013 第5.2.2(8)条",
+      "judge_boundary": {
+        "compliant": "安全专项方案包含完善的应急响应机制",
+        "non_compliant": "安全专项方案未包含应急响应机制",
+        "doubtful": "应急响应机制不完整"
+      },
+      "keywords": ["应急响应", "突发事件"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "安全专项方案中建立完善的应急响应机制"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.3.2-01",
+      "content": "开挖施工对邻近建（构）筑物必然造成安全影响或有特殊保护要求的，必须列为重大危险源",
+      "source": "JGJ 311-2013 第5.3.2(1)条",
+      "judge_boundary": {
+        "compliant": "已识别邻近建（构）筑物影响并列为重大危险源",
+        "non_compliant": "未识别邻近建（构）筑物影响或未列为重大危险源",
+        "doubtful": "危险源识别不充分"
+      },
+      "keywords": ["邻近建（构）筑物", "重大危险源"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "将邻近建（构）筑物安全影响列为重大危险源，制定专项措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.3.2-02",
+      "content": "达到设计使用年限拟继续使用的基坑必须列为重大危险源",
+      "source": "JGJ 311-2013 第5.3.2(2)条",
+      "judge_boundary": {
+        "compliant": "超设计使用年限的基坑已列为重大危险源并进行安全评估",
+        "non_compliant": "超设计使用年限的基坑未列为重大危险源",
+        "doubtful": "无法确认基坑是否超设计使用年限"
+      },
+      "keywords": ["设计使用年限", "重大危险源", "安全评估"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "对超设计使用年限的基坑进行安全评估，列为重大危险源管理"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.3.2-03",
+      "content": "改变设计方案进行加深、扩大及改变使用条件的基坑必须列为重大危险源",
+      "source": "JGJ 311-2013 第5.3.2(3)条",
+      "judge_boundary": {
+        "compliant": "改变设计方案的基坑已重新评估并列为重大危险源",
+        "non_compliant": "改变设计方案未重新评估或未列为重大危险源",
+        "doubtful": "设计变更内容不明确"
+      },
+      "keywords": ["设计方案变更", "重大危险源"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "对改变设计方案的基坑重新进行安全评估，列为重大危险源"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.3.2-04",
+      "content": "邻近工程建设（打桩、基坑开挖降水）影响基坑支护安全的必须列为重大危险源",
+      "source": "JGJ 311-2013 第5.3.2(4)条",
+      "judge_boundary": {
+        "compliant": "邻近工程建设影响已识别并列为重大危险源",
+        "non_compliant": "邻近工程建设影响未识别或未列为重大危险源",
+        "doubtful": "无法确认邻近工程影响范围"
+      },
+      "keywords": ["邻近工程", "打桩", "基坑开挖降水", "重大危险源"],
+      "triggers": ["基坑-触发器1", "基坑-触发器8"],
+      "disposal_suggestion": "评估邻近工程建设影响，列为重大危险源并采取协调措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.3.2-05",
+      "content": "邻水的基坑必须列为重大危险源",
+      "source": "JGJ 311-2013 第5.3.2(5)条",
+      "judge_boundary": {
+        "compliant": "邻水基坑已列为重大危险源并制定专项措施",
+        "non_compliant": "邻水基坑未列为重大危险源",
+        "doubtful": "无法确认基坑是否邻水"
+      },
+      "keywords": ["邻水基坑", "重大危险源"],
+      "triggers": ["基坑-触发器1", "基坑-触发器5"],
+      "disposal_suggestion": "邻水基坑列为重大危险源，制定防水、防汛等专项措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.1.1-01",
+      "content": "基坑工程施工前应根据设计文件，结合现场条件和周边环境保护要求编制支护结构施工方案",
+      "source": "JGJ 311-2013 第6.1.1条",
+      "judge_boundary": {
+        "compliant": "已编制支护结构施工方案，结合现场条件和周边环境保护要求",
+        "non_compliant": "未编制支护结构施工方案",
+        "doubtful": "施工方案内容不完整或针对性不强"
+      },
+      "keywords": ["支护结构", "施工方案"],
+      "triggers": ["基坑-触发器1", "基坑-触发器3"],
+      "disposal_suggestion": "结合现场条件和周边环境保护要求编制支护结构施工方案"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.1.4-01",
+      "content": "支护结构施工前应进行试验性施工，并应评估施工工艺和各项参数对基坑及周边环境的影响程度",
+      "source": "JGJ 311-2013 第6.1.4条",
+      "judge_boundary": {
+        "compliant": "已进行试验性施工并评估对周边环境的影响",
+        "non_compliant": "未进行试验性施工或未评估环境影响",
+        "doubtful": "试验性施工记录不完整"
+      },
+      "keywords": ["试验性施工", "环境影响评估"],
+      "triggers": ["基坑-触发器1", "基坑-触发器3"],
+      "disposal_suggestion": "支护结构施工前进行试验性施工，评估对基坑及周边环境的影响"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.1.1-01",
+      "content": "基坑开挖完毕后应组织验收，经验收合格后方可使用",
+      "source": "JGJ 311-2013 第11.1.1条",
+      "judge_boundary": {
+        "compliant": "基坑开挖完毕已组织验收并合格",
+        "non_compliant": "基坑开挖完毕未经验收即投入使用",
+        "doubtful": "验收记录不完整或验收程序不规范"
+      },
+      "keywords": ["基坑验收", "合格使用"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "基坑开挖完毕后组织验收，合格后方可投入使用"
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "major_rule_id": "JGJ59-3.11.4-2",
+  "major_rule_name": "土方开挖",
+  "source": "JGJ 59-2011 第3.11.4(2)条",
+  "total_count": 27,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-8.1.1-01",
+      "content": "土石方开挖前应对围护结构和降水效果进行检查",
+      "source": "JGJ 311-2013 第8.1.1条",
+      "judge_boundary": {
+        "compliant": "土方开挖前已检查围护结构和降水效果",
+        "non_compliant": "土方开挖前未检查围护结构和降水效果",
+        "doubtful": "检查记录不完整"
+      },
+      "keywords": ["土方开挖", "围护结构", "降水效果"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "土方开挖前对围护结构和降水效果进行检查"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.1.2-01",
+      "content": "基坑开挖应按分层、分段、限时、限高和均衡、对称开挖的方法进行",
+      "source": "JGJ 311-2013 第8.1.2条",
+      "judge_boundary": {
+        "compliant": "基坑开挖按分层、分段、限时、限高和均衡、对称方法进行",
+        "non_compliant": "基坑开挖未按要求分层、分段、限时、限高和均衡、对称进行",
+        "doubtful": "无法确认开挖方法是否符合要求"
+      },
+      "keywords": ["分层开挖", "分段开挖", "限时", "均衡对称"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "基坑开挖应按分层、分段、限时、限高和均衡、对称的方法进行"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.1.2-02",
+      "content": "坡道坡度不应大于1:7",
+      "source": "JGJ 311-2013 第8.1.2(1)条",
+      "judge_boundary": {
+        "compliant": "坡道坡度≤1:7",
+        "non_compliant": "坡道坡度>1:7",
+        "doubtful": "无法确认坡道坡度"
+      },
+      "keywords": ["坡道", "坡度", "1:7"],
+      "triggers": ["基坑-触发器7"],
+      "disposal_suggestion": "坡道坡度不应大于1:7"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.1.2-05",
+      "content": "挖土机械不得碰撞工程桩、围护墙、支撑、立柱、降水井管、监测点等",
+      "source": "JGJ 311-2013 第8.1.2(5)条",
+      "judge_boundary": {
+        "compliant": "挖土机械未碰撞工程桩、围护墙、支撑、立柱、降水井管、监测点等",
+        "non_compliant": "挖土机械碰撞工程桩、围护墙、支撑、立柱、降水井管、监测点等",
+        "doubtful": "无法确认是否有碰撞"
+      },
+      "keywords": ["挖土机械", "碰撞", "工程桩", "围护墙", "支撑"],
+      "triggers": ["基坑-触发器3", "基坑-触发器8"],
+      "disposal_suggestion": "挖土机械不得碰撞工程桩、围护墙、支撑、立柱、降水井管、监测点等"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.1.2-06",
+      "content": "地下水宜在每层土方开挖面以下800mm~1000mm",
+      "source": "JGJ 311-2013 第8.1.2(6)条",
+      "judge_boundary": {
+        "compliant": "地下水位于每层土方开挖面以下800mm~1000mm",
+        "non_compliant": "地下水位于每层土方开挖面以下不足800mm或超过1000mm",
+        "doubtful": "无法确认地下水位深度"
+      },
+      "keywords": ["地下水", "开挖面", "800mm", "1000mm"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "地下水宜在每层土方开挖面以下800mm~1000mm"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.1.4-01",
+      "content": "基坑开挖应采用信息施工法，根据监测数据及时调整施工顺序和方法",
+      "source": "JGJ 311-2013 第8.1.4条",
+      "judge_boundary": {
+        "compliant": "基坑开挖采用信息施工法，根据监测数据调整施工顺序和方法",
+        "non_compliant": "基坑开挖未采用信息施工法",
+        "doubtful": "无法确认是否采用信息施工法"
+      },
+      "keywords": ["信息施工法", "监测数据", "调整施工"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "基坑开挖采用信息施工法，根据监测数据及时调整施工顺序和方法"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.2.1-01",
+      "content": "护坡面层的厚度不应小于50mm、混凝土强度等级不宜低于C20",
+      "source": "JGJ 311-2013 第8.2.1(1)条",
+      "judge_boundary": {
+        "compliant": "护坡面层厚度≥50mm，混凝土强度≥C20",
+        "non_compliant": "护坡面层厚度不足50mm，或混凝土强度低于C20",
+        "doubtful": "无法确认护坡面层厚度或强度"
+      },
+      "keywords": ["护坡面层", "厚度", "50mm", "C20"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "护坡面层厚度不应小于50mm，混凝土强度不宜低于C20"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.2.1-02",
+      "content": "护坡坡面应设置泄水孔，间距可采用1.5m~3.0m",
+      "source": "JGJ 311-2013 第8.2.1(3)条",
+      "judge_boundary": {
+        "compliant": "护坡坡面已设置泄水孔，间距1.5m~3.0m",
+        "non_compliant": "护坡坡面未设置泄水孔，或间距不合理",
+        "doubtful": "无法确认泄水孔设置情况"
+      },
+      "keywords": ["护坡", "泄水孔", "间距"],
+      "triggers": ["基坑-触发器3", "基坑-触发器5"],
+      "disposal_suggestion": "护坡坡面设置泄水孔，间距1.5m~3.0m"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.2.1-03",
+      "content": "上一级基坑坡面处理完成之前，严禁下一级基坑坡面土方开挖",
+      "source": "JGJ 311-2013 第8.2.1(4)条",
+      "judge_boundary": {
+        "compliant": "上一级坡面处理完成后再进行下一级开挖",
+        "non_compliant": "上一级坡面未处理即进行下一级开挖",
+        "doubtful": "无法确认施工顺序"
+      },
+      "keywords": ["分级放坡", "坡面处理", "严禁"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "上一级基坑坡面处理完成之前严禁下一级开挖"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.2.2-01",
+      "content": "放坡开挖基坑的坡顶和坡脚应设置截水明沟、集水井",
+      "source": "JGJ 311-2013 第8.2.2条",
+      "judge_boundary": {
+        "compliant": "放坡开挖基坑坡顶和坡脚已设置截水明沟、集水井",
+        "non_compliant": "放坡开挖基坑坡顶或坡脚未设置截水明沟、集水井",
+        "doubtful": "无法确认是否设置截水沟和集水井"
+      },
+      "keywords": ["放坡开挖", "坡顶", "坡脚", "截水明沟", "集水井"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "放坡开挖基坑的坡顶和坡脚设置截水明沟、集水井"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.2.3-02",
+      "content": "每层土方开挖的底标高应低于相应土钉位置，距离宜为200mm~500mm",
+      "source": "JGJ 311-2013 第8.2.3(4)条",
+      "judge_boundary": {
+        "compliant": "每层土方开挖底标高低于土钉位置200mm~500mm",
+        "non_compliant": "每层土方开挖底标高低于土钉位置不足200mm或超过500mm",
+        "doubtful": "无法确认开挖底标高"
+      },
+      "keywords": ["土钉", "开挖底标高", "200mm", "500mm"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "每层土方开挖底标高低于土钉位置200mm~500mm"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.2.3-03",
+      "content": "应在土钉承载力或龄期达到设计要求后开挖下一层土方",
+      "source": "JGJ 311-2013 第8.2.3(5)条",
+      "judge_boundary": {
+        "compliant": "土钉承载力或龄期达到设计要求后开挖下一层",
+        "non_compliant": "土钉承载力或龄期未达设计要求即开挖下一层",
+        "doubtful": "无法确认土钉承载力或龄期"
+      },
+      "keywords": ["土钉", "承载力", "龄期", "设计要求"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "土钉承载力或龄期达到设计要求后开挖下一层土方"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.2.4-01",
+      "content": "锚杆承载力、龄期达到设计要求后方可进行下一层土方开挖",
+      "source": "JGJ 311-2013 第8.2.4(3)条",
+      "judge_boundary": {
+        "compliant": "锚杆承载力、龄期达到设计要求后开挖下一层",
+        "non_compliant": "锚杆承载力、龄期未达设计要求即开挖下一层",
+        "doubtful": "无法确认锚杆承载力或龄期"
+      },
+      "keywords": ["锚杆", "承载力", "龄期"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "锚杆承载力、龄期达到设计要求后进行下一层土方开挖"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.2.5-01",
+      "content": "水泥土重力式围护墙的强度、龄期应达到设计要求后方可进行土方开挖",
+      "source": "JGJ 311-2013 第8.2.5(1)条",
+      "judge_boundary": {
+        "compliant": "水泥土重力式围护墙强度、龄期达到设计要求后开挖",
+        "non_compliant": "水泥土重力式围护墙强度、龄期未达设计要求即开挖",
+        "doubtful": "无法确认围护墙强度或龄期"
+      },
+      "keywords": ["水泥土重力式围护墙", "强度", "龄期"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "水泥土重力式围护墙强度、龄期达到设计要求后开挖"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.2.5-02",
+      "content": "面积较大的基坑宜采用盆式开挖方式，盆边留土平台宽度不宜小于8m",
+      "source": "JGJ 311-2013 第8.2.5(2)条",
+      "judge_boundary": {
+        "compliant": "大面积基坑采用盆式开挖，盆边留土宽度≥8m",
+        "non_compliant": "大面积基坑未采用盆式开挖，或盆边留土宽度不足8m",
+        "doubtful": "无法确认开挖方式或留土宽度"
+      },
+      "keywords": ["盆式开挖", "留土平台", "8m"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "面积较大的基坑宜采用盆式开挖，盆边留土平台宽度不宜小于8m"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.2.5-03",
+      "content": "围护墙无垫层暴露长度不宜大于25m",
+      "source": "JGJ 311-2013 第8.2.5(3)条",
+      "judge_boundary": {
+        "compliant": "围护墙无垫层暴露长度≤25m",
+        "non_compliant": "围护墙无垫层暴露长度>25m",
+        "doubtful": "无法确认暴露长度"
+      },
+      "keywords": ["围护墙", "无垫层暴露", "25m"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "围护墙无垫层暴露长度不宜大于25m"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.3.1-01",
+      "content": "基坑开挖应按先撑后挖、限时、对称、分层、分区的方法，严禁超挖",
+      "source": "JGJ 311-2013 第8.3.1条",
+      "judge_boundary": {
+        "compliant": "基坑开挖按先撑后挖、限时、对称、分层、分区进行，无超挖",
+        "non_compliant": "基坑开挖未按先撑后挖要求，或存在超挖",
+        "doubtful": "无法确认开挖方法和顺序"
+      },
+      "keywords": ["先撑后挖", "限时", "对称", "分层", "分区", "严禁超挖"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "基坑开挖按先撑后挖、限时、对称、分层、分区方法进行，严禁超挖"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.3.1-02",
+      "content": "混凝土支撑应在达到设计要求的强度后进行下层土方开挖",
+      "source": "JGJ 311-2013 第8.3.1条",
+      "judge_boundary": {
+        "compliant": "混凝土支撑达到设计要求强度后开挖下层土方",
+        "non_compliant": "混凝土支撑未达设计要求强度即开挖下层土方",
+        "doubtful": "无法确认混凝土支撑强度"
+      },
+      "keywords": ["混凝土支撑", "设计强度", "下层土方开挖"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "混凝土支撑达到设计要求强度后进行下层土方开挖"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.3.1-03",
+      "content": "钢支撑应在按设计要求施加预应力后进行下层土方开挖",
+      "source": "JGJ 311-2013 第8.3.1条",
+      "judge_boundary": {
+        "compliant": "钢支撑已按设计要求施加预应力后开挖下层土方",
+        "non_compliant": "钢支撑未施加预应力即开挖下层土方",
+        "doubtful": "无法确认是否施加预应力"
+      },
+      "keywords": ["钢支撑", "预应力", "下层土方开挖"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "钢支撑按设计要求施加预应力后进行下层土方开挖"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.3.2-01",
+      "content": "挖土机械不应停留在水平支撑上方进行挖土作业",
+      "source": "JGJ 311-2013 第8.3.2条",
+      "judge_boundary": {
+        "compliant": "挖土机械未在水平支撑上方作业",
+        "non_compliant": "挖土机械在水平支撑上方作业",
+        "doubtful": "无法确认挖土机械位置"
+      },
+      "keywords": ["挖土机械", "水平支撑"],
+      "triggers": ["基坑-触发器3", "基坑-触发器8"],
+      "disposal_suggestion": "挖土机械不应停留在水平支撑上方进行挖土作业"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.3.4-01",
+      "content": "狭长形基坑暗挖时，分段长度不宜大于25m",
+      "source": "JGJ 311-2013 第8.3.4(3)条",
+      "judge_boundary": {
+        "compliant": "狭长形基坑暗挖分段长度≤25m",
+        "non_compliant": "狭长形基坑暗挖分段长度>25m",
+        "doubtful": "无法确认分段长度"
+      },
+      "keywords": ["狭长形基坑", "暗挖", "分段长度", "25m"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "狭长形基坑暗挖时分段长度不宜大于25m"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.3.4-02",
+      "content": "面积较大的基坑应采用盆式开挖方式，取土口与基坑边的距离不宜小于8m",
+      "source": "JGJ 311-2013 第8.3.4(4)条",
+      "judge_boundary": {
+        "compliant": "大面积基坑采用盆式开挖，取土口距基坑边≥8m",
+        "non_compliant": "大面积基坑未采用盆式开挖，或取土口距基坑边不足8m",
+        "doubtful": "无法确认取土口位置"
+      },
+      "keywords": ["盆式开挖", "取土口", "8m"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "大面积基坑采用盆式开挖，取土口距基坑边不宜小于8m"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.4.1-01",
+      "content": "岛式土方开挖边部土方应采用分段开挖的方法",
+      "source": "JGJ 311-2013 第8.4.1(1)条",
+      "judge_boundary": {
+        "compliant": "岛式开挖边部土方采用分段开挖",
+        "non_compliant": "岛式开挖边部土方未采用分段开挖",
+        "doubtful": "无法确认开挖方法"
+      },
+      "keywords": ["岛式开挖", "分段开挖"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "岛式土方开挖边部土方采用分段开挖方法"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.4.2-01",
+      "content": "盆式开挖中部有支撑时应先完成中部支撑，再开挖盆边土方",
+      "source": "JGJ 311-2013 第8.4.2(1)条",
+      "judge_boundary": {
+        "compliant": "盆式开挖先完成中部支撑再开挖盆边土方",
+        "non_compliant": "盆式开挖未先完成中部支撑即开挖盆边土方",
+        "doubtful": "无法确认施工顺序"
+      },
+      "keywords": ["盆式开挖", "中部支撑", "盆边土方"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "盆式开挖先完成中部支撑，再开挖盆边土方"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.4.2-02",
+      "content": "盆边土体应分块对称开挖，应限时完成支撑",
+      "source": "JGJ 311-2013 第8.4.2(3)条",
+      "judge_boundary": {
+        "compliant": "盆边土体分块对称开挖，限时完成支撑",
+        "non_compliant": "盆边土体未分块对称开挖或未限时完成支撑",
+        "doubtful": "无法确认开挖和支撑施工"
+      },
+      "keywords": ["盆边土体", "分块对称开挖", "限时支撑"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "盆边土体分块对称开挖，限时完成支撑"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.4.3-01",
+      "content": "分层分段开挖至坑底时，应限时施工垫层",
+      "source": "JGJ 311-2013 第8.4.3(3)条",
+      "judge_boundary": {
+        "compliant": "开挖至坑底后限时施工垫层",
+        "non_compliant": "开挖至坑底后未限时施工垫层",
+        "doubtful": "无法确认垫层施工时间"
+      },
+      "keywords": ["分层开挖", "坑底", "垫层", "限时"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "分层分段开挖至坑底时，限时施工垫层"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.4.5-01",
+      "content": "土石方开挖爆破工程应由具有相应爆破资质的企业承担",
+      "source": "JGJ 311-2013 第8.4.5条",
+      "judge_boundary": {
+        "compliant": "爆破工程由具有相应爆破资质的企业承担",
+        "non_compliant": "爆破工程由无相应爆破资质的企业承担",
+        "doubtful": "无法确认企业爆破资质"
+      },
+      "keywords": ["爆破工程", "爆破资质"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "土石方爆破工程应由具有相应爆破资质的企业承担"
+    }
+  ]
+}

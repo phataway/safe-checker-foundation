@@ -1,0 +1,216 @@
+{
+  "major_rule_id": "JGJ59-3.11.4-4",
+  "major_rule_name": "作业环境",
+  "source": "JGJ 59-2011 第3.11.4(4)条",
+  "total_count": 16,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-6.1.8-01",
+      "content": "遇有雷雨、6级以上大风等恶劣天气时，应暂停施工",
+      "source": "JGJ 311-2013 第6.1.8条",
+      "judge_boundary": {
+        "compliant": "雷雨、6级以上大风等恶劣天气时已暂停施工",
+        "non_compliant": "雷雨、6级以上大风等恶劣天气时继续施工",
+        "doubtful": "无法确认天气情况"
+      },
+      "keywords": ["雷雨", "6级以上大风", "暂停施工"],
+      "triggers": ["基坑-触发器9"],
+      "disposal_suggestion": "遇雷雨、6级以上大风等恶劣天气时暂停施工"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.1.5-01",
+      "content": "在土石方开挖施工过程中，当发现有毒有害液体、气体、固体时，应立即停止作业",
+      "source": "JGJ 311-2013 第8.1.5条",
+      "judge_boundary": {
+        "compliant": "发现有毒有害物质时已立即停止作业并报告",
+        "non_compliant": "发现有毒有害物质时未停止作业或未报告",
+        "doubtful": "无法确认是否发现有毒有害物质"
+      },
+      "keywords": ["有毒有害", "液体", "气体", "停止作业"],
+      "triggers": ["基坑-触发器9"],
+      "disposal_suggestion": "发现有毒有害物质时立即停止作业并报告"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.1.2-01",
+      "content": "土方开挖前，应完成地表水系导引措施和坡顶防渗层、截流沟施工",
+      "source": "JGJ 311-2013 第9.1.2条",
+      "judge_boundary": {
+        "compliant": "土方开挖前已完成地表水系导引和坡顶防渗层、截流沟施工",
+        "non_compliant": "土方开挖前未完成地表水系导引或坡顶防渗层、截流沟施工",
+        "doubtful": "无法确认水系导引和防渗措施"
+      },
+      "keywords": ["地表水系导引", "防渗层", "截流沟"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "土方开挖前完成地表水系导引和坡顶防渗层、截流沟施工"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.1.3-01",
+      "content": "形成的开挖面符合设计要求后，应立即进行后续施工作业，避免长时间暴露",
+      "source": "JGJ 311-2013 第9.1.3条",
+      "judge_boundary": {
+        "compliant": "开挖面形成后及时进行后续施工，未长时间暴露",
+        "non_compliant": "开挖面长时间暴露未进行后续施工",
+        "doubtful": "无法确认暴露时间"
+      },
+      "keywords": ["开挖面", "后续施工", "避免暴露"],
+      "triggers": ["基坑-触发器9"],
+      "disposal_suggestion": "开挖面形成后立即进行后续施工作业，避免长时间暴露"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.2.4-01",
+      "content": "膨胀土基坑土方开挖应按从上到下分层分段依次进行",
+      "source": "JGJ 311-2013 第9.2.4(1)条",
+      "judge_boundary": {
+        "compliant": "膨胀土基坑按从上到下分层分段依次开挖",
+        "non_compliant": "膨胀土基坑未按从上到下分层分段依次开挖",
+        "doubtful": "无法确认开挖顺序"
+      },
+      "keywords": ["膨胀土", "分层分段", "从上到下"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "膨胀土基坑土方开挖按从上到下分层分段依次进行"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.2.4-02",
+      "content": "膨胀土基坑应分层、分段开挖，分段长度不应大于30m",
+      "source": "JGJ 311-2013 第9.2.4(3)条",
+      "judge_boundary": {
+        "compliant": "膨胀土基坑分层分段开挖，分段长度≤30m",
+        "non_compliant": "膨胀土基坑分段长度>30m",
+        "doubtful": "无法确认分段长度"
+      },
+      "keywords": ["膨胀土", "分层分段", "30m"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "膨胀土基坑分层分段开挖，分段长度不应大于30m"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.2.4-03",
+      "content": "弱膨胀土预留保护层厚度不应小于300mm，中强膨胀土不应小于500mm",
+      "source": "JGJ 311-2013 第9.2.4(4)条",
+      "judge_boundary": {
+        "compliant": "弱膨胀土保护层≥300mm，中强膨胀土保护层≥500mm",
+        "non_compliant": "弱膨胀土保护层不足300mm，或中强膨胀土保护层不足500mm",
+        "doubtful": "无法确认保护层厚度"
+      },
+      "keywords": ["弱膨胀土", "中强膨胀土", "保护层", "300mm", "500mm"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "弱膨胀土预留保护层≥300mm，中强膨胀土≥500mm"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.2.5-01",
+      "content": "完成保护层开挖后，应立即采取防雨淋、防土体蒸发失水的临时防护措施",
+      "source": "JGJ 311-2013 第9.2.5(1)条",
+      "judge_boundary": {
+        "compliant": "保护层开挖后已采取防雨淋、防蒸发失水措施",
+        "non_compliant": "保护层开挖后未采取防护措施",
+        "doubtful": "无法确认防护措施"
+      },
+      "keywords": ["保护层", "防雨淋", "防蒸发失水"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "完成保护层开挖后立即采取防雨淋、防蒸发失水临时防护措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.2.7-01",
+      "content": "坡顶应设置硬化防渗层，坡顶不得有积水",
+      "source": "JGJ 311-2013 第9.2.7(2)条",
+      "judge_boundary": {
+        "compliant": "坡顶已设置硬化防渗层，无积水",
+        "non_compliant": "坡顶未设置硬化防渗层，或有积水",
+        "doubtful": "无法确认坡顶情况"
+      },
+      "keywords": ["坡顶", "硬化防渗层", "积水"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "坡顶设置硬化防渗层，坡顶不得有积水"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.3.1-01",
+      "content": "可能发生冻胀的基坑宜采用内支撑或逆作法施工",
+      "source": "JGJ 311-2013 第9.3.1条",
+      "judge_boundary": {
+        "compliant": "可能发生冻胀的基坑采用内支撑或逆作法施工",
+        "non_compliant": "可能发生冻胀的基坑未采用内支撑或逆作法施工",
+        "doubtful": "无法确认施工方法"
+      },
+      "keywords": ["冻胀", "内支撑", "逆作法"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "可能发生冻胀的基坑宜采用内支撑或逆作法施工"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.3.3-01",
+      "content": "对基坑侧壁为冻胀土的基坑工程，应采用保温措施",
+      "source": "JGJ 311-2013 第9.3.3条",
+      "judge_boundary": {
+        "compliant": "冻胀土基坑已采取保温措施",
+        "non_compliant": "冻胀土基坑未采取保温措施",
+        "doubtful": "无法确认保温措施"
+      },
+      "keywords": ["冻胀土", "保温措施"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "冻胀土基坑工程采用保温措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.3.7-01",
+      "content": "受冻融影响的基坑，应及时回填",
+      "source": "JGJ 311-2013 第9.3.7条",
+      "judge_boundary": {
+        "compliant": "受冻融影响的基坑已及时回填",
+        "non_compliant": "受冻融影响的基坑未及时回填",
+        "doubtful": "无法确认回填时间"
+      },
+      "keywords": ["冻融", "回填", "及时"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "受冻融影响的基坑及时回填"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.4.1-01",
+      "content": "对高灵敏度软土基坑，应采取措施减少临近交通道路或其他扰动源对土的扰动",
+      "source": "JGJ 311-2013 第9.4.1条",
+      "judge_boundary": {
+        "compliant": "高灵敏度软土基坑已采取措施减少扰动",
+        "non_compliant": "高灵敏度软土基坑未采取措施减少扰动",
+        "doubtful": "无法确认是否采取扰动控制措施"
+      },
+      "keywords": ["高灵敏度软土", "扰动源", "减少扰动"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "高灵敏度软土基坑采取措施减少交通道路等扰动源的影响"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.4.2-01",
+      "content": "当采用排桩保护时，必须进行桩间土的保护，防止软土侧向挤出",
+      "source": "JGJ 311-2013 第9.4.2条",
+      "judge_boundary": {
+        "compliant": "排桩保护时已进行桩间土保护",
+        "non_compliant": "排桩保护时未进行桩间土保护",
+        "doubtful": "无法确认桩间土保护措施"
+      },
+      "keywords": ["排桩", "桩间土", "软土侧向挤出"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "采用排桩保护时进行桩间土保护，防止软土侧向挤出"
+    },
+    {
+      "minor_rule_id": "JGJ311-9.4.4-01",
+      "content": "紧邻建（构）筑物的软土基坑开挖前宜进行土体加固",
+      "source": "JGJ 311-2013 第9.4.4条",
+      "judge_boundary": {
+        "compliant": "紧邻建（构）筑物的软土基坑已进行土体加固",
+        "non_compliant": "紧邻建（构）筑物的软土基坑未进行土体加固",
+        "doubtful": "无法确认是否进行土体加固"
+      },
+      "keywords": ["软土基坑", "土体加固", "紧邻建（构）筑物"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "紧邻建（构）筑物的软土基坑开挖前宜进行土体加固"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.3.9-01",
+      "content": "基坑应及时按设计要求进行回填",
+      "source": "JGJ 311-2013 第11.3.9条",
+      "judge_boundary": {
+        "compliant": "基坑已及时按设计要求回填",
+        "non_compliant": "基坑未及时按设计要求回填",
+        "doubtful": "无法确认回填质量和时间"
+      },
+      "keywords": ["回填", "设计要求", "及时"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "基坑应及时按设计要求进行回填"
+    }
+  ]
+}

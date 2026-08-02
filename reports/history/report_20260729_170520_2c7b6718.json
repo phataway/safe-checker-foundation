@@ -1,0 +1,1030 @@
+{
+  "history_id": "2c7b6718-9258-4488-a52f-2c16c6068a7e",
+  "saved_at": "2026-07-29T17:05:20.751585",
+  "input": {
+    "user_id": "4be0643f-1d98-573b-97cd-ca98a65347dd",
+    "user_name": "test",
+    "question": "图中哪里有安全隐患",
+    "uploaded_image_path": "uploaded_images\\56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+    "uploaded_image_filename": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+    "original_image_filename": "before_inspection_470721104240091136_img_1.jpg"
+  },
+  "experiment": {
+    "experiment_name": "470721104240091136",
+    "version": "v1",
+    "note": ""
+  },
+  "workflow": {
+    "query": {
+      "query_id": "query_ee031b45e9e5",
+      "image_frames": [
+        "uploaded_images\\56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg"
+      ],
+      "video_frame": "[base64 image data omitted]",
+      "camera_info": {},
+      "timestamp": "2026-07-29T17:03:56.731792",
+      "work_area_info": {},
+      "work_type": "FOUNDATION_PIT",
+      "additional_info": {
+        "frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg"
+      }
+    },
+    "work_type": "FOUNDATION_PIT",
+    "trigger_hits": [
+      {
+        "hit_id": "hit_query_ee031b45e9e5_0_0",
+        "trigger_id": "基坑-触发器6",
+        "evidence_anchors": [
+          {
+            "frame_id": "frame_0_0",
+            "region": {
+              "label": "堆放在坑边的钢管和木料"
+            },
+            "timestamp": "2026-07-29T17:04:18.397527"
+          },
+          {
+            "frame_id": "frame_0_0",
+            "region": {
+              "label": "橙色叉车靠近基坑边缘"
+            },
+            "timestamp": "2026-07-29T17:04:18.397532"
+          }
+        ],
+        "visibility_tag": "外观",
+        "confidence": 0.9,
+        "hit_reason_summary": "基坑边缘堆放大量钢管、木料等建筑材料，且橙色叉车靠近坑边，存在荷载风险。",
+        "query_id": "query_ee031b45e9e5",
+        "additional_info": {
+          "image_path": "uploaded_images\\56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+          "frame_index": 0,
+          "ledger_state": null
+        }
+      },
+      {
+        "hit_id": "hit_query_ee031b45e9e5_0_1",
+        "trigger_id": "基坑-触发器8",
+        "evidence_anchors": [
+          {
+            "frame_id": "frame_0_1",
+            "region": {
+              "label": "橙色叉车"
+            },
+            "timestamp": "2026-07-29T17:04:18.397545"
+          }
+        ],
+        "visibility_tag": "外观",
+        "confidence": 0.85,
+        "hit_reason_summary": "现场可见橙色叉车在基坑区域作业，属于施工机械在基坑附近活动。",
+        "query_id": "query_ee031b45e9e5",
+        "additional_info": {
+          "image_path": "uploaded_images\\56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+          "frame_index": 0,
+          "ledger_state": null
+        }
+      },
+      {
+        "hit_id": "hit_query_ee031b45e9e5_0_2",
+        "trigger_id": "基坑-触发器3",
+        "evidence_anchors": [
+          {
+            "frame_id": "frame_0_2",
+            "region": {
+              "label": "基坑内钢筋笼与支撑结构"
+            },
+            "timestamp": "2026-07-29T17:04:18.397551"
+          }
+        ],
+        "visibility_tag": "外观",
+        "confidence": 0.7,
+        "hit_reason_summary": "可见基坑开挖区域有支护结构痕迹，如钢筋笼及支撑构件，表明存在支护措施。",
+        "query_id": "query_ee031b45e9e5",
+        "additional_info": {
+          "image_path": "uploaded_images\\56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+          "frame_index": 0,
+          "ledger_state": null
+        }
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "HYPOTHESIS-001",
+        "risk_proposition": "叉车在基坑附近作业，存在机械倾覆或碰撞风险，可能造成人员伤害或设备损坏",
+        "rulepack_ids": [
+          "JGJ59-3.11.4-2-2"
+        ],
+        "rulepacks": [
+          {
+            "rulepack_id": "JGJ59-3.11.4-2-2",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.4(2)-2",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "严禁施工人员进入施工机械作业半径内。",
+            "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+            "judge_boundary": {
+              "compliant": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。",
+              "non_compliant": "存在施工人员进入施工机械作业半径内的情况，或未设置警戒区域。",
+              "doubtful": "无法确认施工机械作业半径内是否有人员进入，或现场情况不清晰；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "机械作业半径",
+              "人员禁入",
+              "警戒区域"
+            ],
+            "similar_words": [
+              "安全距离",
+              "作业区域"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器8",
+                "trigger_name": "看到“挖掘机/推土机作业+周边人员”场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补拍施工机械作业及周边人员情况照片；确保作业半径内无人员进入，设置警戒区域。"
+          }
+        ],
+        "risk_level": "MEDIUM",
+        "description": "触发器8显示橙色叉车在基坑区域活动，现场可见施工机械靠近基坑边缘作业，存在因地面不稳或操作不当导致机械倾覆、坠落或碰撞的风险，可能引发人员伤亡或设备损毁。该行为违反了基坑作业安全距离要求，属于中等风险场景。",
+        "create_time": "",
+        "related_triggers": [
+          "基坑-触发器8"
+        ]
+      },
+      {
+        "hypothesis_id": "HYPOTHESIS-001",
+        "risk_proposition": "基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险",
+        "rulepack_ids": [
+          "JGJ59-3.11.3-5"
+        ],
+        "rulepacks": [
+          {
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.3(5)",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "judge_boundary": {
+              "compliant": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。",
+              "non_compliant": "基坑边缘堆置建筑材料距槽边距离不满足设计规定，或基坑边堆置弃土，或施工机械行走路线未按方案执行。",
+              "doubtful": "无法确认材料堆置距槽边距离是否满足要求，或施工机械行走路线不明确；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "坑边荷载",
+              "堆置距离",
+              "设计规定",
+              "弃土",
+              "施工机械行走路线"
+            ],
+            "similar_words": [
+              "坑边堆载",
+              "材料堆放",
+              "基坑边缘"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器6",
+                "trigger_name": "看到“坑边堆载/材料堆放/弃土/施工机械”等场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补拍基坑边缘材料堆置及与槽边距离照片（含测量参照物）；严禁基坑边堆置弃土，确保材料堆置距槽边距离满足设计规定。"
+          }
+        ],
+        "risk_level": "HIGH",
+        "description": "触发器6显示基坑边缘堆放大量钢管、木料等材料，且橙色叉车紧邻坑边作业，形成集中荷载。该行为可能超出基坑支护结构承载能力，引发边坡失稳或坍塌，威胁现场人员安全，属于高风险场景。",
+        "create_time": "",
+        "related_triggers": [
+          "基坑-触发器6"
+        ]
+      }
+    ],
+    "planner": {
+      "pending_tasks": [],
+      "executed_task_traces_from_evidence": [
+        {
+          "task_id": "T--001-.3-5-GEOMETRY-1",
+          "action_type": "GEOMETRY",
+          "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "expect_evidence": "需展示空间相对位置或预估距离",
+            "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-ETRY-1-1-1785315876135"
+        },
+        {
+          "task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-TAIL-0-1-1785315876171"
+        },
+        {
+          "task_id": "T--001--2-2-VISUAL_CHECK-0",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：叉车在基坑附近作业，存在机械倾覆或碰撞风险，可能造成人员伤害或设备损坏\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】严禁施工人员进入施工机械作业半径内。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-2-2",
+            "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-0-1-1785315876534"
+        },
+        {
+          "task_id": "T--001-.3-5-VISUAL_CHECK-2",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-2-1-1785315877093"
+        }
+      ]
+    },
+    "rulepack_check_results": [
+      {
+        "result_id": "RES-HYPOTHESIS-001-0",
+        "rulepack_id": "JGJ59-3.11.4-2-2",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.4(2)-2",
+        "clause_text": "严禁施工人员进入施工机械作业半径内。",
+        "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+        "judge_result": "COMPLIANT",
+        "judge_basis": "步骤1: 条款3.11.4(2)-2要求严禁施工人员进入施工机械作业半径内，其判定维度为‘人员是否进入机械作业半径’及‘是否设置警戒区域或专人监护’。当前风险命题关注叉车在基坑附近作业时是否存在人员进入作业半径的风险，与该条款的合规项和判定维度一致，因此applicability=APPLICABLE。\n步骤2: 引用证据EVD-HECK-0-1-1785315876534（VISUAL_CHECK）：叉车位于基坑边缘右侧，处于静止状态，未见操作人员；基坑周边堆放大量钢管、木料及金属构件；叉车作业半径内无施工人员；地面为泥土地面，有车辙痕迹；背景可见塔吊及高层建筑。该证据明确显示作业半径内无施工人员进入，且未提及存在警戒区域或专人监护，但未观察到人员进入已满足核心合规条件。\n步骤3: 对照合规标准：施工机械作业时，作业半径内无施工人员进入即满足基本合规要求。证据中明确指出‘叉车作业半径内无施工人员’，符合合规标准。虽未明确看到警戒区域或专人监护，但条款核心是禁止人员进入，此点已满足。因此sufficiency=YES，observability=YES（可直接观测），consistency=YES（无矛盾信息）。\n步骤4: 根据硬规则，因sufficiency=YES、observability=YES、consistency=YES，且applicability=APPLICABLE，故verdict=PASS。证据充分支持‘无人员进入作业半径’这一关键合规事实，无需额外台账或记录即可核验。",
+        "judge_confidence": 0.95,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785315876534",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：叉车在基坑附近作业，存在机械倾覆或碰撞风险，可能造成人员伤害或设备损坏\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】严禁施工人员进入施工机械作业半径内。",
+            "content": "【目标确认: 是】 叉车位于基坑边缘右侧；车身橙色，品牌为HELI；车辆处于静止状态，未见操作人员；基坑周边堆放大量钢管、木料及金属构件；叉车作业半径内无施工人员；地面为泥土地面，有车辙痕迹；背景可见塔吊及高层建筑。",
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "rulepack_id": "JGJ59-3.11.4-2-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-2",
+              "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-2-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-2",
+              "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785315876534",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：叉车在基坑附近作业，存在机械倾覆或碰撞风险，可能造成人员伤害或设备损坏\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】严禁施工人员进入施工机械作业半径内。",
+            "content": "【目标确认: 是】 叉车位于基坑边缘右侧；车身橙色，品牌为HELI；车辆处于静止状态，未见操作人员；基坑周边堆放大量钢管、木料及金属构件；叉车作业半径内无施工人员；地面为泥土地面，有车辙痕迹；背景可见塔吊及高层建筑。",
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "rulepack_id": "JGJ59-3.11.4-2-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-2",
+              "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-2-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-2",
+              "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 1,
+          "raw_citations": [
+            "EVD-HECK-0-1-1785315876534"
+          ],
+          "gaps": [
+            "未确认是否设置了警戒区域或安排专人监护，但该信息非判断违规的核心要素，不影响主要合规结论。"
+          ],
+          "next_actions": [
+            "建议补充检查是否有警戒标识或监护人员配置，以全面满足安全规范要求。"
+          ],
+          "rationale_chain": [
+            "步骤1: 条款3.11.4(2)-2要求严禁施工人员进入施工机械作业半径内，其判定维度为‘人员是否进入机械作业半径’及‘是否设置警戒区域或专人监护’。当前风险命题关注叉车在基坑附近作业时是否存在人员进入作业半径的风险，与该条款的合规项和判定维度一致，因此applicability=APPLICABLE。",
+            "步骤2: 引用证据EVD-HECK-0-1-1785315876534（VISUAL_CHECK）：叉车位于基坑边缘右侧，处于静止状态，未见操作人员；基坑周边堆放大量钢管、木料及金属构件；叉车作业半径内无施工人员；地面为泥土地面，有车辙痕迹；背景可见塔吊及高层建筑。该证据明确显示作业半径内无施工人员进入，且未提及存在警戒区域或专人监护，但未观察到人员进入已满足核心合规条件。",
+            "步骤3: 对照合规标准：施工机械作业时，作业半径内无施工人员进入即满足基本合规要求。证据中明确指出‘叉车作业半径内无施工人员’，符合合规标准。虽未明确看到警戒区域或专人监护，但条款核心是禁止人员进入，此点已满足。因此sufficiency=YES，observability=YES（可直接观测），consistency=YES（无矛盾信息）。",
+            "步骤4: 根据硬规则，因sufficiency=YES、observability=YES、consistency=YES，且applicability=APPLICABLE，故verdict=PASS。证据充分支持‘无人员进入作业半径’这一关键合规事实，无需额外台账或记录即可核验。"
+          ],
+          "verifier_status": {
+            "sufficiency": "YES",
+            "observability": "YES",
+            "consistency": "YES"
+          }
+        },
+        "judge_time": "2026-07-29T17:04:54.658468"
+      },
+      {
+        "result_id": "RES-HYPOTHESIS-001-0",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.3(5)",
+        "clause_text": "基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+        "judge_result": "NON_COMPLIANT",
+        "judge_basis": "步骤1: 条款3.11.3(5)要求基坑边缘堆置建筑材料距槽边距离必须满足设计规定，禁止堆置弃土，施工机械行走路线须按方案执行。该条款直接针对基坑边缘材料堆放与机械作业的安全控制，与风险命题‘基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险’属于同一合规项和判定维度，因此applicability=APPLICABLE。\n步骤2: 证据EVD-ETRY-1-1-1785315876135显示基坑边缘堆放大量钢管、木料及金属构件，橙色叉车停靠于堆料区旁，距基坑边缘约1.5米；堆料高度超过1米，未见支护或隔离措施。证据EVD-TAIL-0-1-1785315876171进一步确认材料堆置紧邻基坑边，无明显安全距离，叉车距基坑边约1米，材料堆叠杂乱且无固定措施。证据EVD-HECK-2-1-1785315877093也证实堆料紧邻基坑边缘，无防护隔离，地面未硬化，叉车位于基坑边侧。所有证据均表明材料堆置紧邻基坑边缘，且施工机械（叉车）停靠于基坑边缘附近，未见明确安全距离或支护措施。\n步骤3: 根据条款，堆置材料距槽边距离必须满足设计规定，但证据中未提供任何关于设计规定的具体数值或标识，仅能观察到材料紧邻基坑边缘，无可见安全距离。同时，叉车停靠位置距基坑边约1米，属高风险区域，且未见施工路线规划标识或方案执行痕迹。因此，材料堆置距离不满足设计规定（因无法确认但可推断为不足），施工机械靠近基坑边缘且未按方案执行路径，构成违规。三门控检查：sufficiency=YES（证据足够支持判断），observability=YES（材料与机械位置清晰可见），consistency=YES（各证据描述一致，无冲突）。\n步骤4: 根据硬规则，因条款适用且证据充分可观测且一致，且非台账类条款，故可裁决。由于材料堆置紧邻基坑边缘，无安全距离，叉车靠近基坑边，违反了‘禁止堆置材料距槽边距离不满足设计规定’及‘施工机械行走路线未按方案执行’的要求，因此verdict=VIOLATION。",
+        "judge_confidence": 0.95,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785315876135",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；橙色叉车停靠于堆料区旁，距基坑边缘约1.5米；堆料高度超过1米，未见明显支护或隔离措施；背景可见塔吊及高层建筑",
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785315876171",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；材料堆置紧邻基坑边，无明显安全距离；橙色叉车停靠于基坑边缘附近，车体距基坑边约1米；材料堆叠杂乱，未见固定措施；地面为裸露土层，有车辙痕迹。",
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785315877093",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；橙色叉车停靠于基坑边侧，距堆料区约1米；堆料紧邻基坑边缘，无明显防护隔离；地面为裸露土层，未见硬化处理；背景可见高层建筑及塔吊。",
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785315876135",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；橙色叉车停靠于堆料区旁，距基坑边缘约1.5米；堆料高度超过1米，未见明显支护或隔离措施；背景可见塔吊及高层建筑",
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785315876171",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；材料堆置紧邻基坑边，无明显安全距离；橙色叉车停靠于基坑边缘附近，车体距基坑边约1米；材料堆叠杂乱，未见固定措施；地面为裸露土层，有车辙痕迹。",
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785315877093",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；橙色叉车停靠于基坑边侧，距堆料区约1米；堆料紧邻基坑边缘，无明显防护隔离；地面为裸露土层，未见硬化处理；背景可见高层建筑及塔吊。",
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 1,
+          "raw_citations": [
+            "EVD-ETRY-1-1-1785315876135",
+            "EVD-TAIL-0-1-1785315876171",
+            "EVD-HECK-2-1-1785315877093"
+          ],
+          "gaps": [
+            "缺乏设计规定的具体安全距离数值，无法精确验证是否满足设计要求。",
+            "未提供施工机械行走路线方案或现场标识，无法确认是否按方案执行。"
+          ],
+          "next_actions": [
+            "获取基坑支护设计图纸，明确材料堆置最小安全距离要求。",
+            "核查施工机械行走路线方案，并确认现场是否按方案设置引导标识或限制区域。",
+            "检查是否有临时支护或隔离措施的安装记录或现场布置。"
+          ],
+          "rationale_chain": [
+            "步骤1: 条款3.11.3(5)要求基坑边缘堆置建筑材料距槽边距离必须满足设计规定，禁止堆置弃土，施工机械行走路线须按方案执行。该条款直接针对基坑边缘材料堆放与机械作业的安全控制，与风险命题‘基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险’属于同一合规项和判定维度，因此applicability=APPLICABLE。",
+            "步骤2: 证据EVD-ETRY-1-1-1785315876135显示基坑边缘堆放大量钢管、木料及金属构件，橙色叉车停靠于堆料区旁，距基坑边缘约1.5米；堆料高度超过1米，未见支护或隔离措施。证据EVD-TAIL-0-1-1785315876171进一步确认材料堆置紧邻基坑边，无明显安全距离，叉车距基坑边约1米，材料堆叠杂乱且无固定措施。证据EVD-HECK-2-1-1785315877093也证实堆料紧邻基坑边缘，无防护隔离，地面未硬化，叉车位于基坑边侧。所有证据均表明材料堆置紧邻基坑边缘，且施工机械（叉车）停靠于基坑边缘附近，未见明确安全距离或支护措施。",
+            "步骤3: 根据条款，堆置材料距槽边距离必须满足设计规定，但证据中未提供任何关于设计规定的具体数值或标识，仅能观察到材料紧邻基坑边缘，无可见安全距离。同时，叉车停靠位置距基坑边约1米，属高风险区域，且未见施工路线规划标识或方案执行痕迹。因此，材料堆置距离不满足设计规定（因无法确认但可推断为不足），施工机械靠近基坑边缘且未按方案执行路径，构成违规。三门控检查：sufficiency=YES（证据足够支持判断），observability=YES（材料与机械位置清晰可见），consistency=YES（各证据描述一致，无冲突）。",
+            "步骤4: 根据硬规则，因条款适用且证据充分可观测且一致，且非台账类条款，故可裁决。由于材料堆置紧邻基坑边缘，无安全距离，叉车靠近基坑边，违反了‘禁止堆置材料距槽边距离不满足设计规定’及‘施工机械行走路线未按方案执行’的要求，因此verdict=VIOLATION。"
+          ],
+          "verifier_status": {
+            "sufficiency": "YES",
+            "observability": "YES",
+            "consistency": "YES"
+          }
+        },
+        "judge_time": "2026-07-29T17:05:02.513794"
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "EVD-ETRY-1-1-1785315876135",
+        "type": "GEOMETRY",
+        "dimension": "GEOMETRY",
+        "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；橙色叉车停靠于堆料区旁，距基坑边缘约1.5米；堆料高度超过1米，未见明显支护或隔离措施；背景可见塔吊及高层建筑",
+        "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-5-GEOMETRY-1",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        }
+      },
+      {
+        "evidence_id": "EVD-TAIL-0-1-1785315876171",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；材料堆置紧邻基坑边，无明显安全距离；橙色叉车停靠于基坑边缘附近，车体距基坑边约1米；材料堆叠杂乱，未见固定措施；地面为裸露土层，有车辙痕迹。",
+        "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-0-1-1785315876534",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：叉车在基坑附近作业，存在机械倾覆或碰撞风险，可能造成人员伤害或设备损坏\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】严禁施工人员进入施工机械作业半径内。",
+        "content": "【目标确认: 是】 叉车位于基坑边缘右侧；车身橙色，品牌为HELI；车辆处于静止状态，未见操作人员；基坑周边堆放大量钢管、木料及金属构件；叉车作业半径内无施工人员；地面为泥土地面，有车辙痕迹；背景可见塔吊及高层建筑。",
+        "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+        "rulepack_id": "JGJ59-3.11.4-2-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-2-2",
+          "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--2-2-VISUAL_CHECK-0",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-2-2",
+          "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-2-1-1785315877093",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；橙色叉车停靠于基坑边侧，距堆料区约1米；堆料紧邻基坑边缘，无明显防护隔离；地面为裸露土层，未见硬化处理；背景可见高层建筑及塔吊。",
+        "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        }
+      }
+    ],
+    "critic_report_path": "D:\\不知道啊总之新建文件夹\\江老师实验室\\多场景建筑施工安全治理平台\\test\\V2\\safe-checker-main\\workflow\\workflow_nodes\\../reports/critic\\critic_report_20260729_170520.md",
+    "error": null
+  },
+  "final_report": {
+    "final_report_id": "REPORT_56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+    "frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+    "frame_desc": "",
+    "report_generate_time": "2026-07-29T17:05:02.772770",
+    "final_result": "NON_COMPLIANT",
+    "result_statistics": {
+      "compliant": 1,
+      "non_compliant": 1,
+      "doubtful": 0,
+      "total": 2
+    },
+    "priority_level": "HIGH",
+    "priority_basis": "发现 1 项违规，建议立即整改。",
+    "non_compliant_list": [
+      "JGJ59-3.11.3-5"
+    ],
+    "doubtful_list": [],
+    "comprehensive_suggestion": "1. [违规] JGJ59-3.11.3-5: 建议立即整改。",
+    "rule_adjudications": [
+      {
+        "rulepack_id": "JGJ59-3.11.4-2-2",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.4(2)-2",
+        "clause_text": "严禁施工人员进入施工机械作业半径内。",
+        "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+        "verdict": "Pass",
+        "citations": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785315876534",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：叉车在基坑附近作业，存在机械倾覆或碰撞风险，可能造成人员伤害或设备损坏\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】严禁施工人员进入施工机械作业半径内。",
+            "content": "【目标确认: 是】 叉车位于基坑边缘右侧；车身橙色，品牌为HELI；车辆处于静止状态，未见操作人员；基坑周边堆放大量钢管、木料及金属构件；叉车作业半径内无施工人员；地面为泥土地面，有车辙痕迹；背景可见塔吊及高层建筑。",
+            "confidence": 1.0,
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--2-2-VISUAL_CHECK-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-2",
+              "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-2-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-2",
+              "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785315876534",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：叉车在基坑附近作业，存在机械倾覆或碰撞风险，可能造成人员伤害或设备损坏\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】严禁施工人员进入施工机械作业半径内。",
+            "content": "【目标确认: 是】 叉车位于基坑边缘右侧；车身橙色，品牌为HELI；车辆处于静止状态，未见操作人员；基坑周边堆放大量钢管、木料及金属构件；叉车作业半径内无施工人员；地面为泥土地面，有车辙痕迹；背景可见塔吊及高层建筑。",
+            "confidence": 1.0,
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--2-2-VISUAL_CHECK-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-2",
+              "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-2-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-2",
+              "judge_dimension": "在满足外观条件时，是否能核验是否存在施工人员进入施工机械作业半径内的情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "施工机械作业时，作业半径内无施工人员进入，现场设置了警戒区域或专人监护。"
+            }
+          }
+        ],
+        "gaps": [
+          "未确认是否设置了警戒区域或安排专人监护，但该信息非判断违规的核心要素，不影响主要合规结论。"
+        ],
+        "next_actions": [
+          "建议补充检查是否有警戒标识或监护人员配置，以全面满足安全规范要求。"
+        ],
+        "rationale": "步骤1: 条款3.11.4(2)-2要求严禁施工人员进入施工机械作业半径内，其判定维度为‘人员是否进入机械作业半径’及‘是否设置警戒区域或专人监护’。当前风险命题关注叉车在基坑附近作业时是否存在人员进入作业半径的风险，与该条款的合规项和判定维度一致，因此applicability=APPLICABLE。\n步骤2: 引用证据EVD-HECK-0-1-1785315876534（VISUAL_CHECK）：叉车位于基坑边缘右侧，处于静止状态，未见操作人员；基坑周边堆放大量钢管、木料及金属构件；叉车作业半径内无施工人员；地面为泥土地面，有车辙痕迹；背景可见塔吊及高层建筑。该证据明确显示作业半径内无施工人员进入，且未提及存在警戒区域或专人监护，但未观察到人员进入已满足核心合规条件。\n步骤3: 对照合规标准：施工机械作业时，作业半径内无施工人员进入即满足基本合规要求。证据中明确指出‘叉车作业半径内无施工人员’，符合合规标准。虽未明确看到警戒区域或专人监护，但条款核心是禁止人员进入，此点已满足。因此sufficiency=YES，observability=YES（可直接观测），consistency=YES（无矛盾信息）。\n步骤4: 根据硬规则，因sufficiency=YES、observability=YES、consistency=YES，且applicability=APPLICABLE，故verdict=PASS。证据充分支持‘无人员进入作业半径’这一关键合规事实，无需额外台账或记录即可核验。",
+        "work_type": "FOUNDATION_PIT"
+      },
+      {
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.3(5)",
+        "clause_text": "基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+        "verdict": "Violation",
+        "citations": [
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785315876135",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；橙色叉车停靠于堆料区旁，距基坑边缘约1.5米；堆料高度超过1米，未见明显支护或隔离措施；背景可见塔吊及高层建筑",
+            "confidence": 1.0,
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-GEOMETRY-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785315876171",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；材料堆置紧邻基坑边，无明显安全距离；橙色叉车停靠于基坑边缘附近，车体距基坑边约1米；材料堆叠杂乱，未见固定措施；地面为裸露土层，有车辙痕迹。",
+            "confidence": 1.0,
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785315877093",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；橙色叉车停靠于基坑边侧，距堆料区约1米；堆料紧邻基坑边缘，无明显防护隔离；地面为裸露土层，未见硬化处理；背景可见高层建筑及塔吊。",
+            "confidence": 1.0,
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_CHECK-2",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785315876135",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；橙色叉车停靠于堆料区旁，距基坑边缘约1.5米；堆料高度超过1米，未见明显支护或隔离措施；背景可见塔吊及高层建筑",
+            "confidence": 1.0,
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-GEOMETRY-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785315876171",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；材料堆置紧邻基坑边，无明显安全距离；橙色叉车停靠于基坑边缘附近，车体距基坑边约1米；材料堆叠杂乱，未见固定措施；地面为裸露土层，有车辙痕迹。",
+            "confidence": 1.0,
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785315877093",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量钢管、木料及金属构件；橙色叉车停靠于基坑边侧，距堆料区约1米；堆料紧邻基坑边缘，无明显防护隔离；地面为裸露土层，未见硬化处理；背景可见高层建筑及塔吊。",
+            "confidence": 1.0,
+            "source_frame_id": "56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_CHECK-2",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "gaps": [
+          "缺乏设计规定的具体安全距离数值，无法精确验证是否满足设计要求。",
+          "未提供施工机械行走路线方案或现场标识，无法确认是否按方案执行。"
+        ],
+        "next_actions": [
+          "获取基坑支护设计图纸，明确材料堆置最小安全距离要求。",
+          "核查施工机械行走路线方案，并确认现场是否按方案设置引导标识或限制区域。",
+          "检查是否有临时支护或隔离措施的安装记录或现场布置。"
+        ],
+        "rationale": "步骤1: 条款3.11.3(5)要求基坑边缘堆置建筑材料距槽边距离必须满足设计规定，禁止堆置弃土，施工机械行走路线须按方案执行。该条款直接针对基坑边缘材料堆放与机械作业的安全控制，与风险命题‘基坑边缘堆放建筑材料及叉车靠近，存在荷载超限导致坍塌风险’属于同一合规项和判定维度，因此applicability=APPLICABLE。\n步骤2: 证据EVD-ETRY-1-1-1785315876135显示基坑边缘堆放大量钢管、木料及金属构件，橙色叉车停靠于堆料区旁，距基坑边缘约1.5米；堆料高度超过1米，未见支护或隔离措施。证据EVD-TAIL-0-1-1785315876171进一步确认材料堆置紧邻基坑边，无明显安全距离，叉车距基坑边约1米，材料堆叠杂乱且无固定措施。证据EVD-HECK-2-1-1785315877093也证实堆料紧邻基坑边缘，无防护隔离，地面未硬化，叉车位于基坑边侧。所有证据均表明材料堆置紧邻基坑边缘，且施工机械（叉车）停靠于基坑边缘附近，未见明确安全距离或支护措施。\n步骤3: 根据条款，堆置材料距槽边距离必须满足设计规定，但证据中未提供任何关于设计规定的具体数值或标识，仅能观察到材料紧邻基坑边缘，无可见安全距离。同时，叉车停靠位置距基坑边约1米，属高风险区域，且未见施工路线规划标识或方案执行痕迹。因此，材料堆置距离不满足设计规定（因无法确认但可推断为不足），施工机械靠近基坑边缘且未按方案执行路径，构成违规。三门控检查：sufficiency=YES（证据足够支持判断），observability=YES（材料与机械位置清晰可见），consistency=YES（各证据描述一致，无冲突）。\n步骤4: 根据硬规则，因条款适用且证据充分可观测且一致，且非台账类条款，故可裁决。由于材料堆置紧邻基坑边缘，无安全距离，叉车靠近基坑边，违反了‘禁止堆置材料距槽边距离不满足设计规定’及‘施工机械行走路线未按方案执行’的要求，因此verdict=VIOLATION。",
+        "work_type": "FOUNDATION_PIT"
+      }
+    ],
+    "l5_metadata": {
+      "iteration": 1
+    },
+    "work_type": "FOUNDATION_PIT"
+  },
+  "artifacts": {
+    "markdown_report_path": "D:\\不知道啊总之新建文件夹\\江老师实验室\\多场景建筑施工安全治理平台\\test\\V2\\safe-checker-main\\reports\\20260729-170520_test_56cd2e1b-91fa-4cc6-a9d0-dbf63ac70183.jpg.md"
+  }
+}

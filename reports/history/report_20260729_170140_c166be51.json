@@ -1,0 +1,2861 @@
+{
+  "history_id": "c166be51-0870-4cb3-a296-df95fb9d681c",
+  "saved_at": "2026-07-29T17:01:40.898689",
+  "input": {
+    "user_id": "4be0643f-1d98-573b-97cd-ca98a65347dd",
+    "user_name": "test",
+    "question": "图中哪里有安全隐患",
+    "uploaded_image_path": "uploaded_images\\f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+    "uploaded_image_filename": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+    "original_image_filename": "before_inspection_470720241488535552_img_1.jpg"
+  },
+  "experiment": {
+    "experiment_name": "470720241488535552",
+    "version": "v1",
+    "note": ""
+  },
+  "workflow": {
+    "query": {
+      "query_id": "query_31e6b4215412",
+      "image_frames": [
+        "uploaded_images\\f3d0937c-9285-41b0-8332-d01ea798407a.jpg"
+      ],
+      "video_frame": "[base64 image data omitted]",
+      "camera_info": {},
+      "timestamp": "2026-07-29T16:58:39.889612",
+      "work_area_info": {},
+      "work_type": "FOUNDATION_PIT",
+      "additional_info": {
+        "frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg"
+      }
+    },
+    "work_type": "FOUNDATION_PIT",
+    "trigger_hits": [
+      {
+        "hit_id": "hit_query_31e6b4215412_0_0",
+        "trigger_id": "基坑-触发器6",
+        "evidence_anchors": [
+          {
+            "frame_id": "frame_0_0",
+            "region": {
+              "label": "堆放在基坑边缘的模板和材料"
+            },
+            "timestamp": "2026-07-29T16:58:55.476827"
+          }
+        ],
+        "visibility_tag": "外观",
+        "confidence": 0.9,
+        "hit_reason_summary": "基坑边缘堆放大量模板、木板及建筑材料，堆置位置靠近基坑边，存在坑边荷载风险。",
+        "query_id": "query_31e6b4215412",
+        "additional_info": {
+          "image_path": "uploaded_images\\f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+          "frame_index": 0,
+          "ledger_state": null
+        }
+      },
+      {
+        "hit_id": "hit_query_31e6b4215412_0_1",
+        "trigger_id": "基坑-触发器8",
+        "evidence_anchors": [
+          {
+            "frame_id": "frame_0_1",
+            "region": {
+              "label": "塔吊"
+            },
+            "timestamp": "2026-07-29T16:58:55.476843"
+          }
+        ],
+        "visibility_tag": "外观",
+        "confidence": 0.85,
+        "hit_reason_summary": "现场可见黄色塔式起重机，位于基坑区域附近，属于施工机械在基坑周边作业。",
+        "query_id": "query_31e6b4215412",
+        "additional_info": {
+          "image_path": "uploaded_images\\f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+          "frame_index": 0,
+          "ledger_state": null
+        }
+      },
+      {
+        "hit_id": "hit_query_31e6b4215412_0_2",
+        "trigger_id": "基坑-触发器2",
+        "evidence_anchors": [
+          {
+            "frame_id": "frame_0_2",
+            "region": {
+              "label": "基坑边缘围挡"
+            },
+            "timestamp": "2026-07-29T16:58:55.476850"
+          }
+        ],
+        "visibility_tag": "外观",
+        "confidence": 0.7,
+        "hit_reason_summary": "基坑边缘设置有黄色围挡和警示标识，但未见连续牢固的防护栏杆，临边防护措施不足。",
+        "query_id": "query_31e6b4215412",
+        "additional_info": {
+          "image_path": "uploaded_images\\f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+          "frame_index": 0,
+          "ledger_state": null
+        }
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "HYPOTHESIS-001",
+        "risk_proposition": "基坑临边防护缺失连续牢固栏杆，存在人员坠落风险",
+        "rulepack_ids": [
+          "JGJ59-3.11.3-2"
+        ],
+        "rulepacks": [
+          {
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.3(2)",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "judge_boundary": {
+              "compliant": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。",
+              "non_compliant": "基坑深度超过2m，但未设置临边防护栏杆，或防护栏杆高度不足1.2m、不连续、不牢固。",
+              "doubtful": "无法确认基坑深度是否超过2m，或防护栏杆设置情况不清晰；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "临边防护",
+              "防护栏杆",
+              "基坑深度",
+              "2m"
+            ],
+            "similar_words": [
+              "基坑临边",
+              "防护措施"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器2",
+                "trigger_name": "看到“基坑边缘/临边/防护栏杆”或深度超过2m的基坑场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补拍基坑临边及防护栏杆整体与细节照片（含参照物显示深度）；确保深度超过2m的基坑周边均已设置连续、牢固、高度不低于1.2m的防护栏杆。"
+          }
+        ],
+        "risk_level": "MEDIUM",
+        "description": "触发器2显示基坑边缘虽有黄色围挡和警示标识，但未设置连续牢固的防护栏杆，临边防护措施不完整，可能导致作业人员失足坠落，属于中等安全风险。",
+        "create_time": "",
+        "related_triggers": [
+          "基坑-触发器2"
+        ]
+      },
+      {
+        "hypothesis_id": "HYPOTHESIS-001",
+        "risk_proposition": "基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险",
+        "rulepack_ids": [
+          "JGJ59-3.11.3-5"
+        ],
+        "rulepacks": [
+          {
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.3(5)",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "judge_boundary": {
+              "compliant": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。",
+              "non_compliant": "基坑边缘堆置建筑材料距槽边距离不满足设计规定，或基坑边堆置弃土，或施工机械行走路线未按方案执行。",
+              "doubtful": "无法确认材料堆置距槽边距离是否满足要求，或施工机械行走路线不明确；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "坑边荷载",
+              "堆置距离",
+              "设计规定",
+              "弃土",
+              "施工机械行走路线"
+            ],
+            "similar_words": [
+              "坑边堆载",
+              "材料堆放",
+              "基坑边缘"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器6",
+                "trigger_name": "看到“坑边堆载/材料堆放/弃土/施工机械”等场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补拍基坑边缘材料堆置及与槽边距离照片（含测量参照物）；严禁基坑边堆置弃土，确保材料堆置距槽边距离满足设计规定。"
+          }
+        ],
+        "risk_level": "HIGH",
+        "description": "触发器6显示基坑边缘堆放了大量模板、木板及建筑材料，堆置位置靠近基坑边，形成显著的侧向荷载。此类行为可能引发基坑边坡失稳或坍塌，严重威胁现场作业人员安全，属于高风险隐患。",
+        "create_time": "",
+        "related_triggers": [
+          "基坑-触发器6"
+        ]
+      }
+    ],
+    "planner": {
+      "pending_tasks": [],
+      "executed_task_traces_from_evidence": [
+        {
+          "task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-TAIL-0-1-1785315554871"
+        },
+        {
+          "task_id": "T--001-.3-5-GEOMETRY-1",
+          "action_type": "GEOMETRY",
+          "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "expect_evidence": "需展示空间相对位置或预估距离",
+            "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-ETRY-1-1-1785315555433"
+        },
+        {
+          "task_id": "T--001-.3-2-VISUAL_CHECK-1",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-1-1-1785315556468"
+        },
+        {
+          "task_id": "T--001-.3-5-VISUAL_CHECK-2",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-2-1-1785315556468"
+        },
+        {
+          "task_id": "T--001-.3-2-GEOMETRY-0",
+          "action_type": "GEOMETRY",
+          "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需展示空间相对位置或预估距离",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-ETRY-0-1-1785315558336"
+        },
+        {
+          "task_id": "REPLAN--001-.3-2-GEOMETRY-1-aa",
+          "action_type": "GEOMETRY",
+          "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需展示空间相对位置或预估距离",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-Y-1-aa-2-1785315591359"
+        },
+        {
+          "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-03",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并确认是否超过2m\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-L-0-03-2-1785315591651"
+        },
+        {
+          "task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-ac",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-K-2-ac-2-1785315591686"
+        },
+        {
+          "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-fb",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的杂物，以暴露防护结构全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-L-0-fb-2-1785315592384"
+        },
+        {
+          "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-a6",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-L-0-a6-2-1785315592572"
+        },
+        {
+          "task_id": "REPLAN--001-.3-2-OCR-0-7b",
+          "action_type": "OCR",
+          "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并记录数据\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需清晰输出文字/数字内容",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-R-0-7b-3-1785315632210"
+        },
+        {
+          "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-7d",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-L-0-7d-3-1785315632374"
+        },
+        {
+          "task_id": "REPLAN--001-.3-2-GEOMETRY-1-88",
+          "action_type": "GEOMETRY",
+          "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需展示空间相对位置或预估距离",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-Y-1-88-3-1785315632584"
+        },
+        {
+          "task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-94",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-K-2-94-3-1785315633038"
+        },
+        {
+          "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-62",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的堆放物，以暴露防护栏杆全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-L-0-62-3-1785315633562"
+        }
+      ]
+    },
+    "rulepack_check_results": [
+      {
+        "result_id": "RES-HYPOTHESIS-001-0",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.3(5)",
+        "clause_text": "基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+        "judge_result": "NON_COMPLIANT",
+        "judge_basis": "步骤1: 条款3.11.3(5)要求基坑边缘堆置建筑材料距槽边最小距离必须满足设计规定，禁止堆置弃土，施工机械行走路线须按方案执行。该条款直接针对基坑边缘材料堆放的安全距离问题，与风险命题‘基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险’属于同一合规项与判定维度，因此applicability=APPLICABLE。\n步骤2: 证据EVD-TAIL-0-1-1785315554871显示，基坑边缘堆放大量木模板及金属板材，堆体距基坑边距离不足1米，且无固定措施、无防滑或隔离设施；证据EVD-ETRY-1-1-1785315555433进一步确认堆体紧邻基坑边，无明显安全距离，部分材料超出防护栏范围；证据EVD-HECK-2-1-1785315556468也指出堆体紧邻基坑边，无安全距离，且无警示标识或隔离措施。三份证据均明确观测到材料堆置位置紧邻基坑边缘，未见符合设计规定的安全距离，亦未见任何隔离或防护措施。\n步骤3: 根据条款，合规标准为堆置材料距槽边距离满足设计规定，且无弃土堆置。当前证据显示堆体距槽边不足1米，且无任何安全距离标识或防护措施，无法确认是否满足设计要求，但可确定其未保持合理安全距离。由于证据明确显示堆体紧邻基坑边，且无隔离措施，已构成对‘禁止堆置’或‘距离不满足’的客观违反。因此sufficiency=YES（证据足够支撑判断），observability=YES（所有关键事实均可观察），consistency=YES（三份证据一致指向相同事实）。\n步骤4: 根据硬规则，因applicability=APPLICABLE，sufficiency=YES，observability=YES，consistency=YES，且无存疑条件触发，最终裁决为VIOLATION。理由是：现场材料堆置紧邻基坑边缘，未保持可见安全距离，且无防护措施，违反了建筑施工安全检查标准3.11.3(5)中关于基坑边缘堆置材料必须满足设计距离的要求。",
+        "judge_confidence": 0.95,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785315554871",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量木模板及金属板材；材料堆叠无固定措施；部分板材锈蚀、破损；堆体距基坑边距离不足1米；未见防滑或隔离设施；背景可见黄色塔吊及围挡",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785315555433",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量模板及建筑材料；堆体紧邻基坑边，无明显安全距离；堆体高度约1.5米，部分材料超出基坑防护栏范围；背景可见黄色塔吊及施工围挡，未见明确标识距槽边最小距离。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785315556468",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量模板及建筑材料；堆体紧邻基坑边，无明显安全距离；材料杂乱堆叠，部分覆盖防雨布；背景可见黄色塔吊及围挡，未见警示标识或隔离措施",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785315554871",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量木模板及金属板材；材料堆叠无固定措施；部分板材锈蚀、破损；堆体距基坑边距离不足1米；未见防滑或隔离设施；背景可见黄色塔吊及围挡",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785315555433",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量模板及建筑材料；堆体紧邻基坑边，无明显安全距离；堆体高度约1.5米，部分材料超出基坑防护栏范围；背景可见黄色塔吊及施工围挡，未见明确标识距槽边最小距离。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785315556468",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量模板及建筑材料；堆体紧邻基坑边，无明显安全距离；材料杂乱堆叠，部分覆盖防雨布；背景可见黄色塔吊及围挡，未见警示标识或隔离措施",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 3,
+          "raw_citations": [
+            "EVD-TAIL-0-1-1785315554871",
+            "EVD-ETRY-1-1-1785315555433",
+            "EVD-HECK-2-1-1785315556468"
+          ],
+          "gaps": [
+            "无法从现有证据中获取设计规定的具体最小安全距离数值，故无法精确比对是否满足设计要求。",
+            "未提供施工机械行走路线信息，无法判断其是否按方案执行。"
+          ],
+          "next_actions": [
+            "调取该基坑工程的设计图纸或专项施工方案，确认设计规定的最小安全距离。",
+            "核查施工机械行走路线是否在方案中明确并实际执行。",
+            "检查是否有临时围挡、警示标志或支撑加固措施用于防止堆载影响基坑稳定性。"
+          ],
+          "rationale_chain": [
+            "步骤1: 条款3.11.3(5)要求基坑边缘堆置建筑材料距槽边最小距离必须满足设计规定，禁止堆置弃土，施工机械行走路线须按方案执行。该条款直接针对基坑边缘材料堆放的安全距离问题，与风险命题‘基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险’属于同一合规项与判定维度，因此applicability=APPLICABLE。",
+            "步骤2: 证据EVD-TAIL-0-1-1785315554871显示，基坑边缘堆放大量木模板及金属板材，堆体距基坑边距离不足1米，且无固定措施、无防滑或隔离设施；证据EVD-ETRY-1-1-1785315555433进一步确认堆体紧邻基坑边，无明显安全距离，部分材料超出防护栏范围；证据EVD-HECK-2-1-1785315556468也指出堆体紧邻基坑边，无安全距离，且无警示标识或隔离措施。三份证据均明确观测到材料堆置位置紧邻基坑边缘，未见符合设计规定的安全距离，亦未见任何隔离或防护措施。",
+            "步骤3: 根据条款，合规标准为堆置材料距槽边距离满足设计规定，且无弃土堆置。当前证据显示堆体距槽边不足1米，且无任何安全距离标识或防护措施，无法确认是否满足设计要求，但可确定其未保持合理安全距离。由于证据明确显示堆体紧邻基坑边，且无隔离措施，已构成对‘禁止堆置’或‘距离不满足’的客观违反。因此sufficiency=YES（证据足够支撑判断），observability=YES（所有关键事实均可观察），consistency=YES（三份证据一致指向相同事实）。",
+            "步骤4: 根据硬规则，因applicability=APPLICABLE，sufficiency=YES，observability=YES，consistency=YES，且无存疑条件触发，最终裁决为VIOLATION。理由是：现场材料堆置紧邻基坑边缘，未保持可见安全距离，且无防护措施，违反了建筑施工安全检查标准3.11.3(5)中关于基坑边缘堆置材料必须满足设计距离的要求。"
+          ],
+          "verifier_status": {
+            "sufficiency": "YES",
+            "observability": "YES",
+            "consistency": "YES"
+          }
+        },
+        "judge_time": "2026-07-29T17:00:56.461984"
+      },
+      {
+        "result_id": "RES-HYPOTHESIS-001-0",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.3(2)",
+        "clause_text": "基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+        "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+        "judge_result": "DOUBTFUL",
+        "judge_basis": "步骤1: 条款3.11.3(2)要求基坑深度超过2m时必须设置符合防护要求的临边防护措施，判定维度为防护栏杆是否存在、连续、牢固、高度不低于1.2m等。该条款与风险命题‘基坑临边防护缺失连续牢固栏杆’属于同一合规项和判定维度，因此applicability=APPLICABLE。\n步骤2: 证据EVD-HECK-1-1-1785315556468、EVD-Y-1-aa-2-1785315591359、EVD-L-0-03-2-1785315591651、EVD-K-2-ac-2-1785315591686、EVD-L-0-fb-2-1785315592384、EVD-L-0-a6-2-1785315592572、EVD-L-0-7d-3-1785315632374、EVD-Y-1-88-3-1785315632584、EVD-K-2-94-3-1785315633038、EVD-L-0-62-3-1785315633562均表明基坑临边区域被大量木板、模板及杂物完全或严重遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网；仅EVD-ETRY-0-1-1785315558336提到可见黄色金属围挡，但其描述为‘部分围挡缺失或未连续设置’，且与基坑边缘有0.5m间隙，未确认是否为规范防护栏杆，且仍受遮挡影响。EVD-R-0-7b-3-1785315632210显示无深度测量数据或标识，无法确认基坑深度是否超过2m。综上，关键防护结构不可见，观测不充分。\n步骤3: 由于所有证据均无法提供关于防护栏杆是否连续、牢固、高度达标或存在完整的视觉信息，且基坑深度无法确认，因此observability=NO。同时，因缺乏足够可验证信息，sufficiency=NO。尽管各证据之间无矛盾（consistency=YES），但因观测不足和信息不充分，无法满足合规或违规的判断条件。\n步骤4: 根据三门控规则：sufficiency=NO → verdict必须为UNCERTAIN；observability=NO → verdict必须为UNCERTAIN。因此最终裁决为UNCERTAIN，原因在于关键防护状态不可观测，且无足够证据支持合规或违规结论。",
+        "judge_confidence": 0.0,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-HECK-1-1-1785315556468",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物覆盖，未见连续牢固的防护栏杆；背景中可见黄色塔吊及施工围挡，但无明显基坑临边防护结构。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-2-VISUAL_CHECK-1",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-0-1-1785315558336",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+            "content": "【目标确认: 是】 基坑临边区域可见黄色金属围挡，部分围挡缺失或未连续设置；围挡高度约1.2m，未见顶部扶手或防护网；围挡与基坑边缘间距约0.5m，存在间隙；背景中塔吊位于围挡后方，未遮挡视线；围挡前方堆放大量木板及杂物，遮挡部分区域。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-2-GEOMETRY-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-Y-1-aa-2-1785315591359",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-GEOMETRY-1-aa",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-03-2-1785315591651",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并确认是否超过2m\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑区域不在视野内，无法测量深度或确认防护栏状态",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-03",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-2-ac-2-1785315591686",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的模板、板材及杂物覆盖，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网；目标区域被遮挡。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-ac",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-fb-2-1785315592384",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的杂物，以暴露防护结构全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物完全遮挡，无法观察到防护结构全貌。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-fb",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-a6-2-1785315592572",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-a6",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-7d-3-1785315632374",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否有扶手/防护网。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-7d",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-Y-1-88-3-1785315632584",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否有扶手/防护网。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-GEOMETRY-1-88",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-2-94-3-1785315633038",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物覆盖，防护栏杆未在视野内显现，无法确认其连续性、高度、固定方式及是否配备扶手或防护网。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-94",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-62-3-1785315633562",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的堆放物，以暴露防护栏杆全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放物覆盖，包括木板、金属板材及编织袋等，无法暴露防护栏杆全貌，遮挡严重。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-62",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-R-0-7b-3-1785315632210",
+            "type": "OCR",
+            "dimension": "OCR",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并记录数据\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+            "content": "【目标确认: 否】 未见基坑深度测量数据或相关标识；画面中无可见的测量工具、标尺或标注信息。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-OCR-0-7b",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD-HECK-1-1-1785315556468",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物覆盖，未见连续牢固的防护栏杆；背景中可见黄色塔吊及施工围挡，但无明显基坑临边防护结构。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-2-VISUAL_CHECK-1",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-0-1-1785315558336",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+            "content": "【目标确认: 是】 基坑临边区域可见黄色金属围挡，部分围挡缺失或未连续设置；围挡高度约1.2m，未见顶部扶手或防护网；围挡与基坑边缘间距约0.5m，存在间隙；背景中塔吊位于围挡后方，未遮挡视线；围挡前方堆放大量木板及杂物，遮挡部分区域。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-2-GEOMETRY-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-Y-1-aa-2-1785315591359",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-GEOMETRY-1-aa",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-03-2-1785315591651",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并确认是否超过2m\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑区域不在视野内，无法测量深度或确认防护栏状态",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-03",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-2-ac-2-1785315591686",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的模板、板材及杂物覆盖，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网；目标区域被遮挡。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-ac",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-fb-2-1785315592384",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的杂物，以暴露防护结构全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物完全遮挡，无法观察到防护结构全貌。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-fb",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-a6-2-1785315592572",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-a6",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-R-0-7b-3-1785315632210",
+            "type": "OCR",
+            "dimension": "OCR",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并记录数据\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+            "content": "【目标确认: 否】 未见基坑深度测量数据或相关标识；画面中无可见的测量工具、标尺或标注信息。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-OCR-0-7b",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-7d-3-1785315632374",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否有扶手/防护网。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-7d",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-Y-1-88-3-1785315632584",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否有扶手/防护网。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-GEOMETRY-1-88",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-2-94-3-1785315633038",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物覆盖，防护栏杆未在视野内显现，无法确认其连续性、高度、固定方式及是否配备扶手或防护网。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-94",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-62-3-1785315633562",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的堆放物，以暴露防护栏杆全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放物覆盖，包括木板、金属板材及编织袋等，无法暴露防护栏杆全貌，遮挡严重。",
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "rulepack_id": "JGJ59-3.11.3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-62",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 3,
+          "raw_citations": [
+            "EVD-HECK-1-1-1785315556468",
+            "EVD-ETRY-0-1-1785315558336",
+            "EVD-Y-1-aa-2-1785315591359",
+            "EVD-L-0-03-2-1785315591651",
+            "EVD-K-2-ac-2-1785315591686",
+            "EVD-L-0-fb-2-1785315592384",
+            "EVD-L-0-a6-2-1785315592572",
+            "EVD-L-0-7d-3-1785315632374",
+            "EVD-Y-1-88-3-1785315632584",
+            "EVD-K-2-94-3-1785315633038",
+            "EVD-L-0-62-3-1785315633562",
+            "EVD-R-0-7b-3-1785315632210"
+          ],
+          "gaps": [
+            "无法确认基坑实际深度是否超过2m",
+            "无法确认临边防护栏杆是否存在、是否连续、是否牢固、高度是否达标",
+            "无法确认防护栏杆是否配备扶手或防护网"
+          ],
+          "next_actions": [
+            "清理基坑临边区域堆放物，暴露防护结构全貌",
+            "使用测量工具现场测量基坑深度并记录",
+            "拍摄防护栏杆连续性、高度、固定方式的清晰照片以供核验"
+          ],
+          "rationale_chain": [
+            "步骤1: 条款3.11.3(2)要求基坑深度超过2m时必须设置符合防护要求的临边防护措施，判定维度为防护栏杆是否存在、连续、牢固、高度不低于1.2m等。该条款与风险命题‘基坑临边防护缺失连续牢固栏杆’属于同一合规项和判定维度，因此applicability=APPLICABLE。",
+            "步骤2: 证据EVD-HECK-1-1-1785315556468、EVD-Y-1-aa-2-1785315591359、EVD-L-0-03-2-1785315591651、EVD-K-2-ac-2-1785315591686、EVD-L-0-fb-2-1785315592384、EVD-L-0-a6-2-1785315592572、EVD-L-0-7d-3-1785315632374、EVD-Y-1-88-3-1785315632584、EVD-K-2-94-3-1785315633038、EVD-L-0-62-3-1785315633562均表明基坑临边区域被大量木板、模板及杂物完全或严重遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网；仅EVD-ETRY-0-1-1785315558336提到可见黄色金属围挡，但其描述为‘部分围挡缺失或未连续设置’，且与基坑边缘有0.5m间隙，未确认是否为规范防护栏杆，且仍受遮挡影响。EVD-R-0-7b-3-1785315632210显示无深度测量数据或标识，无法确认基坑深度是否超过2m。综上，关键防护结构不可见，观测不充分。",
+            "步骤3: 由于所有证据均无法提供关于防护栏杆是否连续、牢固、高度达标或存在完整的视觉信息，且基坑深度无法确认，因此observability=NO。同时，因缺乏足够可验证信息，sufficiency=NO。尽管各证据之间无矛盾（consistency=YES），但因观测不足和信息不充分，无法满足合规或违规的判断条件。",
+            "步骤4: 根据三门控规则：sufficiency=NO → verdict必须为UNCERTAIN；observability=NO → verdict必须为UNCERTAIN。因此最终裁决为UNCERTAIN，原因在于关键防护状态不可观测，且无足够证据支持合规或违规结论。"
+          ],
+          "verifier_status": {
+            "sufficiency": "NO",
+            "observability": "NO",
+            "consistency": "YES"
+          },
+          "minor_rules": [
+            {
+              "minor_rule_id": "JGJ311-6.5.1-03",
+              "content": "孔口周边必须设置护栏，护壁高度不应小于0.8m",
+              "verdict": "DOUBTFUL",
+              "reason": "图片中可见施工现场堆放大量建筑材料，如木板、金属板材等，但未清晰显示孔口位置及其周边防护设施。虽然背景中存在黄色围挡和施工设备，但无法确认是否存在孔口，也无法判断其周边是否设置了护栏或护壁高度是否达到0.8m。因此，无法确定该小规则是否满足。",
+              "confidence": 0.3
+            },
+            {
+              "minor_rule_id": "JGJ311-11.2.1-01",
+              "content": "基坑工程应按设计要求进行地面硬化，并在周边设置防水围挡和防护栏杆",
+              "verdict": "NON_COMPLIANT",
+              "reason": "从图片中可见，基坑周边区域堆放了大量建筑材料和废料，地面未进行硬化处理，且未见明显的防水围挡和防护栏杆。现场存在明显的安全隐患，不符合JGJ 311-2013第11.2.1条关于基坑工程应按设计要求进行地面硬化，并在周边设置防水围挡和防护栏杆的规定。",
+              "confidence": 0.95
+            },
+            {
+              "minor_rule_id": "JGJ311-11.2.5-01",
+              "content": "基坑临边、临空位置及周边危险部位，应设置明显的安全警示标识，并应安装可靠围挡和防护",
+              "verdict": "DOUBTFUL",
+              "reason": "从图片中可见，施工现场存在大量堆放的建筑材料和设备，背景中有一台塔吊和部分围挡结构。虽然在基坑周边区域可以看到黄色的围挡，但围挡是否连续、牢固以及是否覆盖所有临边临空位置尚不明确。此外，未明显看到安全警示标识（如警告牌、警戒线等）设置在危险部位。因此，无法确定是否完全满足‘设置明显的安全警示标识’及‘可靠围挡防护’的要求，故判定为存疑。",
+              "confidence": 0.65
+            }
+          ]
+        },
+        "judge_time": "2026-07-29T17:01:05.926473"
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "EVD-TAIL-0-1-1785315554871",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "content": "【目标确认: 是】 基坑边缘堆放大量木模板及金属板材；材料堆叠无固定措施；部分板材锈蚀、破损；堆体距基坑边距离不足1米；未见防滑或隔离设施；背景可见黄色塔吊及围挡",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        }
+      },
+      {
+        "evidence_id": "EVD-ETRY-1-1-1785315555433",
+        "type": "GEOMETRY",
+        "dimension": "GEOMETRY",
+        "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "content": "【目标确认: 是】 基坑边缘堆放大量模板及建筑材料；堆体紧邻基坑边，无明显安全距离；堆体高度约1.5米，部分材料超出基坑防护栏范围；背景可见黄色塔吊及施工围挡，未见明确标识距槽边最小距离。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-5-GEOMETRY-1",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-1-1-1785315556468",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+        "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物覆盖，未见连续牢固的防护栏杆；背景中可见黄色塔吊及施工围挡，但无明显基坑临边防护结构。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-2-VISUAL_CHECK-1",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-2-1-1785315556468",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "content": "【目标确认: 是】 基坑边缘堆放大量模板及建筑材料；堆体紧邻基坑边，无明显安全距离；材料杂乱堆叠，部分覆盖防雨布；背景可见黄色塔吊及围挡，未见警示标识或隔离措施",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        }
+      },
+      {
+        "evidence_id": "EVD-ETRY-0-1-1785315558336",
+        "type": "GEOMETRY",
+        "dimension": "GEOMETRY",
+        "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+        "content": "【目标确认: 是】 基坑临边区域可见黄色金属围挡，部分围挡缺失或未连续设置；围挡高度约1.2m，未见顶部扶手或防护网；围挡与基坑边缘间距约0.5m，存在间隙；背景中塔吊位于围挡后方，未遮挡视线；围挡前方堆放大量木板及杂物，遮挡部分区域。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-2-GEOMETRY-0",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-Y-1-aa-2-1785315591359",
+        "type": "GEOMETRY",
+        "dimension": "GEOMETRY",
+        "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+        "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001-.3-2-GEOMETRY-1-aa",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-L-0-03-2-1785315591651",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并确认是否超过2m\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+        "content": "【目标确认: 否】 基坑区域不在视野内，无法测量深度或确认防护栏状态",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-03",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-K-2-ac-2-1785315591686",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+        "content": "【目标确认: 否】 基坑临边区域被大量堆放的模板、板材及杂物覆盖，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网；目标区域被遮挡。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-ac",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-L-0-fb-2-1785315592384",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的杂物，以暴露防护结构全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+        "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物完全遮挡，无法观察到防护结构全貌。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-fb",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-L-0-a6-2-1785315592572",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+        "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-a6",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-R-0-7b-3-1785315632210",
+        "type": "OCR",
+        "dimension": "OCR",
+        "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并记录数据\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+        "content": "【目标确认: 否】 未见基坑深度测量数据或相关标识；画面中无可见的测量工具、标尺或标注信息。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰输出文字/数字内容",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001-.3-2-OCR-0-7b",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰输出文字/数字内容",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-L-0-7d-3-1785315632374",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+        "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否有扶手/防护网。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-7d",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-Y-1-88-3-1785315632584",
+        "type": "GEOMETRY",
+        "dimension": "GEOMETRY",
+        "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+        "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否有扶手/防护网。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001-.3-2-GEOMETRY-1-88",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-K-2-94-3-1785315633038",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+        "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物覆盖，防护栏杆未在视野内显现，无法确认其连续性、高度、固定方式及是否配备扶手或防护网。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-94",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-L-0-62-3-1785315633562",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的堆放物，以暴露防护栏杆全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+        "content": "【目标确认: 否】 基坑临边区域被大量堆放物覆盖，包括木板、金属板材及编织袋等，无法暴露防护栏杆全貌，遮挡严重。",
+        "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-62",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-2",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+        }
+      }
+    ],
+    "critic_report_path": "D:\\不知道啊总之新建文件夹\\江老师实验室\\多场景建筑施工安全治理平台\\test\\V2\\safe-checker-main\\workflow\\workflow_nodes\\../reports/critic\\critic_report_20260729_170140.md",
+    "error": null
+  },
+  "final_report": {
+    "final_report_id": "REPORT_f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+    "frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+    "frame_desc": "",
+    "report_generate_time": "2026-07-29T17:01:22.914480",
+    "final_result": "NON_COMPLIANT",
+    "result_statistics": {
+      "compliant": 0,
+      "non_compliant": 1,
+      "doubtful": 1,
+      "total": 2
+    },
+    "priority_level": "HIGH",
+    "priority_basis": "发现 1 项违规，建议立即整改。",
+    "non_compliant_list": [
+      "JGJ59-3.11.3-5"
+    ],
+    "doubtful_list": [
+      "JGJ59-3.11.3-2"
+    ],
+    "comprehensive_suggestion": "1. [违规] JGJ59-3.11.3-5: 建议立即整改。\n2. [存疑] JGJ59-3.11.3-2，建议：清理基坑临边区域堆放物，暴露防护结构全貌",
+    "rule_adjudications": [
+      {
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.3(5)",
+        "clause_text": "基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+        "verdict": "Violation",
+        "citations": [
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785315554871",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量木模板及金属板材；材料堆叠无固定措施；部分板材锈蚀、破损；堆体距基坑边距离不足1米；未见防滑或隔离设施；背景可见黄色塔吊及围挡",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785315555433",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量模板及建筑材料；堆体紧邻基坑边，无明显安全距离；堆体高度约1.5米，部分材料超出基坑防护栏范围；背景可见黄色塔吊及施工围挡，未见明确标识距槽边最小距离。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-GEOMETRY-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785315556468",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量模板及建筑材料；堆体紧邻基坑边，无明显安全距离；材料杂乱堆叠，部分覆盖防雨布；背景可见黄色塔吊及围挡，未见警示标识或隔离措施",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_CHECK-2",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785315554871",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量木模板及金属板材；材料堆叠无固定措施；部分板材锈蚀、破损；堆体距基坑边距离不足1米；未见防滑或隔离设施；背景可见黄色塔吊及围挡",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785315555433",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量模板及建筑材料；堆体紧邻基坑边，无明显安全距离；堆体高度约1.5米，部分材料超出基坑防护栏范围；背景可见黄色塔吊及施工围挡，未见明确标识距槽边最小距离。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-GEOMETRY-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785315556468",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放大量模板及建筑材料；堆体紧邻基坑边，无明显安全距离；材料杂乱堆叠，部分覆盖防雨布；背景可见黄色塔吊及围挡，未见警示标识或隔离措施",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_CHECK-2",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "gaps": [
+          "无法从现有证据中获取设计规定的具体最小安全距离数值，故无法精确比对是否满足设计要求。",
+          "未提供施工机械行走路线信息，无法判断其是否按方案执行。"
+        ],
+        "next_actions": [
+          "调取该基坑工程的设计图纸或专项施工方案，确认设计规定的最小安全距离。",
+          "核查施工机械行走路线是否在方案中明确并实际执行。",
+          "检查是否有临时围挡、警示标志或支撑加固措施用于防止堆载影响基坑稳定性。"
+        ],
+        "rationale": "步骤1: 条款3.11.3(5)要求基坑边缘堆置建筑材料距槽边最小距离必须满足设计规定，禁止堆置弃土，施工机械行走路线须按方案执行。该条款直接针对基坑边缘材料堆放的安全距离问题，与风险命题‘基坑边缘堆放大量模板和建筑材料，存在坑边超载导致坍塌的风险’属于同一合规项与判定维度，因此applicability=APPLICABLE。\n步骤2: 证据EVD-TAIL-0-1-1785315554871显示，基坑边缘堆放大量木模板及金属板材，堆体距基坑边距离不足1米，且无固定措施、无防滑或隔离设施；证据EVD-ETRY-1-1-1785315555433进一步确认堆体紧邻基坑边，无明显安全距离，部分材料超出防护栏范围；证据EVD-HECK-2-1-1785315556468也指出堆体紧邻基坑边，无安全距离，且无警示标识或隔离措施。三份证据均明确观测到材料堆置位置紧邻基坑边缘，未见符合设计规定的安全距离，亦未见任何隔离或防护措施。\n步骤3: 根据条款，合规标准为堆置材料距槽边距离满足设计规定，且无弃土堆置。当前证据显示堆体距槽边不足1米，且无任何安全距离标识或防护措施，无法确认是否满足设计要求，但可确定其未保持合理安全距离。由于证据明确显示堆体紧邻基坑边，且无隔离措施，已构成对‘禁止堆置’或‘距离不满足’的客观违反。因此sufficiency=YES（证据足够支撑判断），observability=YES（所有关键事实均可观察），consistency=YES（三份证据一致指向相同事实）。\n步骤4: 根据硬规则，因applicability=APPLICABLE，sufficiency=YES，observability=YES，consistency=YES，且无存疑条件触发，最终裁决为VIOLATION。理由是：现场材料堆置紧邻基坑边缘，未保持可见安全距离，且无防护措施，违反了建筑施工安全检查标准3.11.3(5)中关于基坑边缘堆置材料必须满足设计距离的要求。",
+        "work_type": "FOUNDATION_PIT"
+      },
+      {
+        "rulepack_id": "JGJ59-3.11.3-2",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.3(2)",
+        "clause_text": "基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+        "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+        "verdict": "Uncertain",
+        "citations": [
+          {
+            "evidence_id": "EVD-HECK-1-1-1785315556468",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物覆盖，未见连续牢固的防护栏杆；背景中可见黄色塔吊及施工围挡，但无明显基坑临边防护结构。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-2-VISUAL_CHECK-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-2-VISUAL_CHECK-1",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-0-1-1785315558336",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+            "content": "【目标确认: 是】 基坑临边区域可见黄色金属围挡，部分围挡缺失或未连续设置；围挡高度约1.2m，未见顶部扶手或防护网；围挡与基坑边缘间距约0.5m，存在间隙；背景中塔吊位于围挡后方，未遮挡视线；围挡前方堆放大量木板及杂物，遮挡部分区域。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-2-GEOMETRY-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-2-GEOMETRY-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-Y-1-aa-2-1785315591359",
+            "dimension": "GEOMETRY",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-GEOMETRY-1-aa",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-GEOMETRY-1-aa",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-03-2-1785315591651",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并确认是否超过2m\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑区域不在视野内，无法测量深度或确认防护栏状态",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-03",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-03",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-2-ac-2-1785315591686",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的模板、板材及杂物覆盖，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网；目标区域被遮挡。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-ac",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-ac",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-fb-2-1785315592384",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的杂物，以暴露防护结构全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物完全遮挡，无法观察到防护结构全貌。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-fb",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-fb",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-a6-2-1785315592572",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-a6",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-a6",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-7d-3-1785315632374",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否有扶手/防护网。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-7d",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-7d",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-Y-1-88-3-1785315632584",
+            "dimension": "GEOMETRY",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否有扶手/防护网。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-GEOMETRY-1-88",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-GEOMETRY-1-88",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-2-94-3-1785315633038",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物覆盖，防护栏杆未在视野内显现，无法确认其连续性、高度、固定方式及是否配备扶手或防护网。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-94",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-94",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-62-3-1785315633562",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的堆放物，以暴露防护栏杆全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放物覆盖，包括木板、金属板材及编织袋等，无法暴露防护栏杆全貌，遮挡严重。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-62",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-62",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-R-0-7b-3-1785315632210",
+            "dimension": "OCR",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并记录数据\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+            "content": "【目标确认: 否】 未见基坑深度测量数据或相关标识；画面中无可见的测量工具、标尺或标注信息。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-OCR-0-7b",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-OCR-0-7b",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD-HECK-1-1-1785315556468",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物覆盖，未见连续牢固的防护栏杆；背景中可见黄色塔吊及施工围挡，但无明显基坑临边防护结构。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-2-VISUAL_CHECK-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-2-VISUAL_CHECK-1",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-0-1-1785315558336",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑施工深度超过2m的必须有符合防护要求的临边防护措施。",
+            "content": "【目标确认: 是】 基坑临边区域可见黄色金属围挡，部分围挡缺失或未连续设置；围挡高度约1.2m，未见顶部扶手或防护网；围挡与基坑边缘间距约0.5m，存在间隙；背景中塔吊位于围挡后方，未遮挡视线；围挡前方堆放大量木板及杂物，遮挡部分区域。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-2-GEOMETRY-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-2-GEOMETRY-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-Y-1-aa-2-1785315591359",
+            "dimension": "GEOMETRY",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-GEOMETRY-1-aa",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-GEOMETRY-1-aa",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-03-2-1785315591651",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并确认是否超过2m\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑区域不在视野内，无法测量深度或确认防护栏状态",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-03",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-03",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-2-ac-2-1785315591686",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的模板、板材及杂物覆盖，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网；目标区域被遮挡。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-ac",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-ac",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-fb-2-1785315592384",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的杂物，以暴露防护结构全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物完全遮挡，无法观察到防护结构全貌。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-fb",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-fb",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-a6-2-1785315592572",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄清晰照片或视频，验证防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-a6",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-a6",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-R-0-7b-3-1785315632210",
+            "dimension": "OCR",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：测量基坑深度并记录数据\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+            "content": "【目标确认: 否】 未见基坑深度测量数据或相关标识；画面中无可见的测量工具、标尺或标注信息。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-OCR-0-7b",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-OCR-0-7b",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-7d-3-1785315632374",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否有扶手/防护网。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-7d",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-7d",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-Y-1-88-3-1785315632584",
+            "dimension": "GEOMETRY",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的板材及杂物遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否有扶手/防护网。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-GEOMETRY-1-88",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-GEOMETRY-1-88",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-2-94-3-1785315633038",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：拍摄防护栏杆连续性、高度、固定方式及是否有扶手/防护网的清晰照片\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放的木板、模板及杂物覆盖，防护栏杆未在视野内显现，无法确认其连续性、高度、固定方式及是否配备扶手或防护网。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-94",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_CHECK-2-94",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-62-3-1785315633562",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑临边防护缺失连续牢固栏杆，存在人员坠落风险\n【L5补证痛点】【L5补证要求】针对假设[基坑临边防护缺失连续牢固栏杆，存在人员坠落风险]：清理基坑临边区域的堆放物，以暴露防护栏杆全貌\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 基坑临边区域被大量堆放物覆盖，包括木板、金属板材及编织袋等，无法暴露防护栏杆全貌，遮挡严重。",
+            "confidence": 1.0,
+            "source_frame_id": "f3d0937c-9285-41b0-8332-d01ea798407a.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-62",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001-.3-2-VISUAL_DETAIL-0-62",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-2",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑施工深度超过2m时，临边是否设置了符合防护要求的防护措施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑深度超过2m，且基坑临边已按规范要求设置防护栏杆，防护栏杆高度不低于1.2m，设置连续、牢固，符合防护要求。"
+            }
+          }
+        ],
+        "gaps": [
+          "无法确认基坑实际深度是否超过2m",
+          "无法确认临边防护栏杆是否存在、是否连续、是否牢固、高度是否达标",
+          "无法确认防护栏杆是否配备扶手或防护网"
+        ],
+        "next_actions": [
+          "清理基坑临边区域堆放物，暴露防护结构全貌",
+          "使用测量工具现场测量基坑深度并记录",
+          "拍摄防护栏杆连续性、高度、固定方式的清晰照片以供核验"
+        ],
+        "rationale": "步骤1: 条款3.11.3(2)要求基坑深度超过2m时必须设置符合防护要求的临边防护措施，判定维度为防护栏杆是否存在、连续、牢固、高度不低于1.2m等。该条款与风险命题‘基坑临边防护缺失连续牢固栏杆’属于同一合规项和判定维度，因此applicability=APPLICABLE。\n步骤2: 证据EVD-HECK-1-1-1785315556468、EVD-Y-1-aa-2-1785315591359、EVD-L-0-03-2-1785315591651、EVD-K-2-ac-2-1785315591686、EVD-L-0-fb-2-1785315592384、EVD-L-0-a6-2-1785315592572、EVD-L-0-7d-3-1785315632374、EVD-Y-1-88-3-1785315632584、EVD-K-2-94-3-1785315633038、EVD-L-0-62-3-1785315633562均表明基坑临边区域被大量木板、模板及杂物完全或严重遮挡，无法观察到防护栏杆的连续性、高度、固定方式及是否配备扶手或防护网；仅EVD-ETRY-0-1-1785315558336提到可见黄色金属围挡，但其描述为‘部分围挡缺失或未连续设置’，且与基坑边缘有0.5m间隙，未确认是否为规范防护栏杆，且仍受遮挡影响。EVD-R-0-7b-3-1785315632210显示无深度测量数据或标识，无法确认基坑深度是否超过2m。综上，关键防护结构不可见，观测不充分。\n步骤3: 由于所有证据均无法提供关于防护栏杆是否连续、牢固、高度达标或存在完整的视觉信息，且基坑深度无法确认，因此observability=NO。同时，因缺乏足够可验证信息，sufficiency=NO。尽管各证据之间无矛盾（consistency=YES），但因观测不足和信息不充分，无法满足合规或违规的判断条件。\n步骤4: 根据三门控规则：sufficiency=NO → verdict必须为UNCERTAIN；observability=NO → verdict必须为UNCERTAIN。因此最终裁决为UNCERTAIN，原因在于关键防护状态不可观测，且无足够证据支持合规或违规结论。",
+        "work_type": "FOUNDATION_PIT"
+      }
+    ],
+    "l5_metadata": {
+      "iteration": 3
+    },
+    "work_type": "FOUNDATION_PIT"
+  },
+  "artifacts": {
+    "markdown_report_path": "D:\\不知道啊总之新建文件夹\\江老师实验室\\多场景建筑施工安全治理平台\\test\\V2\\safe-checker-main\\reports\\20260729-170140_test_f3d0937c-9285-41b0-8332-d01ea798407a.jpg.md"
+  }
+}

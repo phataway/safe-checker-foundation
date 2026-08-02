@@ -1,0 +1,307 @@
+{
+  "major_rule_id": "JGJ59-3.11.3-4",
+  "major_rule_name": "基坑降排水",
+  "source": "JGJ 59-2011 第3.11.3(4)条",
+  "total_count": 23,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-7.1.2-01",
+      "content": "降排水施工方案应包含各种泵的扬程、功率，排水管路尺寸、路线等",
+      "source": "JGJ 311-2013 第7.1.2条",
+      "judge_boundary": {
+        "compliant": "降排水施工方案内容完整，包含泵的扬程、功率，排水管路尺寸、路线等",
+        "non_compliant": "降排水施工方案未包含泵的扬程、功率，排水管路尺寸、路线等关键信息",
+        "doubtful": "降排水施工方案内容不完整"
+      },
+      "keywords": ["降排水方案", "水泵扬程", "排水管路"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "编制完整的降排水施工方案，明确泵的扬程、功率，排水管路尺寸、路线等"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.1.5-01",
+      "content": "抽水应采取措施控制出水含砂量",
+      "source": "JGJ 311-2013 第7.1.5条",
+      "judge_boundary": {
+        "compliant": "抽水系统已采取措施控制出水含砂量，含砂量满足设计要求",
+        "non_compliant": "抽水系统出水含砂量超标",
+        "doubtful": "无法确认出水含砂量是否满足要求"
+      },
+      "keywords": ["出水含砂量", "控制措施"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "抽水时采取控制出水含砂量的措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.1.7-01",
+      "content": "当坑底下部的承压水影响到基坑安全时，应采取坑底土体加固或降低承压水头等措施",
+      "source": "JGJ 311-2013 第7.1.7条",
+      "judge_boundary": {
+        "compliant": "坑底承压水影响安全时已采取坑底土体加固或降低承压水头等措施",
+        "non_compliant": "坑底承压水影响安全时未采取处理措施",
+        "doubtful": "无法确认承压水是否影响基坑安全"
+      },
+      "keywords": ["承压水", "坑底土体加固", "降低承压水头"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "坑底承压水影响安全时采取坑底土体加固或降低承压水头等措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.1.10-01",
+      "content": "基坑降水期间应根据施工组织设计配备发电机组",
+      "source": "JGJ 311-2013 第7.1.10条",
+      "judge_boundary": {
+        "compliant": "降水期间已配备发电机组",
+        "non_compliant": "降水期间未配备发电机组",
+        "doubtful": "无法确认是否配备发电机组"
+      },
+      "keywords": ["降水", "发电机组", "备用电源"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "基坑降水期间配备发电机组，防止停电影响降水"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.2.1-01",
+      "content": "排水沟和集水井宜布置于地下结构外侧，距坡脚不宜小于0.5m",
+      "source": "JGJ 311-2013 第7.2.1条",
+      "judge_boundary": {
+        "compliant": "排水沟和集水井布置于地下结构外侧，距坡脚≥0.5m",
+        "non_compliant": "排水沟和集水井距坡脚不足0.5m",
+        "doubtful": "无法确认排水沟和集水井位置"
+      },
+      "keywords": ["排水沟", "集水井", "距坡脚", "0.5m"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "排水沟和集水井布置于地下结构外侧，距坡脚不小于0.5m"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.2.2-01",
+      "content": "排水沟底宽不宜小于300mm",
+      "source": "JGJ 311-2013 第7.2.2(1)条",
+      "judge_boundary": {
+        "compliant": "排水沟底宽≥300mm",
+        "non_compliant": "排水沟底宽不足300mm",
+        "doubtful": "无法确认排水沟底宽"
+      },
+      "keywords": ["排水沟", "底宽", "300mm"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "排水沟底宽不小于300mm"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.2.2-02",
+      "content": "集水井直径不宜小于0.6m，底面应比排水沟沟底深0.5m，间距不宜大于30m",
+      "source": "JGJ 311-2013 第7.2.2(2)条",
+      "judge_boundary": {
+        "compliant": "集水井直径≥0.6m，底面比排水沟沟底深≥0.5m，间距≤30m",
+        "non_compliant": "集水井直径不足0.6m，或深度不足0.5m，或间距超过30m",
+        "doubtful": "无法确认集水井尺寸或间距"
+      },
+      "keywords": ["集水井", "直径", "深度", "间距"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "集水井直径不小于0.6m，底面比排水沟沟底深0.5m，间距不大于30m"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.2.5-01",
+      "content": "轻型井点降水系统真空泵的真空度应达到0.08MPa及以上",
+      "source": "JGJ 311-2013 第7.2.5(2)条",
+      "judge_boundary": {
+        "compliant": "轻型井点真空泵真空度≥0.08MPa",
+        "non_compliant": "轻型井点真空泵真空度<0.08MPa",
+        "doubtful": "无法确认真空度数值"
+      },
+      "keywords": ["轻型井点", "真空泵", "真空度", "0.08MPa"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "轻型井点降水系统真空泵真空度达到0.08MPa及以上"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.2.5-02",
+      "content": "管井降水正式抽水宜在预抽水3d后进行",
+      "source": "JGJ 311-2013 第7.2.5(3)条",
+      "judge_boundary": {
+        "compliant": "管井降水正式抽水在预抽水3d后进行",
+        "non_compliant": "管井降水正式抽水在预抽水不足3d后进行",
+        "doubtful": "无法确认预抽水时间"
+      },
+      "keywords": ["管井降水", "预抽水", "3d"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "管井降水正式抽水应在预抽水3d后进行"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.2.5-03",
+      "content": "真空降水管井井点使用时抽水应连续，不得停泵",
+      "source": "JGJ 311-2013 第7.2.5(4)条",
+      "judge_boundary": {
+        "compliant": "真空降水管井抽水连续运行，未停泵",
+        "non_compliant": "真空降水管井抽水中断停泵",
+        "doubtful": "无法确认抽水是否连续"
+      },
+      "keywords": ["真空降水", "管井", "连续抽水", "不得停泵"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "真空降水管井抽水应连续，不得停泵"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.2.6-01",
+      "content": "降水运行阶段应有专人值班，应对降排水系统进行定期巡察",
+      "source": "JGJ 311-2013 第7.2.6条",
+      "judge_boundary": {
+        "compliant": "降水运行阶段有专人值班并定期巡察",
+        "non_compliant": "降水运行阶段无专人值班或未定期巡察",
+        "doubtful": "值班和巡察记录不完整"
+      },
+      "keywords": ["降水运行", "专人值班", "定期巡察"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "降水运行阶段有专人值班，定期巡察降排水系统"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.3.1-01",
+      "content": "高压喷射注浆法作为局部截水帷幕时，喷浆下沉或提升速度不应大于100mm/min",
+      "source": "JGJ 311-2013 第7.3.1(1)条",
+      "judge_boundary": {
+        "compliant": "高压喷射注浆喷浆下沉或提升速度≤100mm/min",
+        "non_compliant": "高压喷射注浆喷浆下沉或提升速度>100mm/min",
+        "doubtful": "无法确认喷浆速度"
+      },
+      "keywords": ["高压喷射注浆", "截水帷幕", "喷浆速度", "100mm/min"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "高压喷射注浆作为截水帷幕时，喷浆速度不大于100mm/min"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.3.3-01",
+      "content": "三轴水泥土搅拌桩截水帷幕应采用套接孔法施工，相邻桩的搭接时间间隔不宜大于24h",
+      "source": "JGJ 311-2013 第7.3.3(1)条",
+      "judge_boundary": {
+        "compliant": "三轴搅拌桩采用套接孔法施工，相邻桩搭接间隔≤24h",
+        "non_compliant": "三轴搅拌桩相邻桩搭接间隔>24h",
+        "doubtful": "无法确认搭接间隔时间"
+      },
+      "keywords": ["三轴搅拌桩", "套接孔法", "搭接间隔", "24h"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "三轴搅拌桩截水帷幕采用套接孔法施工，相邻桩搭接间隔不宜大于24h"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.3.3-02",
+      "content": "当帷幕墙前设置混凝土排桩时，宜先施工截水帷幕",
+      "source": "JGJ 311-2013 第7.3.3(2)条",
+      "judge_boundary": {
+        "compliant": "先施工截水帷幕，后施工混凝土排桩",
+        "non_compliant": "先施工混凝土排桩，后施工截水帷幕",
+        "doubtful": "无法确认施工顺序"
+      },
+      "keywords": ["截水帷幕", "混凝土排桩", "施工顺序"],
+      "triggers": ["基坑-触发器5", "基坑-触发器3"],
+      "disposal_suggestion": "帷幕墙前设置混凝土排桩时宜先施工截水帷幕"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.3.4-01",
+      "content": "钢板桩拔除后的桩孔应采用注浆回填",
+      "source": "JGJ 311-2013 第7.3.4(2)条",
+      "judge_boundary": {
+        "compliant": "钢板桩拔除后已注浆回填桩孔",
+        "non_compliant": "钢板桩拔除后未注浆回填桩孔",
+        "doubtful": "无法确认桩孔是否回填"
+      },
+      "keywords": ["钢板桩拔除", "注浆回填"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "钢板桩拔除后桩孔应采用注浆回填"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.3.6-01",
+      "content": "冻结法截水帷幕施工应具备可靠稳定的电源和预备电源",
+      "source": "JGJ 311-2013 第7.3.6(1)条",
+      "judge_boundary": {
+        "compliant": "冻结法施工已配备可靠稳定电源和预备电源",
+        "non_compliant": "冻结法施工未配备可靠稳定电源或预备电源",
+        "doubtful": "无法确认电源配置"
+      },
+      "keywords": ["冻结法", "截水帷幕", "电源", "预备电源"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "冻结法截水帷幕施工配备可靠稳定电源和预备电源"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.3.6-02",
+      "content": "冻结站正式运转后不得无故停止或减少供冷",
+      "source": "JGJ 311-2013 第7.3.6(3)条",
+      "judge_boundary": {
+        "compliant": "冻结站运转后持续供冷",
+        "non_compliant": "冻结站运转后无故停止或减少供冷",
+        "doubtful": "无法确认冻结站运行状态"
+      },
+      "keywords": ["冻结站", "供冷", "不得停止"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "冻结站正式运转后不得无故停止或减少供冷"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.3.7-01",
+      "content": "截水帷幕深度应满足设计要求",
+      "source": "JGJ 311-2013 第7.3.7(1)条",
+      "judge_boundary": {
+        "compliant": "截水帷幕深度满足设计要求",
+        "non_compliant": "截水帷幕深度不满足设计要求",
+        "doubtful": "无法确认帷幕深度"
+      },
+      "keywords": ["截水帷幕", "深度", "设计要求"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "截水帷幕深度应满足设计要求"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.3.7-02",
+      "content": "严禁土方开挖和运输破坏截水帷幕",
+      "source": "JGJ 311-2013 第7.3.7(6)条",
+      "judge_boundary": {
+        "compliant": "土方开挖和运输未破坏截水帷幕",
+        "non_compliant": "土方开挖和运输破坏了截水帷幕",
+        "doubtful": "无法确认截水帷幕是否完好"
+      },
+      "keywords": ["土方开挖", "土方运输", "截水帷幕", "严禁破坏"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "土方开挖和运输时不得破坏截水帷幕"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.3.8-01",
+      "content": "截水措施失效时，可采用压密注浆、聚氨酯注浆等方法堵漏",
+      "source": "JGJ 311-2013 第7.3.8(2)条",
+      "judge_boundary": {
+        "compliant": "截水措施失效时已采取压密注浆或聚氨酯注浆等方法堵漏",
+        "non_compliant": "截水措施失效时未采取堵漏措施",
+        "doubtful": "无法确认是否采取堵漏措施"
+      },
+      "keywords": ["截水失效", "压密注浆", "聚氨酯注浆", "堵漏"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "截水措施失效时采用压密注浆、聚氨酯注浆等方法堵漏"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.4.2-01",
+      "content": "回灌点应布置在被保护建筑与降水井之间",
+      "source": "JGJ 311-2013 第7.4.2条",
+      "judge_boundary": {
+        "compliant": "回灌点布置在被保护建筑与降水井之间",
+        "non_compliant": "回灌点布置位置不符合要求",
+        "doubtful": "无法确认回灌点位置"
+      },
+      "keywords": ["回灌点", "被保护建筑", "降水井"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "回灌点布置在被保护建筑与降水井之间"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.4.5-01",
+      "content": "回灌水水质不得低于原地下水水质标准",
+      "source": "JGJ 311-2013 第7.4.5条",
+      "judge_boundary": {
+        "compliant": "回灌水水质满足原地下水水质标准",
+        "non_compliant": "回灌水水质低于原地下水水质标准",
+        "doubtful": "无法确认回灌水水质"
+      },
+      "keywords": ["回灌", "水质标准"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "回灌水水质不得低于原地下水水质标准"
+    },
+    {
+      "minor_rule_id": "JGJ311-7.5.3-01",
+      "content": "应检测帷幕截水效果，对渗漏点进行处理",
+      "source": "JGJ 311-2013 第7.5.3(1)条",
+      "judge_boundary": {
+        "compliant": "已检测帷幕截水效果，渗漏点已处理",
+        "non_compliant": "未检测帷幕截水效果或渗漏点未处理",
+        "doubtful": "检测和处理记录不完整"
+      },
+      "keywords": ["帷幕截水效果", "渗漏点处理"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "检测帷幕截水效果，渗漏点及时处理"
+    }
+  ]
+}

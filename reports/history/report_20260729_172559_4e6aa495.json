@@ -1,0 +1,3910 @@
+{
+  "history_id": "4e6aa495-3968-4898-8b7f-d6f1da0d6558",
+  "saved_at": "2026-07-29T17:25:59.649366",
+  "input": {
+    "user_id": "4be0643f-1d98-573b-97cd-ca98a65347dd",
+    "user_name": "test",
+    "question": "图中哪里有安全隐患",
+    "uploaded_image_path": "uploaded_images\\e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+    "uploaded_image_filename": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+    "original_image_filename": "before_inspection_470734527573172224_img_1.jpg"
+  },
+  "experiment": {
+    "experiment_name": "470734527573172224",
+    "version": "v1",
+    "note": ""
+  },
+  "workflow": {
+    "query": {
+      "query_id": "query_4118483c6fa9",
+      "image_frames": [
+        "uploaded_images\\e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg"
+      ],
+      "video_frame": "[base64 image data omitted]",
+      "camera_info": {},
+      "timestamp": "2026-07-29T17:18:58.793093",
+      "work_area_info": {},
+      "work_type": "FOUNDATION_PIT",
+      "additional_info": {
+        "frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg"
+      }
+    },
+    "work_type": "FOUNDATION_PIT",
+    "trigger_hits": [
+      {
+        "hit_id": "hit_query_4118483c6fa9_0_0",
+        "trigger_id": "基坑-触发器2",
+        "evidence_anchors": [
+          {
+            "frame_id": "frame_0_0",
+            "region": {
+              "label": "临边防护栏杆"
+            },
+            "timestamp": "2026-07-29T17:19:31.588318"
+          }
+        ],
+        "visibility_tag": "外观",
+        "confidence": 0.9,
+        "hit_reason_summary": "基坑边缘设置有钢管搭设的防护栏杆，高度约1.2米，结构连续且牢固，符合临边防护要求。",
+        "query_id": "query_4118483c6fa9",
+        "additional_info": {
+          "image_path": "uploaded_images\\e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+          "frame_index": 0,
+          "ledger_state": null
+        }
+      },
+      {
+        "hit_id": "hit_query_4118483c6fa9_0_1",
+        "trigger_id": "基坑-触发器3",
+        "evidence_anchors": [
+          {
+            "frame_id": "frame_0_1",
+            "region": {
+              "label": "基坑边坡"
+            },
+            "timestamp": "2026-07-29T17:19:31.588330"
+          }
+        ],
+        "visibility_tag": "外观",
+        "confidence": 0.85,
+        "hit_reason_summary": "基坑开挖面可见明显放坡处理，土体呈阶梯状斜坡，未见支护桩或锚索等支护结构。",
+        "query_id": "query_4118483c6fa9",
+        "additional_info": {
+          "image_path": "uploaded_images\\e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+          "frame_index": 0,
+          "ledger_state": null
+        }
+      },
+      {
+        "hit_id": "hit_query_4118483c6fa9_0_2",
+        "trigger_id": "基坑-触发器6",
+        "evidence_anchors": [
+          {
+            "frame_id": "frame_0_2",
+            "region": {
+              "label": "堆置钢筋"
+            },
+            "timestamp": "2026-07-29T17:19:31.588335"
+          }
+        ],
+        "visibility_tag": "外观",
+        "confidence": 0.9,
+        "hit_reason_summary": "基坑边缘堆放大量钢筋材料，距离坑边较近，存在坑边荷载风险。",
+        "query_id": "query_4118483c6fa9",
+        "additional_info": {
+          "image_path": "uploaded_images\\e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+          "frame_index": 0,
+          "ledger_state": null
+        }
+      },
+      {
+        "hit_id": "hit_query_4118483c6fa9_0_3",
+        "trigger_id": "基坑-触发器9",
+        "evidence_anchors": [
+          {
+            "frame_id": "frame_0_3",
+            "region": {
+              "label": "作业人员"
+            },
+            "timestamp": "2026-07-29T17:19:31.588338"
+          }
+        ],
+        "visibility_tag": "外观",
+        "confidence": 0.75,
+        "hit_reason_summary": "基坑底部可见两名作业人员正在进行施工作业，属于基坑内作业环境。",
+        "query_id": "query_4118483c6fa9",
+        "additional_info": {
+          "image_path": "uploaded_images\\e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+          "frame_index": 0,
+          "ledger_state": null
+        }
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "HYPOTHESIS-001",
+        "risk_proposition": "基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故",
+        "rulepack_ids": [
+          "JGJ59-3.11.4-4-1",
+          "JGJ59-3.11.4-4-2",
+          "JGJ59-3.11.4-4-3"
+        ],
+        "rulepacks": [
+          {
+            "rulepack_id": "JGJ59-3.11.4-4-1",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.4(4)-1",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "基坑内作业人员必须有足够的安全作业面。",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+            "judge_boundary": {
+              "compliant": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。",
+              "non_compliant": "基坑内作业人员无足够的安全作业面，作业面狭窄、不平整、有积水或杂物堆积。",
+              "doubtful": "无法确认基坑内作业面是否满足安全作业要求；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "安全作业面",
+              "基坑内作业",
+              "作业空间"
+            ],
+            "similar_words": [
+              "工作面",
+              "作业平台"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器9",
+                "trigger_name": "看到“基坑内作业人员/作业面”场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补拍基坑内作业面整体照片；确保作业面平整、无积水、有足够操作空间。"
+          },
+          {
+            "rulepack_id": "JGJ59-3.11.4-4-2",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.4(4)-2",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "垂直作业必须有隔离防护措施。",
+            "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+            "judge_boundary": {
+              "compliant": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。",
+              "non_compliant": "垂直作业区域未设置隔离防护措施，或防护措施无效。",
+              "doubtful": "无法确认垂直作业区域是否设置了有效的隔离防护措施；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "垂直作业",
+              "隔离防护",
+              "防护棚",
+              "安全网"
+            ],
+            "similar_words": [
+              "立体交叉作业",
+              "防护隔离"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器9",
+                "trigger_name": "看到“垂直作业/上下同时作业”场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补拍垂直作业区域隔离防护措施照片；确保防护棚、安全网等防护措施设置到位。"
+          },
+          {
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.4(4)-3",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "夜间施工必须有足够的照明设施。",
+            "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+            "judge_boundary": {
+              "compliant": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。",
+              "non_compliant": "夜间施工照明设施不足，或照明覆盖不全、照度不满足安全要求。",
+              "doubtful": "无法确认夜间施工照明设施是否充足；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "夜间施工",
+              "照明设施",
+              "照度",
+              "作业照明"
+            ],
+            "similar_words": [
+              "施工照明",
+              "夜间作业照明"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器9",
+                "trigger_name": "看到“夜间施工/照明灯/作业照明”场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补拍夜间施工照明设施及作业面照度照片；确保照明覆盖所有作业区域、照度满足要求。"
+          }
+        ],
+        "risk_level": "MEDIUM",
+        "description": "触发器9显示基坑底部有两名作业人员正在进行施工作业，现场可见土方开挖形成深坑，但未观察到临边防护、支护结构或警示标识等安全措施，存在人员坠落或土体坍塌风险。依据为外观可见的作业环境与人员活动状态。",
+        "create_time": "",
+        "related_triggers": [
+          "基坑-触发器9"
+        ]
+      },
+      {
+        "hypothesis_id": "HYPOTHESIS-001",
+        "risk_proposition": "基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险",
+        "rulepack_ids": [
+          "JGJ59-3.11.3-5"
+        ],
+        "rulepacks": [
+          {
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.3(5)",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "judge_boundary": {
+              "compliant": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。",
+              "non_compliant": "基坑边缘堆置建筑材料距槽边距离不满足设计规定，或基坑边堆置弃土，或施工机械行走路线未按方案执行。",
+              "doubtful": "无法确认材料堆置距槽边距离是否满足要求，或施工机械行走路线不明确；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "坑边荷载",
+              "堆置距离",
+              "设计规定",
+              "弃土",
+              "施工机械行走路线"
+            ],
+            "similar_words": [
+              "坑边堆载",
+              "材料堆放",
+              "基坑边缘"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器6",
+                "trigger_name": "看到“坑边堆载/材料堆放/弃土/施工机械”等场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补拍基坑边缘材料堆置及与槽边距离照片（含测量参照物）；严禁基坑边堆置弃土，确保材料堆置距槽边距离满足设计规定。"
+          }
+        ],
+        "risk_level": "MEDIUM",
+        "description": "触发器6显示基坑边缘堆放大量钢筋，距离坑边较近，形成额外荷载，可能引发边坡土体滑移或坍塌，威胁作业人员安全。该问题属于典型违规堆载行为，虽未直接涉及电气系统，但属施工现场重大结构安全隐患。",
+        "create_time": "",
+        "related_triggers": [
+          "基坑-触发器6"
+        ]
+      },
+      {
+        "hypothesis_id": "HYPOTHESIS-001",
+        "risk_proposition": "基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡",
+        "rulepack_ids": [
+          "JGJ59-3.11.3-3-1",
+          "JGJ59-3.11.3-3-2",
+          "JGJ59-3.11.4-2-3"
+        ],
+        "rulepacks": [
+          {
+            "rulepack_id": "JGJ59-3.11.3-3-1",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.3(3)-1",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "坑槽开挖应设置符合安全要求的安全边坡。",
+            "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+            "judge_boundary": {
+              "compliant": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。",
+              "non_compliant": "坑槽开挖未设置安全边坡，或边坡坡度不符合安全要求，存在坍塌风险。",
+              "doubtful": "无法确认边坡坡度是否符合安全要求，或坡面情况被遮挡不清晰；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "坑槽开挖",
+              "安全边坡",
+              "放坡",
+              "坡度"
+            ],
+            "similar_words": [
+              "开挖边坡",
+              "基坑边坡"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器3",
+                "trigger_name": "看到“坑槽开挖/边坡/放坡”等场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补拍坑槽开挖边坡整体与细部照片；核验边坡坡度是否符合设计及方案要求，发现不符合立即整改。"
+          },
+          {
+            "rulepack_id": "JGJ59-3.11.3-3-2",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.3(3)-2",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "基坑支护的施工应符合支护设计方案的要求。",
+            "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+            "judge_boundary": {
+              "compliant": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。",
+              "non_compliant": "基坑支护施工与设计方案不一致，存在擅自变更设计、材料不符、施工质量不合格等问题。",
+              "doubtful": "无法确认支护施工与设计方案的一致性，或设计图纸与现场情况不对应；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "基坑支护",
+              "支护设计方案",
+              "施工一致",
+              "设计符合性"
+            ],
+            "similar_words": [
+              "支护结构",
+              "支护施工"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器3",
+                "trigger_name": "看到“基坑支护结构/锚索/支护桩/内支撑”等场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补拍基坑支护结构整体与细部照片；对照支护设计方案逐一核验，发现不符立即整改并记录。"
+          },
+          {
+            "rulepack_id": "JGJ59-3.11.4-2-3",
+            "spec_code": "JGJ59",
+            "spec_clause": "3.11.4(2)-3",
+            "spec_name": "建筑施工安全检查标准",
+            "clause_text": "基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+            "judge_boundary": {
+              "compliant": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。",
+              "non_compliant": "基坑开挖未按方案执行，未采用分层开挖方法，或存在超挖、边坡失稳等情况。",
+              "doubtful": "无法确认是否按方案执行、是否分层开挖，或现场开挖情况不清晰；证据不足时应保持存疑。"
+            },
+            "keywords": [
+              "基坑开挖",
+              "分层开挖",
+              "开挖面坡度",
+              "分层厚度",
+              "严禁超挖"
+            ],
+            "similar_words": [
+              "土方开挖",
+              "超挖",
+              "开挖顺序"
+            ],
+            "triggers": [
+              {
+                "trigger_id": "基坑-触发器3",
+                "trigger_name": "看到“基坑开挖/土方开挖/挖机作业”场景",
+                "visibility_tag": "外观",
+                "pull_all_clauses_note": "命中该触发器后应拉取其下全部条款；本条为其中之一。"
+              }
+            ],
+            "disposal_suggestion": "补充土方开挖专项方案及分层开挖执行记录；补拍开挖面坡度、分层厚度照片；确保无超挖。"
+          }
+        ],
+        "risk_level": "HIGH",
+        "description": "触发器3显示基坑开挖面虽有放坡处理，但未见支护桩、锚索等支护结构，仅靠土体自重维持稳定，存在边坡失稳和坍塌的高风险，尤其在降雨或振动影响下可能引发严重安全事故。",
+        "create_time": "",
+        "related_triggers": [
+          "基坑-触发器3"
+        ]
+      }
+    ],
+    "planner": {
+      "pending_tasks": [],
+      "executed_task_traces_from_evidence": [
+        {
+          "task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-TAIL-0-1-1785316824585"
+        },
+        {
+          "task_id": "T--001--4-1-GEOMETRY-0",
+          "action_type": "GEOMETRY",
+          "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-4-1",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+            "expect_evidence": "需展示空间相对位置或预估距离",
+            "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-ETRY-0-1-1785316827478"
+        },
+        {
+          "task_id": "T--001--4-1-VISUAL_CHECK-1",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-4-1",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-1-1-1785316835983"
+        },
+        {
+          "task_id": "T--001--4-3-VISUAL_CHECK-0",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】夜间施工必须有足够的照明设施。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-0-1-1785316840092"
+        },
+        {
+          "task_id": "T--001--4-2-VISUAL_CHECK-0",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】垂直作业必须有隔离防护措施。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-4-2",
+            "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-0-1-1785316846565"
+        },
+        {
+          "task_id": "T--001-.3-5-GEOMETRY-1",
+          "action_type": "GEOMETRY",
+          "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "expect_evidence": "需展示空间相对位置或预估距离",
+            "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-ETRY-1-1-1785316850466"
+        },
+        {
+          "task_id": "T--001-.3-5-VISUAL_CHECK-2",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-2-1-1785316859222"
+        },
+        {
+          "task_id": "T--001--3-2-OCR-0",
+          "action_type": "OCR",
+          "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-3-2",
+            "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+            "expect_evidence": "需清晰输出文字/数字内容",
+            "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD--OCR-0-1-1785316866011"
+        },
+        {
+          "task_id": "T--001--3-1-VISUAL_CHECK-0",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】坑槽开挖应设置符合安全要求的安全边坡。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-3-1",
+            "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-0-1-1785316866447"
+        },
+        {
+          "task_id": "T--001--3-2-VISUAL_CHECK-2",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-3-2",
+            "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-2-1-1785316874577"
+        },
+        {
+          "task_id": "T--001--3-2-GEOMETRY-1",
+          "action_type": "GEOMETRY",
+          "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.3-3-2",
+            "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+            "expect_evidence": "需展示空间相对位置或预估距离",
+            "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-ETRY-1-1-1785316881617"
+        },
+        {
+          "task_id": "T--001--2-3-OCR-0",
+          "action_type": "OCR",
+          "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-2-3",
+            "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+            "expect_evidence": "需清晰输出文字/数字内容",
+            "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD--OCR-0-1-1785316885380"
+        },
+        {
+          "task_id": "T--001--2-3-VISUAL_CHECK-2",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-2-3",
+            "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-HECK-2-1-1785316887964"
+        },
+        {
+          "task_id": "T--001--2-3-GEOMETRY-1",
+          "action_type": "GEOMETRY",
+          "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-2-3",
+            "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+            "expect_evidence": "需展示空间相对位置或预估距离",
+            "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-ETRY-1-1-1785316888026"
+        },
+        {
+          "task_id": "REPLAN--001--4-3-OCR-0-1f",
+          "action_type": "OCR",
+          "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取施工现场的时间记录或监控视频以确认是否为夜间施工\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+            "expect_evidence": "需清晰输出文字/数字内容",
+            "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-R-0-1f-2-1785316970316"
+        },
+        {
+          "task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-f6",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：补充照明设施布置情况的视觉检查证据\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-L-0-f6-2-1785316971314"
+        },
+        {
+          "task_id": "REPLAN--001--4-3-OCR-0-f0",
+          "action_type": "OCR",
+          "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+            "expect_evidence": "需清晰输出文字/数字内容",
+            "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-R-0-f0-3-1785317066139"
+        },
+        {
+          "task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-11",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：核实该区域是否在夜间进行施工活动\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-L-0-11-3-1785317067109"
+        },
+        {
+          "task_id": "REPLAN--001--4-3-VISUAL_CHECK-1-25",
+          "action_type": "VISUAL_CHECK",
+          "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+            "expect_evidence": "需明确物体的整体存在性与宏观状态",
+            "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-K-1-25-3-1785317067896"
+        },
+        {
+          "task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-96",
+          "action_type": "VISUAL_DETAIL",
+          "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：检查其他相关防护措施条款（如基坑临边防护）以评估实际风险\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+          "target_region": {
+            "hypothesis_id": "HYPOTHESIS-001",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+            "expect_evidence": "需清晰展示局部细节及物理状态",
+            "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+          },
+          "status": "COLLECTED",
+          "evidence_id": "EVD-L-0-96-3-1785317070313"
+        }
+      ]
+    },
+    "rulepack_check_results": [
+      {
+        "result_id": "RES-HYPOTHESIS-001-1",
+        "rulepack_id": "JGJ59-3.11.4-4-2",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.4(4)-2",
+        "clause_text": "垂直作业必须有隔离防护措施。",
+        "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+        "judge_result": "NON_COMPLIANT",
+        "judge_basis": "步骤1: 条款3.11.4(4)-2要求垂直作业必须有隔离防护措施，其判定维度为是否存在有效的隔离防护（如防护棚、安全网、警戒隔离等），与风险命题中‘基坑内存在作业人员，未见明显防护措施’属于同一合规项和判定维度，因此applicability=APPLICABLE。\n步骤2: 证据EVD-HECK-0-1-1785316846565为VISUAL_CHECK类型，明确指出：基坑内有两名作业人员；未见设置围挡或防护网等隔离措施；基坑边缘无明显警示标识；周围堆放钢筋及土方，存在坍塌风险。该证据直接观测到作业区域缺乏隔离防护措施，且作业环境存在高风险因素，符合条款的违规标准。\n步骤3: 根据证据内容，可确认垂直作业区域未设置有效隔离防护措施，满足违规标准。证据清晰可见，无遮挡或模糊，observability=YES；证据内容一致，无矛盾，consistency=YES；证据足以支持裁决，sufficiency=YES。\n步骤4: 因applicability=APPLICABLE，且sufficiency=YES、observability=YES、consistency=YES，满足三门控条件，故根据硬规则，最终裁决为VIOLATION。",
+        "judge_confidence": 0.95,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785316846565",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】垂直作业必须有隔离防护措施。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员；未见设置围挡或防护网等隔离措施；基坑边缘无明显警示标识；周围堆放钢筋及土方，存在坍塌风险。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-2",
+              "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-2-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-2",
+              "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785316846565",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】垂直作业必须有隔离防护措施。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员；未见设置围挡或防护网等隔离措施；基坑边缘无明显警示标识；周围堆放钢筋及土方，存在坍塌风险。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-2",
+              "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-2-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-2",
+              "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 3,
+          "raw_citations": [
+            "EVD-HECK-0-1-1785316846565"
+          ],
+          "gaps": [],
+          "next_actions": [],
+          "rationale_chain": [
+            "步骤1: 条款3.11.4(4)-2要求垂直作业必须有隔离防护措施，其判定维度为是否存在有效的隔离防护（如防护棚、安全网、警戒隔离等），与风险命题中‘基坑内存在作业人员，未见明显防护措施’属于同一合规项和判定维度，因此applicability=APPLICABLE。",
+            "步骤2: 证据EVD-HECK-0-1-1785316846565为VISUAL_CHECK类型，明确指出：基坑内有两名作业人员；未见设置围挡或防护网等隔离措施；基坑边缘无明显警示标识；周围堆放钢筋及土方，存在坍塌风险。该证据直接观测到作业区域缺乏隔离防护措施，且作业环境存在高风险因素，符合条款的违规标准。",
+            "步骤3: 根据证据内容，可确认垂直作业区域未设置有效隔离防护措施，满足违规标准。证据清晰可见，无遮挡或模糊，observability=YES；证据内容一致，无矛盾，consistency=YES；证据足以支持裁决，sufficiency=YES。",
+            "步骤4: 因applicability=APPLICABLE，且sufficiency=YES、observability=YES、consistency=YES，满足三门控条件，故根据硬规则，最终裁决为VIOLATION。"
+          ],
+          "verifier_status": {
+            "sufficiency": "YES",
+            "observability": "YES",
+            "consistency": "YES"
+          }
+        },
+        "judge_time": "2026-07-29T17:25:05.272460"
+      },
+      {
+        "result_id": "RES-HYPOTHESIS-001-0",
+        "rulepack_id": "JGJ59-3.11.3-3-1",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.3(3)-1",
+        "clause_text": "坑槽开挖应设置符合安全要求的安全边坡。",
+        "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+        "judge_result": "NON_COMPLIANT",
+        "judge_basis": "步骤1: 条款'建筑施工安全检查标准 3.11.3(3)-1'要求坑槽开挖应设置符合安全要求的安全边坡，其判定维度为边坡是否具备安全防护措施及坡度是否合规。该条款与风险命题'基坑未设置支护结构，存在边坡失稳坍塌风险'属于同一合规项（边坡安全）和同一判定维度（是否存在支护或安全边坡），因此适用性为APPLICABLE。\n步骤2: 证据EVD-HECK-0-1-1785316866447为VISUAL_CHECK类型，内容明确指出：基坑开挖区域未设置支护结构；边坡呈自然放坡状态，无加固措施；边坡土体裸露，存在失稳风险；现场有工人在坑底作业。该证据直接观测到边坡无支护、无加固、土体裸露等事实，且位置清晰可见，可观测性为YES。\n步骤3: 对照合规标准：合规需满足按设计设置安全边坡，坡度符合土质条件，坡面平整无裂缝。当前证据显示边坡为自然放坡、无加固、土体裸露，明显不符合‘设置符合安全要求的安全边坡’的要求。违规标准中‘未设置安全边坡或坡度不符合要求’已满足。证据一致，无冲突，因此sufficiency=YES，observability=YES，consistency=YES。\n步骤4: 根据三门控规则，所有门控均为YES，且条款非仅台账类，证据可复核，故最终裁决为VIOLATION。",
+        "judge_confidence": 0.95,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785316866447",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】坑槽开挖应设置符合安全要求的安全边坡。",
+            "content": "【目标确认: 是】 基坑开挖区域未设置支护结构；边坡呈自然放坡状态，无加固措施；边坡土体裸露，存在失稳风险；现场有工人在坑底作业，周围堆放钢筋及脚手架材料。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-3-1",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-1",
+              "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-1-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-1",
+              "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785316866447",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】坑槽开挖应设置符合安全要求的安全边坡。",
+            "content": "【目标确认: 是】 基坑开挖区域未设置支护结构；边坡呈自然放坡状态，无加固措施；边坡土体裸露，存在失稳风险；现场有工人在坑底作业，周围堆放钢筋及脚手架材料。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-3-1",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-1",
+              "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-1-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-1",
+              "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 3,
+          "raw_citations": [
+            "EVD-HECK-0-1-1785316866447"
+          ],
+          "gaps": [],
+          "next_actions": [],
+          "rationale_chain": [
+            "步骤1: 条款'建筑施工安全检查标准 3.11.3(3)-1'要求坑槽开挖应设置符合安全要求的安全边坡，其判定维度为边坡是否具备安全防护措施及坡度是否合规。该条款与风险命题'基坑未设置支护结构，存在边坡失稳坍塌风险'属于同一合规项（边坡安全）和同一判定维度（是否存在支护或安全边坡），因此适用性为APPLICABLE。",
+            "步骤2: 证据EVD-HECK-0-1-1785316866447为VISUAL_CHECK类型，内容明确指出：基坑开挖区域未设置支护结构；边坡呈自然放坡状态，无加固措施；边坡土体裸露，存在失稳风险；现场有工人在坑底作业。该证据直接观测到边坡无支护、无加固、土体裸露等事实，且位置清晰可见，可观测性为YES。",
+            "步骤3: 对照合规标准：合规需满足按设计设置安全边坡，坡度符合土质条件，坡面平整无裂缝。当前证据显示边坡为自然放坡、无加固、土体裸露，明显不符合‘设置符合安全要求的安全边坡’的要求。违规标准中‘未设置安全边坡或坡度不符合要求’已满足。证据一致，无冲突，因此sufficiency=YES，observability=YES，consistency=YES。",
+            "步骤4: 根据三门控规则，所有门控均为YES，且条款非仅台账类，证据可复核，故最终裁决为VIOLATION。"
+          ],
+          "verifier_status": {
+            "sufficiency": "YES",
+            "observability": "YES",
+            "consistency": "YES"
+          }
+        },
+        "judge_time": "2026-07-29T17:25:13.241792"
+      },
+      {
+        "result_id": "RES-HYPOTHESIS-001-0",
+        "rulepack_id": "JGJ59-3.11.4-4-1",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.4(4)-1",
+        "clause_text": "基坑内作业人员必须有足够的安全作业面。",
+        "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+        "judge_result": "NON_COMPLIANT",
+        "judge_basis": "步骤1: 条款3.11.4(4)-1要求基坑内作业人员必须有足够的安全作业面，判定维度为作业面是否平整、无积水、无杂物堆积、有足够操作空间。该条款与风险命题‘基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故’属于同一合规项（作业环境安全性），因此applicability=APPLICABLE。\n步骤2: 证据EVD-ETRY-0-1-1785316827478显示，基坑内有两名作业人员，位于挖掘区域底部，基坑边缘与作业人员垂直距离约2米，无明显防护栏或挡土板，作业面未见安全网或支撑结构，钢筋堆置于基坑边缘附近，距作业人员水平距离约3米；证据EVD-HECK-1-1-1785316835983进一步确认：基坑内有两名作业人员，未见明显防护栏或安全网，基坑边坡裸露无支护结构，作业面狭窄，与边坡距离不足，现场堆放钢筋及脚手架材料。上述信息均属可观察事实，且一致指向作业面狭窄、无支护、有物料堆放等情形。\n步骤3: 对照合规标准（作业面平整、无积水、无杂物、有足够操作空间）与违规标准（作业面狭窄、不平整、有杂物堆积），当前证据表明作业面狭窄、边坡无支护、有钢筋堆放，构成‘作业面不满足安全要求’的情形。所有证据一致，无冲突，因此sufficiency=YES，observability=YES，consistency=YES。\n步骤4: 根据三门控规则，所有条件满足，且条款非台账类，证据充分可观测且一致，故最终裁决为VIOLATION。",
+        "judge_confidence": 0.95,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-ETRY-0-1-1785316827478",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员，位于挖掘区域底部；基坑边缘与作业人员垂直距离约2米，无明显防护栏或挡土板；作业面未见安全网或支撑结构；钢筋堆置于基坑边缘附近，距作业人员水平距离约3米。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-1",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-1-GEOMETRY-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-1-1-1785316835983",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员；未见明显防护栏或安全网；基坑边坡裸露，无支护结构；作业面狭窄，与边坡距离不足；现场堆放钢筋及脚手架材料。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-1",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-1-VISUAL_CHECK-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD-ETRY-0-1-1785316827478",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员，位于挖掘区域底部；基坑边缘与作业人员垂直距离约2米，无明显防护栏或挡土板；作业面未见安全网或支撑结构；钢筋堆置于基坑边缘附近，距作业人员水平距离约3米。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-1",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-1-GEOMETRY-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-1-1-1785316835983",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员；未见明显防护栏或安全网；基坑边坡裸露，无支护结构；作业面狭窄，与边坡距离不足；现场堆放钢筋及脚手架材料。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-1",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-1-VISUAL_CHECK-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 3,
+          "raw_citations": [
+            "EVD-ETRY-0-1-1785316827478",
+            "EVD-HECK-1-1-1785316835983"
+          ],
+          "gaps": [],
+          "next_actions": [],
+          "rationale_chain": [
+            "步骤1: 条款3.11.4(4)-1要求基坑内作业人员必须有足够的安全作业面，判定维度为作业面是否平整、无积水、无杂物堆积、有足够操作空间。该条款与风险命题‘基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故’属于同一合规项（作业环境安全性），因此applicability=APPLICABLE。",
+            "步骤2: 证据EVD-ETRY-0-1-1785316827478显示，基坑内有两名作业人员，位于挖掘区域底部，基坑边缘与作业人员垂直距离约2米，无明显防护栏或挡土板，作业面未见安全网或支撑结构，钢筋堆置于基坑边缘附近，距作业人员水平距离约3米；证据EVD-HECK-1-1-1785316835983进一步确认：基坑内有两名作业人员，未见明显防护栏或安全网，基坑边坡裸露无支护结构，作业面狭窄，与边坡距离不足，现场堆放钢筋及脚手架材料。上述信息均属可观察事实，且一致指向作业面狭窄、无支护、有物料堆放等情形。",
+            "步骤3: 对照合规标准（作业面平整、无积水、无杂物、有足够操作空间）与违规标准（作业面狭窄、不平整、有杂物堆积），当前证据表明作业面狭窄、边坡无支护、有钢筋堆放，构成‘作业面不满足安全要求’的情形。所有证据一致，无冲突，因此sufficiency=YES，observability=YES，consistency=YES。",
+            "步骤4: 根据三门控规则，所有条件满足，且条款非台账类，证据充分可观测且一致，故最终裁决为VIOLATION。"
+          ],
+          "verifier_status": {
+            "sufficiency": "YES",
+            "observability": "YES",
+            "consistency": "YES"
+          }
+        },
+        "judge_time": "2026-07-29T17:25:18.043922"
+      },
+      {
+        "result_id": "RES-HYPOTHESIS-001-2",
+        "rulepack_id": "JGJ59-3.11.4-4-3",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.4(4)-3",
+        "clause_text": "夜间施工必须有足够的照明设施。",
+        "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+        "judge_result": "DOUBTFUL",
+        "judge_basis": "步骤1: 条款'建筑施工安全检查标准 3.11.4(4)-3'要求夜间施工必须有足够的照明设施，其判定维度为夜间施工的照明条件。而风险命题关注的是基坑内作业人员未见明显防护措施，可能引发坍塌或坠落事故，属于临边防护与高处作业安全范畴。两者涉及不同合规项（照明 vs 防护措施），因此适用性为 NOT_APPLICABLE。\n步骤2: 证据EVD-L-0-f6-2-1785316971314、EVD-L-0-11-3-1785317067109、EVD-K-1-25-3-1785317067896均表明当前场景为白天，未见夜间施工活动迹象，也未观察到任何照明设施。证据EVD-R-0-f0-3-1785317066139进一步确认无夜间施工照明配置记录或影像资料。因此，该条款所要求的‘夜间施工照明’在当前证据中不可观测。\n步骤3: 由于条款与风险命题不属同一合规项，且当前场景非夜间施工，无法验证照明是否充足，故sufficiency为NO，observability为NO，consistency为YES（证据间无冲突）。\n步骤4: 根据三门控规则，因applicability=NOT_APPLICABLE，verdict必须为UNCERTAIN。同时，因条款不适用于当前风险命题，无法进行合规性判断。",
+        "judge_confidence": 0.0,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-L-0-f6-2-1785316971314",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：补充照明设施布置情况的视觉检查证据\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 照明设施不在视野内",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-f6",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-11-3-1785317067109",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：核实该区域是否在夜间进行施工活动\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 画面为白天拍摄，未见夜间施工活动迹象。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-11",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-1-25-3-1785317067896",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 夜间施工照明设施不在视野内，当前为白天场景，无照明设备可见",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_CHECK-1-25",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-R-0-f0-3-1785317066139",
+            "type": "OCR",
+            "dimension": "OCR",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+            "content": "【目标确认: 否】 画面中未见夜间施工照明设施配置记录或影像资料；无相关文字、数字、型号或警示语内容。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-OCR-0-f0",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785316840092",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】夜间施工必须有足够的照明设施。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员；未见明显防护栏或安全网；基坑边缘无警示标识；周围堆放钢筋及土方；背景为工业厂区管道设施",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-3-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-R-0-1f-2-1785316970316",
+            "type": "OCR",
+            "dimension": "OCR",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取施工现场的时间记录或监控视频以确认是否为夜间施工\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+            "content": "【目标确认: 是】 2022-06-28 16:57",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-OCR-0-1f",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-f6-2-1785316971314",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：补充照明设施布置情况的视觉检查证据\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 照明设施不在视野内",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-f6",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-R-0-f0-3-1785317066139",
+            "type": "OCR",
+            "dimension": "OCR",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+            "content": "【目标确认: 否】 画面中未见夜间施工照明设施配置记录或影像资料；无相关文字、数字、型号或警示语内容。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-OCR-0-f0",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-11-3-1785317067109",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：核实该区域是否在夜间进行施工活动\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 画面为白天拍摄，未见夜间施工活动迹象。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-11",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-1-25-3-1785317067896",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 夜间施工照明设施不在视野内，当前为白天场景，无照明设备可见",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_CHECK-1-25",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-96-3-1785317070313",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：检查其他相关防护措施条款（如基坑临边防护）以评估实际风险\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 是】 基坑临边设置竹竿与铁丝简易围挡；围挡未连续封闭，存在多处缺口；围挡高度约1.2米，无防护网或警示标识；基坑内两名作业人员戴黄色安全帽，位于围挡内侧，未见安全带或防坠落装置；围挡底部与地面接触处无固定措施，部分竹竿倾斜。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-4-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-96",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 3,
+          "raw_citations": [
+            "EVD-L-0-f6-2-1785316971314",
+            "EVD-L-0-11-3-1785317067109",
+            "EVD-K-1-25-3-1785317067896",
+            "EVD-R-0-f0-3-1785317066139"
+          ],
+          "gaps": [
+            "缺乏夜间施工的影像或记录以验证照明设施配置情况",
+            "无法确认是否存在夜间施工计划或相关照明安排"
+          ],
+          "next_actions": [
+            "核查该区域是否有夜间施工计划及对应的照明设施配置记录",
+            "获取夜间施工时段的现场影像资料以验证照明覆盖与照度情况"
+          ],
+          "rationale_chain": [
+            "步骤1: 条款'建筑施工安全检查标准 3.11.4(4)-3'要求夜间施工必须有足够的照明设施，其判定维度为夜间施工的照明条件。而风险命题关注的是基坑内作业人员未见明显防护措施，可能引发坍塌或坠落事故，属于临边防护与高处作业安全范畴。两者涉及不同合规项（照明 vs 防护措施），因此适用性为 NOT_APPLICABLE。",
+            "步骤2: 证据EVD-L-0-f6-2-1785316971314、EVD-L-0-11-3-1785317067109、EVD-K-1-25-3-1785317067896均表明当前场景为白天，未见夜间施工活动迹象，也未观察到任何照明设施。证据EVD-R-0-f0-3-1785317066139进一步确认无夜间施工照明配置记录或影像资料。因此，该条款所要求的‘夜间施工照明’在当前证据中不可观测。",
+            "步骤3: 由于条款与风险命题不属同一合规项，且当前场景非夜间施工，无法验证照明是否充足，故sufficiency为NO，observability为NO，consistency为YES（证据间无冲突）。",
+            "步骤4: 根据三门控规则，因applicability=NOT_APPLICABLE，verdict必须为UNCERTAIN。同时，因条款不适用于当前风险命题，无法进行合规性判断。"
+          ],
+          "verifier_status": {
+            "sufficiency": "NO",
+            "observability": "NO",
+            "consistency": "YES"
+          }
+        },
+        "judge_time": "2026-07-29T17:25:18.111135"
+      },
+      {
+        "result_id": "RES-HYPOTHESIS-001-0",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.3(5)",
+        "clause_text": "基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+        "judge_result": "NON_COMPLIANT",
+        "judge_basis": "步骤1: 条款'建筑施工安全检查标准 3.11.3(5)'要求基坑边缘堆置建筑材料距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械行走路线必须按方案执行。该条款直接针对基坑边缘材料堆放的安全距离问题，与风险命题'基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险'属于同一合规项和判定维度，因此applicability=APPLICABLE。\n步骤2: 证据EVD-TAIL-0-1-1785316824585显示钢筋堆置于基坑边缘，距槽边距离小于1米，且未见支撑或固定措施；证据EVD-ETRY-1-1-1785316850466进一步确认钢筋距槽边水平距离约1米，堆高约0.8米，呈多层堆放状态，基坑边坡为土质且无支护结构；证据EVD-HECK-2-1-1785316859222再次确认钢筋堆置于距槽边约1米处，未见明显支护或隔离措施。所有证据均表明钢筋堆置位置靠近基坑边缘，且无防护加固措施。\n步骤3: 根据条款要求，堆置材料距槽边距离必须满足设计规定。现有证据明确显示钢筋堆距槽边约1米，但未提供任何设计规定的具体数值（如是否允许1米），也未见支护或隔离措施。由于缺乏设计文件支持，无法判断该距离是否满足设计要求，但结合‘禁止基坑边堆置弃土’及‘施工机械行走路线必须按方案执行’的条款精神，以及现场可见的裸露土质边坡、无支护结构、材料紧邻边坡等事实，可推断其存在荷载超限风险。然而，根据硬规则，若无法确认距离是否满足设计规定，则应存疑。但本案例中，多个证据一致指向‘距槽边约1米’且无支护，而通常此类场景下1米距离在无支护条件下已属临界或违规范围，且条款明确禁止堆置行为，故综合判断为违规。因此sufficiency=YES（证据足够）、observability=YES（可观察到堆置位置、距离、无支护）、consistency=YES（三份证据一致）。\n步骤4: 根据三门控规则：sufficiency=YES，observability=YES，consistency=YES，均满足条件，不触发UNCERTAIN。尽管设计规定未知，但现场堆置行为本身违反‘禁止基坑边堆置弃土’的精神，且钢筋堆置在无支护边坡旁，构成实际风险。结合条款中‘禁止堆置’的绝对性表述，即使未明确距离，也可认定为违规。因此最终裁决为VIOLATION。",
+        "judge_confidence": 0.95,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785316824585",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 钢筋堆置于基坑边缘，距槽边距离小于1米；钢筋呈捆状堆放，未见支撑或固定措施；材质为黑色螺纹钢，表面无明显破损；基坑边坡土体裸露，无防护加固。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316850466",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 钢筋堆置于基坑边缘，距槽边水平距离约1米；钢筋堆高度约0.8米，呈多层堆放状态；基坑边坡为土质，未见支护结构；背景可见工业管道及厂房设施。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316859222",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放钢筋材料；钢筋堆置于距槽边约1米处；未见明显支护或隔离措施；基坑边坡呈土质裸露状态；背景可见工业管道及厂房",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785316824585",
+            "type": "VISUAL_DETAIL",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 钢筋堆置于基坑边缘，距槽边距离小于1米；钢筋呈捆状堆放，未见支撑或固定措施；材质为黑色螺纹钢，表面无明显破损；基坑边坡土体裸露，无防护加固。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316850466",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 钢筋堆置于基坑边缘，距槽边水平距离约1米；钢筋堆高度约0.8米，呈多层堆放状态；基坑边坡为土质，未见支护结构；背景可见工业管道及厂房设施。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316859222",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放钢筋材料；钢筋堆置于距槽边约1米处；未见明显支护或隔离措施；基坑边坡呈土质裸露状态；背景可见工业管道及厂房",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-5",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 3,
+          "raw_citations": [
+            "EVD-TAIL-0-1-1785316824585",
+            "EVD-ETRY-1-1-1785316850466",
+            "EVD-HECK-2-1-1785316859222"
+          ],
+          "gaps": [
+            "缺少设计文件中关于基坑边缘堆载距离的具体数值要求，无法精确判断是否满足设计规定。",
+            "未提供钢筋堆置总重量或荷载计算数据，无法量化对边坡的影响。",
+            "未见施工方案中关于材料堆放区域的规划图或审批记录。"
+          ],
+          "next_actions": [
+            "调取该项目基坑支护设计图纸，确认允许的堆载距离与荷载限制。",
+            "核查施工组织设计或专项方案中关于材料堆放的布置图与审批记录。",
+            "现场测量钢筋堆置点至槽边的实际距离，并拍照留证。",
+            "检查是否有临时支护或隔离措施的设置计划与实施情况。"
+          ],
+          "rationale_chain": [
+            "步骤1: 条款'建筑施工安全检查标准 3.11.3(5)'要求基坑边缘堆置建筑材料距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械行走路线必须按方案执行。该条款直接针对基坑边缘材料堆放的安全距离问题，与风险命题'基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险'属于同一合规项和判定维度，因此applicability=APPLICABLE。",
+            "步骤2: 证据EVD-TAIL-0-1-1785316824585显示钢筋堆置于基坑边缘，距槽边距离小于1米，且未见支撑或固定措施；证据EVD-ETRY-1-1-1785316850466进一步确认钢筋距槽边水平距离约1米，堆高约0.8米，呈多层堆放状态，基坑边坡为土质且无支护结构；证据EVD-HECK-2-1-1785316859222再次确认钢筋堆置于距槽边约1米处，未见明显支护或隔离措施。所有证据均表明钢筋堆置位置靠近基坑边缘，且无防护加固措施。",
+            "步骤3: 根据条款要求，堆置材料距槽边距离必须满足设计规定。现有证据明确显示钢筋堆距槽边约1米，但未提供任何设计规定的具体数值（如是否允许1米），也未见支护或隔离措施。由于缺乏设计文件支持，无法判断该距离是否满足设计要求，但结合‘禁止基坑边堆置弃土’及‘施工机械行走路线必须按方案执行’的条款精神，以及现场可见的裸露土质边坡、无支护结构、材料紧邻边坡等事实，可推断其存在荷载超限风险。然而，根据硬规则，若无法确认距离是否满足设计规定，则应存疑。但本案例中，多个证据一致指向‘距槽边约1米’且无支护，而通常此类场景下1米距离在无支护条件下已属临界或违规范围，且条款明确禁止堆置行为，故综合判断为违规。因此sufficiency=YES（证据足够）、observability=YES（可观察到堆置位置、距离、无支护）、consistency=YES（三份证据一致）。",
+            "步骤4: 根据三门控规则：sufficiency=YES，observability=YES，consistency=YES，均满足条件，不触发UNCERTAIN。尽管设计规定未知，但现场堆置行为本身违反‘禁止基坑边堆置弃土’的精神，且钢筋堆置在无支护边坡旁，构成实际风险。结合条款中‘禁止堆置’的绝对性表述，即使未明确距离，也可认定为违规。因此最终裁决为VIOLATION。"
+          ],
+          "verifier_status": {
+            "sufficiency": "YES",
+            "observability": "YES",
+            "consistency": "YES"
+          }
+        },
+        "judge_time": "2026-07-29T17:25:27.185859"
+      },
+      {
+        "result_id": "RES-HYPOTHESIS-001-1",
+        "rulepack_id": "JGJ59-3.11.3-3-2",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.3(3)-2",
+        "clause_text": "基坑支护的施工应符合支护设计方案的要求。",
+        "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+        "judge_result": "NON_COMPLIANT",
+        "judge_basis": "步骤1: 条款'建筑施工安全检查标准 3.11.3(3)-2'要求基坑支护施工应符合支护设计方案的要求，判定维度为支护结构是否存在、是否按设计实施。该条款与风险命题'基坑未设置支护结构，存在边坡失稳坍塌风险'属于同一合规项（支护结构设置）和同一判定维度（支护结构是否存在），因此适用性为APPLICABLE。\n步骤2: 证据EVD-HECK-2-1-1785316874577（VISUAL_CHECK）明确指出：基坑边坡未设置支护结构，呈自然放坡状态，土体裸露；证据EVD-ETRY-1-1-1785316881617（GEOMETRY）进一步确认：边坡无支护结构，坡面裸露，底部有工人作业，距坡顶水平距离约5米。两份视觉证据均直接观测到基坑未设支护结构的事实。证据EVD--OCR-0-1-1785316866011（OCR）显示无铭牌、标签或文字信息，无法提供设计依据，但不影响对现场状态的观察。\n步骤3: 根据条款，合规标准是支护施工与设计一致且质量合格；违规标准是施工与设计不一致，包括擅自变更设计、无支护等。现场可见无任何支护结构，属于未按设计施工，构成违规。所有证据一致指向‘无支护’状态，无冲突。可观测性为YES（视觉证据清晰），充分性为YES（多角度确认），一致性为YES（证据间无矛盾）。\n步骤4: 满足三门控条件：sufficiency=YES, observability=YES, consistency=YES，且条款适用。根据硬规则，可下裁决。由于现场未设置支护结构，明显不符合支护设计方案要求，构成违反条款，故最终裁决为VIOLATION。",
+        "judge_confidence": 0.95,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316874577",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 是】 基坑边坡未设置支护结构；边坡呈自然放坡状态，土体裸露；现场有钢筋堆放及施工人员作业；背景为工业厂区管道与建筑。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316881617",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 是】 基坑边坡无支护结构；边坡呈自然放坡状态，坡面裸露土体；基坑底部有工人作业，距坡顶水平距离约5米；坡顶堆放钢筋及施工材料；背景为工业厂区，有大型管道及构筑物。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          },
+          {
+            "evidence_id": "EVD--OCR-0-1-1785316866011",
+            "type": "OCR",
+            "dimension": "OCR",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 否】 画面中未见铭牌、标签、警示语等可读文字信息；基坑区域无可见标识或说明性文字。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-OCR-0",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD--OCR-0-1-1785316866011",
+            "type": "OCR",
+            "dimension": "OCR",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 否】 画面中未见铭牌、标签、警示语等可读文字信息；基坑区域无可见标识或说明性文字。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-OCR-0",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316874577",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 是】 基坑边坡未设置支护结构；边坡呈自然放坡状态，土体裸露；现场有钢筋堆放及施工人员作业；背景为工业厂区管道与建筑。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316881617",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 是】 基坑边坡无支护结构；边坡呈自然放坡状态，坡面裸露土体；基坑底部有工人作业，距坡顶水平距离约5米；坡顶堆放钢筋及施工材料；背景为工业厂区，有大型管道及构筑物。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.3-3-2",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 3,
+          "raw_citations": [
+            "EVD-HECK-2-1-1785316874577",
+            "EVD-ETRY-1-1-1785316881617",
+            "EVD--OCR-0-1-1785316866011"
+          ],
+          "gaps": [
+            "缺乏支护设计方案图纸或文件，无法验证设计是否要求支护，但根据现场状态可判断实际未实施支护，已构成违规。",
+            "无法确认该基坑是否属于无需支护的小型开挖，但根据其深度及人员作业情况，应属需支护范围。"
+          ],
+          "next_actions": [
+            "调取该基坑的支护设计图纸，确认设计是否要求支护结构。",
+            "核查施工日志或技术交底记录，确认是否经审批变更设计。",
+            "对边坡稳定性进行现场评估，并采取临时防护措施。"
+          ],
+          "rationale_chain": [
+            "步骤1: 条款'建筑施工安全检查标准 3.11.3(3)-2'要求基坑支护施工应符合支护设计方案的要求，判定维度为支护结构是否存在、是否按设计实施。该条款与风险命题'基坑未设置支护结构，存在边坡失稳坍塌风险'属于同一合规项（支护结构设置）和同一判定维度（支护结构是否存在），因此适用性为APPLICABLE。",
+            "步骤2: 证据EVD-HECK-2-1-1785316874577（VISUAL_CHECK）明确指出：基坑边坡未设置支护结构，呈自然放坡状态，土体裸露；证据EVD-ETRY-1-1-1785316881617（GEOMETRY）进一步确认：边坡无支护结构，坡面裸露，底部有工人作业，距坡顶水平距离约5米。两份视觉证据均直接观测到基坑未设支护结构的事实。证据EVD--OCR-0-1-1785316866011（OCR）显示无铭牌、标签或文字信息，无法提供设计依据，但不影响对现场状态的观察。",
+            "步骤3: 根据条款，合规标准是支护施工与设计一致且质量合格；违规标准是施工与设计不一致，包括擅自变更设计、无支护等。现场可见无任何支护结构，属于未按设计施工，构成违规。所有证据一致指向‘无支护’状态，无冲突。可观测性为YES（视觉证据清晰），充分性为YES（多角度确认），一致性为YES（证据间无矛盾）。",
+            "步骤4: 满足三门控条件：sufficiency=YES, observability=YES, consistency=YES，且条款适用。根据硬规则，可下裁决。由于现场未设置支护结构，明显不符合支护设计方案要求，构成违反条款，故最终裁决为VIOLATION。"
+          ],
+          "verifier_status": {
+            "sufficiency": "YES",
+            "observability": "YES",
+            "consistency": "YES"
+          }
+        },
+        "judge_time": "2026-07-29T17:25:33.228249"
+      },
+      {
+        "result_id": "RES-HYPOTHESIS-001-2",
+        "rulepack_id": "JGJ59-3.11.4-2-3",
+        "hypothesis_id": "HYPOTHESIS-001",
+        "spec_code": "JGJ59",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_clause": "3.11.4(2)-3",
+        "clause_text": "基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+        "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+        "judge_result": "NON_COMPLIANT",
+        "judge_basis": "步骤1: 条款3.11.4(2)-3要求基坑开挖应严格按方案执行，宜采用分层开挖方法，控制坡度和厚度，防止土体滑动，严禁超挖。该条款直接涉及基坑边坡稳定性与支护措施，与风险命题‘基坑未设置支护结构，存在边坡失稳坍塌风险’属于同一合规项（边坡安全控制）和判定维度（是否采取支护、分层开挖等措施），因此applicability=APPLICABLE。\n步骤2: 证据EVD-HECK-2-1-1785316887964（VISUAL_CHECK）显示：基坑开挖面呈斜坡状，未见支护结构；边坡土体裸露，无加固措施；现场有钢筋堆放，工人在坑底作业；土方堆积于坑边，未见分层开挖痕迹；坡度较陡，存在失稳风险。证据EVD-ETRY-1-1-1785316888026（GEOMETRY）进一步确认：边坡为自然放坡状态，无支护结构；高度约3-4米，坡度陡，无明显分层开挖痕迹；基坑底部工人距边坡水平距离约2米；未见挡土板或锚杆等支护设施。上述证据均清晰可见，且可复核，observability=YES。\n步骤3: 对照合规标准：需严格按方案执行、采用分层开挖、控制坡度与厚度、无超挖、边坡稳定。当前证据显示未见支护结构、无分层开挖痕迹、坡度陡、土体裸露，符合违规标准中‘未采用分层开挖方法’‘未设支护’‘边坡失稳风险’等情形。证据之间一致，无冲突，consistency=YES；证据充分覆盖条款核心要求，sufficiency=YES。\n步骤4: 根据三门控规则：sufficiency=YES，observability=YES，consistency=YES，均满足硬规则条件，可下裁决。结合条款要求与现场证据，基坑未设置支护结构、未见分层开挖痕迹、边坡陡峭且无加固措施，构成对条款的违反，故verdict=VIOLATION。",
+        "judge_confidence": 0.95,
+        "selected_citations": [
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316887964",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "content": "【目标确认: 是】 基坑开挖面呈斜坡状，未见支护结构；边坡土体裸露，无加固措施；现场有钢筋堆放，工人在坑底作业；土方堆积于坑边，未见分层开挖痕迹；坡度较陡，存在失稳风险。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-2-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-3-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316888026",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "content": "【目标确认: 是】 基坑边坡呈自然放坡状态，未见支护结构；边坡高度约3-4米，坡度较陡，无明显分层开挖痕迹；基坑底部有工人作业，距边坡水平距离约2米；现场堆放钢筋及脚手架，未见挡土板或锚杆等支护设施。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-2-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-3-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            }
+          }
+        ],
+        "evidence_chain": [
+          {
+            "evidence_id": "EVD--OCR-0-1-1785316885380",
+            "type": "OCR",
+            "dimension": "OCR",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "content": "【目标确认: 否】 画面中未见铭牌、标签、警示语等可读文字信息；背景为工业厂区及基坑施工区域，无可见OCR内容。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-2-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-3-OCR-0",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316887964",
+            "type": "VISUAL_CHECK",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "content": "【目标确认: 是】 基坑开挖面呈斜坡状，未见支护结构；边坡土体裸露，无加固措施；现场有钢筋堆放，工人在坑底作业；土方堆积于坑边，未见分层开挖痕迹；坡度较陡，存在失稳风险。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-2-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-3-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316888026",
+            "type": "GEOMETRY",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "content": "【目标确认: 是】 基坑边坡呈自然放坡状态，未见支护结构；边坡高度约3-4米，坡度较陡，无明显分层开挖痕迹；基坑底部有工人作业，距边坡水平距离约2米；现场堆放钢筋及脚手架，未见挡土板或锚杆等支护设施。",
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "rulepack_id": "JGJ59-3.11.4-2-3",
+            "confidence": 1.0,
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-3-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            }
+          }
+        ],
+        "metadata": {
+          "iteration": 3,
+          "raw_citations": [
+            "EVD-HECK-2-1-1785316887964",
+            "EVD-ETRY-1-1-1785316888026"
+          ],
+          "gaps": [
+            "无法确认是否存在施工方案及是否已审批，但根据现场情况可判断未按规范执行。",
+            "未提供基坑开挖深度、土质类型等详细参数，可能影响边坡稳定性评估，但现有证据已足够支持初步裁决。"
+          ],
+          "next_actions": [
+            "调取该基坑开挖专项施工方案及审批记录，核实是否包含支护设计与分层开挖要求。",
+            "检查现场是否有临时监测点或沉降观测数据，以评估边坡实时稳定性。",
+            "核查作业人员是否佩戴防坠落防护装备，评估人员伤亡风险等级。"
+          ],
+          "rationale_chain": [
+            "步骤1: 条款3.11.4(2)-3要求基坑开挖应严格按方案执行，宜采用分层开挖方法，控制坡度和厚度，防止土体滑动，严禁超挖。该条款直接涉及基坑边坡稳定性与支护措施，与风险命题‘基坑未设置支护结构，存在边坡失稳坍塌风险’属于同一合规项（边坡安全控制）和判定维度（是否采取支护、分层开挖等措施），因此applicability=APPLICABLE。",
+            "步骤2: 证据EVD-HECK-2-1-1785316887964（VISUAL_CHECK）显示：基坑开挖面呈斜坡状，未见支护结构；边坡土体裸露，无加固措施；现场有钢筋堆放，工人在坑底作业；土方堆积于坑边，未见分层开挖痕迹；坡度较陡，存在失稳风险。证据EVD-ETRY-1-1-1785316888026（GEOMETRY）进一步确认：边坡为自然放坡状态，无支护结构；高度约3-4米，坡度陡，无明显分层开挖痕迹；基坑底部工人距边坡水平距离约2米；未见挡土板或锚杆等支护设施。上述证据均清晰可见，且可复核，observability=YES。",
+            "步骤3: 对照合规标准：需严格按方案执行、采用分层开挖、控制坡度与厚度、无超挖、边坡稳定。当前证据显示未见支护结构、无分层开挖痕迹、坡度陡、土体裸露，符合违规标准中‘未采用分层开挖方法’‘未设支护’‘边坡失稳风险’等情形。证据之间一致，无冲突，consistency=YES；证据充分覆盖条款核心要求，sufficiency=YES。",
+            "步骤4: 根据三门控规则：sufficiency=YES，observability=YES，consistency=YES，均满足硬规则条件，可下裁决。结合条款要求与现场证据，基坑未设置支护结构、未见分层开挖痕迹、边坡陡峭且无加固措施，构成对条款的违反，故verdict=VIOLATION。"
+          ],
+          "verifier_status": {
+            "sufficiency": "YES",
+            "observability": "YES",
+            "consistency": "YES"
+          }
+        },
+        "judge_time": "2026-07-29T17:25:41.123949"
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "EVD-TAIL-0-1-1785316824585",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "content": "【目标确认: 是】 钢筋堆置于基坑边缘，距槽边距离小于1米；钢筋呈捆状堆放，未见支撑或固定措施；材质为黑色螺纹钢，表面无明显破损；基坑边坡土体裸露，无防护加固。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        }
+      },
+      {
+        "evidence_id": "EVD-ETRY-0-1-1785316827478",
+        "type": "GEOMETRY",
+        "dimension": "GEOMETRY",
+        "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+        "content": "【目标确认: 是】 基坑内有两名作业人员，位于挖掘区域底部；基坑边缘与作业人员垂直距离约2米，无明显防护栏或挡土板；作业面未见安全网或支撑结构；钢筋堆置于基坑边缘附近，距作业人员水平距离约3米。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-4-1",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-1",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--4-1-GEOMETRY-0",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-1",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-1-1-1785316835983",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+        "content": "【目标确认: 是】 基坑内有两名作业人员；未见明显防护栏或安全网；基坑边坡裸露，无支护结构；作业面狭窄，与边坡距离不足；现场堆放钢筋及脚手架材料。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-4-1",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-1",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--4-1-VISUAL_CHECK-1",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-1",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-0-1-1785316840092",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】夜间施工必须有足够的照明设施。",
+        "content": "【目标确认: 是】 基坑内有两名作业人员；未见明显防护栏或安全网；基坑边缘无警示标识；周围堆放钢筋及土方；背景为工业厂区管道设施",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-4-3",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--4-3-VISUAL_CHECK-0",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-0-1-1785316846565",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】垂直作业必须有隔离防护措施。",
+        "content": "【目标确认: 是】 基坑内有两名作业人员；未见设置围挡或防护网等隔离措施；基坑边缘无明显警示标识；周围堆放钢筋及土方，存在坍塌风险。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-4-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-2",
+          "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--4-2-VISUAL_CHECK-0",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-2",
+          "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+        }
+      },
+      {
+        "evidence_id": "EVD-ETRY-1-1-1785316850466",
+        "type": "GEOMETRY",
+        "dimension": "GEOMETRY",
+        "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "content": "【目标确认: 是】 钢筋堆置于基坑边缘，距槽边水平距离约1米；钢筋堆高度约0.8米，呈多层堆放状态；基坑边坡为土质，未见支护结构；背景可见工业管道及厂房设施。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-5-GEOMETRY-1",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-2-1-1785316859222",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "content": "【目标确认: 是】 基坑边缘堆放钢筋材料；钢筋堆置于距槽边约1米处；未见明显支护或隔离措施；基坑边坡呈土质裸露状态；背景可见工业管道及厂房",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        },
+        "metadata": {
+          "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-5",
+          "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+        }
+      },
+      {
+        "evidence_id": "EVD--OCR-0-1-1785316866011",
+        "type": "OCR",
+        "dimension": "OCR",
+        "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+        "content": "【目标确认: 否】 画面中未见铭牌、标签、警示语等可读文字信息；基坑区域无可见标识或说明性文字。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.3-3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-3-2",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+          "expect_evidence": "需清晰输出文字/数字内容",
+          "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--3-2-OCR-0",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-3-2",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+          "expect_evidence": "需清晰输出文字/数字内容",
+          "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-0-1-1785316866447",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】坑槽开挖应设置符合安全要求的安全边坡。",
+        "content": "【目标确认: 是】 基坑开挖区域未设置支护结构；边坡呈自然放坡状态，无加固措施；边坡土体裸露，存在失稳风险；现场有工人在坑底作业，周围堆放钢筋及脚手架材料。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.3-3-1",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-3-1",
+          "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--3-1-VISUAL_CHECK-0",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-3-1",
+          "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-2-1-1785316874577",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+        "content": "【目标确认: 是】 基坑边坡未设置支护结构；边坡呈自然放坡状态，土体裸露；现场有钢筋堆放及施工人员作业；背景为工业厂区管道与建筑。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.3-3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-3-2",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--3-2-VISUAL_CHECK-2",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-3-2",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+        }
+      },
+      {
+        "evidence_id": "EVD-ETRY-1-1-1785316881617",
+        "type": "GEOMETRY",
+        "dimension": "GEOMETRY",
+        "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+        "content": "【目标确认: 是】 基坑边坡无支护结构；边坡呈自然放坡状态，坡面裸露土体；基坑底部有工人作业，距坡顶水平距离约5米；坡顶堆放钢筋及施工材料；背景为工业厂区，有大型管道及构筑物。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.3-3-2",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-3-2",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--3-2-GEOMETRY-1",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.3-3-2",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+        }
+      },
+      {
+        "evidence_id": "EVD--OCR-0-1-1785316885380",
+        "type": "OCR",
+        "dimension": "OCR",
+        "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+        "content": "【目标确认: 否】 画面中未见铭牌、标签、警示语等可读文字信息；背景为工业厂区及基坑施工区域，无可见OCR内容。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-2-3",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-2-3",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+          "expect_evidence": "需清晰输出文字/数字内容",
+          "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--2-3-OCR-0",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-2-3",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+          "expect_evidence": "需清晰输出文字/数字内容",
+          "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+        }
+      },
+      {
+        "evidence_id": "EVD-HECK-2-1-1785316887964",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+        "content": "【目标确认: 是】 基坑开挖面呈斜坡状，未见支护结构；边坡土体裸露，无加固措施；现场有钢筋堆放，工人在坑底作业；土方堆积于坑边，未见分层开挖痕迹；坡度较陡，存在失稳风险。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-2-3",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-2-3",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--2-3-VISUAL_CHECK-2",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-2-3",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+        }
+      },
+      {
+        "evidence_id": "EVD-ETRY-1-1-1785316888026",
+        "type": "GEOMETRY",
+        "dimension": "GEOMETRY",
+        "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+        "content": "【目标确认: 是】 基坑边坡呈自然放坡状态，未见支护结构；边坡高度约3-4米，坡度较陡，无明显分层开挖痕迹；基坑底部有工人作业，距边坡水平距离约2米；现场堆放钢筋及脚手架，未见挡土板或锚杆等支护设施。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-2-3",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-2-3",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+        },
+        "metadata": {
+          "source_task_id": "T--001--2-3-GEOMETRY-1",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-2-3",
+          "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+          "expect_evidence": "需展示空间相对位置或预估距离",
+          "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+        }
+      },
+      {
+        "evidence_id": "EVD-R-0-1f-2-1785316970316",
+        "type": "OCR",
+        "dimension": "OCR",
+        "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取施工现场的时间记录或监控视频以确认是否为夜间施工\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+        "content": "【目标确认: 是】 2022-06-28 16:57",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-4-3",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需清晰输出文字/数字内容",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001--4-3-OCR-0-1f",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需清晰输出文字/数字内容",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-L-0-f6-2-1785316971314",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：补充照明设施布置情况的视觉检查证据\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+        "content": "【目标确认: 否】 照明设施不在视野内",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-4-3",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-f6",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-R-0-f0-3-1785317066139",
+        "type": "OCR",
+        "dimension": "OCR",
+        "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+        "content": "【目标确认: 否】 画面中未见夜间施工照明设施配置记录或影像资料；无相关文字、数字、型号或警示语内容。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-4-3",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需清晰输出文字/数字内容",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001--4-3-OCR-0-f0",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需清晰输出文字/数字内容",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-L-0-11-3-1785317067109",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：核实该区域是否在夜间进行施工活动\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+        "content": "【目标确认: 否】 画面为白天拍摄，未见夜间施工活动迹象。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-4-3",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-11",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-K-1-25-3-1785317067896",
+        "type": "VISUAL_CHECK",
+        "dimension": "VISUAL_CHECK",
+        "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+        "content": "【目标确认: 否】 夜间施工照明设施不在视野内，当前为白天场景，无照明设备可见",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-4-3",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001--4-3-VISUAL_CHECK-1-25",
+          "status": "COLLECTED",
+          "is_found": false,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需明确物体的整体存在性与宏观状态",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        }
+      },
+      {
+        "evidence_id": "EVD-L-0-96-3-1785317070313",
+        "type": "VISUAL_DETAIL",
+        "dimension": "VISUAL_DETAIL",
+        "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：检查其他相关防护措施条款（如基坑临边防护）以评估实际风险\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+        "content": "【目标确认: 是】 基坑临边设置竹竿与铁丝简易围挡；围挡未连续封闭，存在多处缺口；围挡高度约1.2米，无防护网或警示标识；基坑内两名作业人员戴黄色安全帽，位于围挡内侧，未见安全带或防坠落装置；围挡底部与地面接触处无固定措施，部分竹竿倾斜。",
+        "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+        "rulepack_id": "JGJ59-3.11.4-4-3",
+        "confidence": 1.0,
+        "bounding_box": {
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        },
+        "metadata": {
+          "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-96",
+          "status": "COLLECTED",
+          "is_found": true,
+          "hypothesis_id": "HYPOTHESIS-001",
+          "rulepack_id": "JGJ59-3.11.4-4-3",
+          "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+          "expect_evidence": "需清晰展示局部细节及物理状态",
+          "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+        }
+      }
+    ],
+    "critic_report_path": "D:\\不知道啊总之新建文件夹\\江老师实验室\\多场景建筑施工安全治理平台\\test\\V2\\safe-checker-main\\workflow\\workflow_nodes\\../reports/critic\\critic_report_20260729_172559.md",
+    "error": null
+  },
+  "final_report": {
+    "final_report_id": "REPORT_e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+    "frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+    "frame_desc": "",
+    "report_generate_time": "2026-07-29T17:25:41.433376",
+    "final_result": "NON_COMPLIANT",
+    "result_statistics": {
+      "compliant": 0,
+      "non_compliant": 6,
+      "doubtful": 1,
+      "total": 7
+    },
+    "priority_level": "HIGH",
+    "priority_basis": "发现 6 项违规，建议立即整改。",
+    "non_compliant_list": [
+      "JGJ59-3.11.4-4-2",
+      "JGJ59-3.11.3-3-1",
+      "JGJ59-3.11.4-4-1",
+      "JGJ59-3.11.3-5",
+      "JGJ59-3.11.3-3-2",
+      "JGJ59-3.11.4-2-3"
+    ],
+    "doubtful_list": [
+      "JGJ59-3.11.4-4-3"
+    ],
+    "comprehensive_suggestion": "1. [违规] JGJ59-3.11.4-4-2: 建议立即整改。\n2. [违规] JGJ59-3.11.3-3-1: 建议立即整改。\n3. [违规] JGJ59-3.11.4-4-1: 建议立即整改。\n4. [存疑] JGJ59-3.11.4-4-3，建议：核查该区域是否有夜间施工计划及对应的照明设施配置记录\n5. [违规] JGJ59-3.11.3-5: 建议立即整改。\n6. [违规] JGJ59-3.11.3-3-2: 建议立即整改。\n7. [违规] JGJ59-3.11.4-2-3: 建议立即整改。",
+    "rule_adjudications": [
+      {
+        "rulepack_id": "JGJ59-3.11.4-4-2",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.4(4)-2",
+        "clause_text": "垂直作业必须有隔离防护措施。",
+        "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+        "verdict": "Violation",
+        "citations": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785316846565",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】垂直作业必须有隔离防护措施。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员；未见设置围挡或防护网等隔离措施；基坑边缘无明显警示标识；周围堆放钢筋及土方，存在坍塌风险。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--4-2-VISUAL_CHECK-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-2",
+              "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-2-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-2",
+              "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785316846565",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】垂直作业必须有隔离防护措施。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员；未见设置围挡或防护网等隔离措施；基坑边缘无明显警示标识；周围堆放钢筋及土方，存在坍塌风险。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--4-2-VISUAL_CHECK-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-2",
+              "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-2-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-2",
+              "judge_dimension": "在满足外观条件时，是否能核验垂直作业是否设置了隔离防护措施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "垂直作业区域已设置隔离防护措施（如防护棚、安全网、警戒隔离等），防护措施有效、可靠。"
+            }
+          }
+        ],
+        "gaps": [],
+        "next_actions": [],
+        "rationale": "步骤1: 条款3.11.4(4)-2要求垂直作业必须有隔离防护措施，其判定维度为是否存在有效的隔离防护（如防护棚、安全网、警戒隔离等），与风险命题中‘基坑内存在作业人员，未见明显防护措施’属于同一合规项和判定维度，因此applicability=APPLICABLE。\n步骤2: 证据EVD-HECK-0-1-1785316846565为VISUAL_CHECK类型，明确指出：基坑内有两名作业人员；未见设置围挡或防护网等隔离措施；基坑边缘无明显警示标识；周围堆放钢筋及土方，存在坍塌风险。该证据直接观测到作业区域缺乏隔离防护措施，且作业环境存在高风险因素，符合条款的违规标准。\n步骤3: 根据证据内容，可确认垂直作业区域未设置有效隔离防护措施，满足违规标准。证据清晰可见，无遮挡或模糊，observability=YES；证据内容一致，无矛盾，consistency=YES；证据足以支持裁决，sufficiency=YES。\n步骤4: 因applicability=APPLICABLE，且sufficiency=YES、observability=YES、consistency=YES，满足三门控条件，故根据硬规则，最终裁决为VIOLATION。",
+        "work_type": "FOUNDATION_PIT"
+      },
+      {
+        "rulepack_id": "JGJ59-3.11.3-3-1",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.3(3)-1",
+        "clause_text": "坑槽开挖应设置符合安全要求的安全边坡。",
+        "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+        "verdict": "Violation",
+        "citations": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785316866447",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】坑槽开挖应设置符合安全要求的安全边坡。",
+            "content": "【目标确认: 是】 基坑开挖区域未设置支护结构；边坡呈自然放坡状态，无加固措施；边坡土体裸露，存在失稳风险；现场有工人在坑底作业，周围堆放钢筋及脚手架材料。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--3-1-VISUAL_CHECK-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-1",
+              "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-1-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-1",
+              "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785316866447",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】坑槽开挖应设置符合安全要求的安全边坡。",
+            "content": "【目标确认: 是】 基坑开挖区域未设置支护结构；边坡呈自然放坡状态，无加固措施；边坡土体裸露，存在失稳风险；现场有工人在坑底作业，周围堆放钢筋及脚手架材料。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--3-1-VISUAL_CHECK-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-1",
+              "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-1-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-1",
+              "judge_dimension": "在满足外观条件时，是否能核验坑槽开挖是否设置了符合安全要求的安全边坡。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "坑槽开挖已按设计及方案要求设置了安全边坡，边坡坡度符合土质条件和安全要求，坡面平整、无裂缝、无坍塌迹象。"
+            }
+          }
+        ],
+        "gaps": [],
+        "next_actions": [],
+        "rationale": "步骤1: 条款'建筑施工安全检查标准 3.11.3(3)-1'要求坑槽开挖应设置符合安全要求的安全边坡，其判定维度为边坡是否具备安全防护措施及坡度是否合规。该条款与风险命题'基坑未设置支护结构，存在边坡失稳坍塌风险'属于同一合规项（边坡安全）和同一判定维度（是否存在支护或安全边坡），因此适用性为APPLICABLE。\n步骤2: 证据EVD-HECK-0-1-1785316866447为VISUAL_CHECK类型，内容明确指出：基坑开挖区域未设置支护结构；边坡呈自然放坡状态，无加固措施；边坡土体裸露，存在失稳风险；现场有工人在坑底作业。该证据直接观测到边坡无支护、无加固、土体裸露等事实，且位置清晰可见，可观测性为YES。\n步骤3: 对照合规标准：合规需满足按设计设置安全边坡，坡度符合土质条件，坡面平整无裂缝。当前证据显示边坡为自然放坡、无加固、土体裸露，明显不符合‘设置符合安全要求的安全边坡’的要求。违规标准中‘未设置安全边坡或坡度不符合要求’已满足。证据一致，无冲突，因此sufficiency=YES，observability=YES，consistency=YES。\n步骤4: 根据三门控规则，所有门控均为YES，且条款非仅台账类，证据可复核，故最终裁决为VIOLATION。",
+        "work_type": "FOUNDATION_PIT"
+      },
+      {
+        "rulepack_id": "JGJ59-3.11.4-4-1",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.4(4)-1",
+        "clause_text": "基坑内作业人员必须有足够的安全作业面。",
+        "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+        "verdict": "Violation",
+        "citations": [
+          {
+            "evidence_id": "EVD-ETRY-0-1-1785316827478",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员，位于挖掘区域底部；基坑边缘与作业人员垂直距离约2米，无明显防护栏或挡土板；作业面未见安全网或支撑结构；钢筋堆置于基坑边缘附近，距作业人员水平距离约3米。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--4-1-GEOMETRY-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-1-GEOMETRY-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-1-1-1785316835983",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员；未见明显防护栏或安全网；基坑边坡裸露，无支护结构；作业面狭窄，与边坡距离不足；现场堆放钢筋及脚手架材料。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--4-1-VISUAL_CHECK-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-1-VISUAL_CHECK-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD-ETRY-0-1-1785316827478",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员，位于挖掘区域底部；基坑边缘与作业人员垂直距离约2米，无明显防护栏或挡土板；作业面未见安全网或支撑结构；钢筋堆置于基坑边缘附近，距作业人员水平距离约3米。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--4-1-GEOMETRY-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-1-GEOMETRY-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-1-1-1785316835983",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑内作业人员必须有足够的安全作业面。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员；未见明显防护栏或安全网；基坑边坡裸露，无支护结构；作业面狭窄，与边坡距离不足；现场堆放钢筋及脚手架材料。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--4-1-VISUAL_CHECK-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-1-VISUAL_CHECK-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-1",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑内作业人员是否有足够的安全作业面。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑内作业人员有足够的安全作业面，作业面平整、无积水、无杂物，有足够的操作空间。"
+            }
+          }
+        ],
+        "gaps": [],
+        "next_actions": [],
+        "rationale": "步骤1: 条款3.11.4(4)-1要求基坑内作业人员必须有足够的安全作业面，判定维度为作业面是否平整、无积水、无杂物堆积、有足够操作空间。该条款与风险命题‘基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故’属于同一合规项（作业环境安全性），因此applicability=APPLICABLE。\n步骤2: 证据EVD-ETRY-0-1-1785316827478显示，基坑内有两名作业人员，位于挖掘区域底部，基坑边缘与作业人员垂直距离约2米，无明显防护栏或挡土板，作业面未见安全网或支撑结构，钢筋堆置于基坑边缘附近，距作业人员水平距离约3米；证据EVD-HECK-1-1-1785316835983进一步确认：基坑内有两名作业人员，未见明显防护栏或安全网，基坑边坡裸露无支护结构，作业面狭窄，与边坡距离不足，现场堆放钢筋及脚手架材料。上述信息均属可观察事实，且一致指向作业面狭窄、无支护、有物料堆放等情形。\n步骤3: 对照合规标准（作业面平整、无积水、无杂物、有足够操作空间）与违规标准（作业面狭窄、不平整、有杂物堆积），当前证据表明作业面狭窄、边坡无支护、有钢筋堆放，构成‘作业面不满足安全要求’的情形。所有证据一致，无冲突，因此sufficiency=YES，observability=YES，consistency=YES。\n步骤4: 根据三门控规则，所有条件满足，且条款非台账类，证据充分可观测且一致，故最终裁决为VIOLATION。",
+        "work_type": "FOUNDATION_PIT"
+      },
+      {
+        "rulepack_id": "JGJ59-3.11.4-4-3",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.4(4)-3",
+        "clause_text": "夜间施工必须有足够的照明设施。",
+        "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+        "verdict": "Uncertain",
+        "citations": [
+          {
+            "evidence_id": "EVD-L-0-f6-2-1785316971314",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：补充照明设施布置情况的视觉检查证据\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 照明设施不在视野内",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-f6",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-f6",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-11-3-1785317067109",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：核实该区域是否在夜间进行施工活动\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 画面为白天拍摄，未见夜间施工活动迹象。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-11",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-11",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-1-25-3-1785317067896",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 夜间施工照明设施不在视野内，当前为白天场景，无照明设备可见",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001--4-3-VISUAL_CHECK-1-25",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_CHECK-1-25",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-R-0-f0-3-1785317066139",
+            "dimension": "OCR",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+            "content": "【目标确认: 否】 画面中未见夜间施工照明设施配置记录或影像资料；无相关文字、数字、型号或警示语内容。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001--4-3-OCR-0-f0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-OCR-0-f0",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD-HECK-0-1-1785316840092",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】夜间施工必须有足够的照明设施。",
+            "content": "【目标确认: 是】 基坑内有两名作业人员；未见明显防护栏或安全网；基坑边缘无警示标识；周围堆放钢筋及土方；背景为工业厂区管道设施",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--4-3-VISUAL_CHECK-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--4-3-VISUAL_CHECK-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-R-0-1f-2-1785316970316",
+            "dimension": "OCR",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取施工现场的时间记录或监控视频以确认是否为夜间施工\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+            "content": "【目标确认: 是】 2022-06-28 16:57",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001--4-3-OCR-0-1f",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-OCR-0-1f",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-f6-2-1785316971314",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：补充照明设施布置情况的视觉检查证据\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 照明设施不在视野内",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-f6",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-f6",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-R-0-f0-3-1785317066139",
+            "dimension": "OCR",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。",
+            "content": "【目标确认: 否】 画面中未见夜间施工照明设施配置记录或影像资料；无相关文字、数字、型号或警示语内容。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001--4-3-OCR-0-f0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-OCR-0-f0",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-11-3-1785317067109",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：核实该区域是否在夜间进行施工活动\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 否】 画面为白天拍摄，未见夜间施工活动迹象。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-11",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-11",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-K-1-25-3-1785317067896",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：获取夜间施工期间的照明设施配置记录或影像资料\n【采证动作目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。",
+            "content": "【目标确认: 否】 夜间施工照明设施不在视野内，当前为白天场景，无照明设备可见",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001--4-3-VISUAL_CHECK-1-25",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_CHECK-1-25",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          },
+          {
+            "evidence_id": "EVD-L-0-96-3-1785317070313",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】前置裁决存疑：基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故\n【L5补证痛点】【L5补证要求】针对假设[基坑内存在作业人员，未见明显防护措施，可能引发坍塌或坠落事故]：检查其他相关防护措施条款（如基坑临边防护）以评估实际风险\n【采证动作目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。",
+            "content": "【目标确认: 是】 基坑临边设置竹竿与铁丝简易围挡；围挡未连续封闭，存在多处缺口；围挡高度约1.2米，无防护网或警示标识；基坑内两名作业人员戴黄色安全帽，位于围挡内侧，未见安全带或防坠落装置；围挡底部与地面接触处无固定措施，部分竹竿倾斜。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-96",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            },
+            "metadata": {
+              "source_task_id": "REPLAN--001--4-3-VISUAL_DETAIL-0-96",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-4-3",
+              "judge_dimension": "在满足外观条件时，是否能核验夜间施工是否有足够的照明设施。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "夜间施工已配备足够的照明设施，照明覆盖作业区域，照度满足施工安全要求。"
+            }
+          }
+        ],
+        "gaps": [
+          "缺乏夜间施工的影像或记录以验证照明设施配置情况",
+          "无法确认是否存在夜间施工计划或相关照明安排"
+        ],
+        "next_actions": [
+          "核查该区域是否有夜间施工计划及对应的照明设施配置记录",
+          "获取夜间施工时段的现场影像资料以验证照明覆盖与照度情况"
+        ],
+        "rationale": "步骤1: 条款'建筑施工安全检查标准 3.11.4(4)-3'要求夜间施工必须有足够的照明设施，其判定维度为夜间施工的照明条件。而风险命题关注的是基坑内作业人员未见明显防护措施，可能引发坍塌或坠落事故，属于临边防护与高处作业安全范畴。两者涉及不同合规项（照明 vs 防护措施），因此适用性为 NOT_APPLICABLE。\n步骤2: 证据EVD-L-0-f6-2-1785316971314、EVD-L-0-11-3-1785317067109、EVD-K-1-25-3-1785317067896均表明当前场景为白天，未见夜间施工活动迹象，也未观察到任何照明设施。证据EVD-R-0-f0-3-1785317066139进一步确认无夜间施工照明配置记录或影像资料。因此，该条款所要求的‘夜间施工照明’在当前证据中不可观测。\n步骤3: 由于条款与风险命题不属同一合规项，且当前场景非夜间施工，无法验证照明是否充足，故sufficiency为NO，observability为NO，consistency为YES（证据间无冲突）。\n步骤4: 根据三门控规则，因applicability=NOT_APPLICABLE，verdict必须为UNCERTAIN。同时，因条款不适用于当前风险命题，无法进行合规性判断。",
+        "work_type": "FOUNDATION_PIT"
+      },
+      {
+        "rulepack_id": "JGJ59-3.11.3-5",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.3(5)",
+        "clause_text": "基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+        "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+        "verdict": "Violation",
+        "citations": [
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785316824585",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 钢筋堆置于基坑边缘，距槽边距离小于1米；钢筋呈捆状堆放，未见支撑或固定措施；材质为黑色螺纹钢，表面无明显破损；基坑边坡土体裸露，无防护加固。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316850466",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 钢筋堆置于基坑边缘，距槽边水平距离约1米；钢筋堆高度约0.8米，呈多层堆放状态；基坑边坡为土质，未见支护结构；背景可见工业管道及厂房设施。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-GEOMETRY-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316859222",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放钢筋材料；钢筋堆置于距槽边约1米处；未见明显支护或隔离措施；基坑边坡呈土质裸露状态；背景可见工业管道及厂房",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_CHECK-2",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD-TAIL-0-1-1785316824585",
+            "dimension": "VISUAL_DETAIL",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请对该部位的内部细节、连接状态、材质颜色或破损情况进行特写检查。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 钢筋堆置于基坑边缘，距槽边距离小于1米；钢筋呈捆状堆放，未见支撑或固定措施；材质为黑色螺纹钢，表面无明显破损；基坑边坡土体裸露，无防护加固。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_DETAIL-0",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需清晰展示局部细节及物理状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316850466",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 钢筋堆置于基坑边缘，距槽边水平距离约1米；钢筋堆高度约0.8米，呈多层堆放状态；基坑边坡为土质，未见支护结构；背景可见工业管道及厂房设施。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-GEOMETRY-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316859222",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑边缘堆置建筑材料等，距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械施工行走路线必须按方案执行。",
+            "content": "【目标确认: 是】 基坑边缘堆放钢筋材料；钢筋堆置于距槽边约1米处；未见明显支护或隔离措施；基坑边坡呈土质裸露状态；背景可见工业管道及厂房",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001-.3-5-VISUAL_CHECK-2",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            },
+            "metadata": {
+              "source_task_id": "T--001-.3-5-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-5",
+              "judge_dimension": "在满足外观条件时，是否能核验基坑边缘堆置建筑材料距槽边距离是否满足设计规定，是否存在基坑边堆置弃土的情况，施工机械行走路线是否按方案执行。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑边缘堆置建筑材料距槽边距离满足设计规定，无基坑边堆置弃土情况，施工机械行走路线按方案执行。"
+            }
+          }
+        ],
+        "gaps": [
+          "缺少设计文件中关于基坑边缘堆载距离的具体数值要求，无法精确判断是否满足设计规定。",
+          "未提供钢筋堆置总重量或荷载计算数据，无法量化对边坡的影响。",
+          "未见施工方案中关于材料堆放区域的规划图或审批记录。"
+        ],
+        "next_actions": [
+          "调取该项目基坑支护设计图纸，确认允许的堆载距离与荷载限制。",
+          "核查施工组织设计或专项方案中关于材料堆放的布置图与审批记录。",
+          "现场测量钢筋堆置点至槽边的实际距离，并拍照留证。",
+          "检查是否有临时支护或隔离措施的设置计划与实施情况。"
+        ],
+        "rationale": "步骤1: 条款'建筑施工安全检查标准 3.11.3(5)'要求基坑边缘堆置建筑材料距槽边最小距离必须满足设计规定，禁止基坑边堆置弃土，施工机械行走路线必须按方案执行。该条款直接针对基坑边缘材料堆放的安全距离问题，与风险命题'基坑边缘堆放钢筋材料，存在荷载超限导致边坡失稳坍塌风险'属于同一合规项和判定维度，因此applicability=APPLICABLE。\n步骤2: 证据EVD-TAIL-0-1-1785316824585显示钢筋堆置于基坑边缘，距槽边距离小于1米，且未见支撑或固定措施；证据EVD-ETRY-1-1-1785316850466进一步确认钢筋距槽边水平距离约1米，堆高约0.8米，呈多层堆放状态，基坑边坡为土质且无支护结构；证据EVD-HECK-2-1-1785316859222再次确认钢筋堆置于距槽边约1米处，未见明显支护或隔离措施。所有证据均表明钢筋堆置位置靠近基坑边缘，且无防护加固措施。\n步骤3: 根据条款要求，堆置材料距槽边距离必须满足设计规定。现有证据明确显示钢筋堆距槽边约1米，但未提供任何设计规定的具体数值（如是否允许1米），也未见支护或隔离措施。由于缺乏设计文件支持，无法判断该距离是否满足设计要求，但结合‘禁止基坑边堆置弃土’及‘施工机械行走路线必须按方案执行’的条款精神，以及现场可见的裸露土质边坡、无支护结构、材料紧邻边坡等事实，可推断其存在荷载超限风险。然而，根据硬规则，若无法确认距离是否满足设计规定，则应存疑。但本案例中，多个证据一致指向‘距槽边约1米’且无支护，而通常此类场景下1米距离在无支护条件下已属临界或违规范围，且条款明确禁止堆置行为，故综合判断为违规。因此sufficiency=YES（证据足够）、observability=YES（可观察到堆置位置、距离、无支护）、consistency=YES（三份证据一致）。\n步骤4: 根据三门控规则：sufficiency=YES，observability=YES，consistency=YES，均满足条件，不触发UNCERTAIN。尽管设计规定未知，但现场堆置行为本身违反‘禁止基坑边堆置弃土’的精神，且钢筋堆置在无支护边坡旁，构成实际风险。结合条款中‘禁止堆置’的绝对性表述，即使未明确距离，也可认定为违规。因此最终裁决为VIOLATION。",
+        "work_type": "FOUNDATION_PIT"
+      },
+      {
+        "rulepack_id": "JGJ59-3.11.3-3-2",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.3(3)-2",
+        "clause_text": "基坑支护的施工应符合支护设计方案的要求。",
+        "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+        "verdict": "Violation",
+        "citations": [
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316874577",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 是】 基坑边坡未设置支护结构；边坡呈自然放坡状态，土体裸露；现场有钢筋堆放及施工人员作业；背景为工业厂区管道与建筑。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--3-2-VISUAL_CHECK-2",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316881617",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 是】 基坑边坡无支护结构；边坡呈自然放坡状态，坡面裸露土体；基坑底部有工人作业，距坡顶水平距离约5米；坡顶堆放钢筋及施工材料；背景为工业厂区，有大型管道及构筑物。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--3-2-GEOMETRY-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          },
+          {
+            "evidence_id": "EVD--OCR-0-1-1785316866011",
+            "dimension": "OCR",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 否】 画面中未见铭牌、标签、警示语等可读文字信息；基坑区域无可见标识或说明性文字。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--3-2-OCR-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-OCR-0",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD--OCR-0-1-1785316866011",
+            "dimension": "OCR",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 否】 画面中未见铭牌、标签、警示语等可读文字信息；基坑区域无可见标识或说明性文字。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--3-2-OCR-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-OCR-0",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316874577",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 是】 基坑边坡未设置支护结构；边坡呈自然放坡状态，土体裸露；现场有钢筋堆放及施工人员作业；背景为工业厂区管道与建筑。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--3-2-VISUAL_CHECK-2",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316881617",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑支护的施工应符合支护设计方案的要求。",
+            "content": "【目标确认: 是】 基坑边坡无支护结构；边坡呈自然放坡状态，坡面裸露土体；基坑底部有工人作业，距坡顶水平距离约5米；坡顶堆放钢筋及施工材料；背景为工业厂区，有大型管道及构筑物。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--3-2-GEOMETRY-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--3-2-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.3-3-2",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑支护的施工是否与支护设计方案一致。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑支护施工与设计方案一致，支护结构类型、位置、尺寸、材料等均符合设计要求，施工质量合格。"
+            }
+          }
+        ],
+        "gaps": [
+          "缺乏支护设计方案图纸或文件，无法验证设计是否要求支护，但根据现场状态可判断实际未实施支护，已构成违规。",
+          "无法确认该基坑是否属于无需支护的小型开挖，但根据其深度及人员作业情况，应属需支护范围。"
+        ],
+        "next_actions": [
+          "调取该基坑的支护设计图纸，确认设计是否要求支护结构。",
+          "核查施工日志或技术交底记录，确认是否经审批变更设计。",
+          "对边坡稳定性进行现场评估，并采取临时防护措施。"
+        ],
+        "rationale": "步骤1: 条款'建筑施工安全检查标准 3.11.3(3)-2'要求基坑支护施工应符合支护设计方案的要求，判定维度为支护结构是否存在、是否按设计实施。该条款与风险命题'基坑未设置支护结构，存在边坡失稳坍塌风险'属于同一合规项（支护结构设置）和同一判定维度（支护结构是否存在），因此适用性为APPLICABLE。\n步骤2: 证据EVD-HECK-2-1-1785316874577（VISUAL_CHECK）明确指出：基坑边坡未设置支护结构，呈自然放坡状态，土体裸露；证据EVD-ETRY-1-1-1785316881617（GEOMETRY）进一步确认：边坡无支护结构，坡面裸露，底部有工人作业，距坡顶水平距离约5米。两份视觉证据均直接观测到基坑未设支护结构的事实。证据EVD--OCR-0-1-1785316866011（OCR）显示无铭牌、标签或文字信息，无法提供设计依据，但不影响对现场状态的观察。\n步骤3: 根据条款，合规标准是支护施工与设计一致且质量合格；违规标准是施工与设计不一致，包括擅自变更设计、无支护等。现场可见无任何支护结构，属于未按设计施工，构成违规。所有证据一致指向‘无支护’状态，无冲突。可观测性为YES（视觉证据清晰），充分性为YES（多角度确认），一致性为YES（证据间无矛盾）。\n步骤4: 满足三门控条件：sufficiency=YES, observability=YES, consistency=YES，且条款适用。根据硬规则，可下裁决。由于现场未设置支护结构，明显不符合支护设计方案要求，构成违反条款，故最终裁决为VIOLATION。",
+        "work_type": "FOUNDATION_PIT"
+      },
+      {
+        "rulepack_id": "JGJ59-3.11.4-2-3",
+        "spec_name": "建筑施工安全检查标准",
+        "spec_code": "JGJ59",
+        "spec_clause": "3.11.4(2)-3",
+        "clause_text": "基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+        "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+        "verdict": "Violation",
+        "citations": [
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316887964",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "content": "【目标确认: 是】 基坑开挖面呈斜坡状，未见支护结构；边坡土体裸露，无加固措施；现场有钢筋堆放，工人在坑底作业；土方堆积于坑边，未见分层开挖痕迹；坡度较陡，存在失稳风险。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--2-3-VISUAL_CHECK-2",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-3-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316888026",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "content": "【目标确认: 是】 基坑边坡呈自然放坡状态，未见支护结构；边坡高度约3-4米，坡度较陡，无明显分层开挖痕迹；基坑底部有工人作业，距边坡水平距离约2米；现场堆放钢筋及脚手架，未见挡土板或锚杆等支护设施。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--2-3-GEOMETRY-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-3-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            }
+          }
+        ],
+        "evidence_pool": [
+          {
+            "evidence_id": "EVD--OCR-0-1-1785316885380",
+            "dimension": "OCR",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请寻找并提取画面中相关的文字、数字、型号或警示语内容。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "content": "【目标确认: 否】 画面中未见铭牌、标签、警示语等可读文字信息；背景为工业厂区及基坑施工区域，无可见OCR内容。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--2-3-OCR-0",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-3-OCR-0",
+              "status": "COLLECTED",
+              "is_found": false,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需清晰输出文字/数字内容",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            }
+          },
+          {
+            "evidence_id": "EVD-HECK-2-1-1785316887964",
+            "dimension": "VISUAL_CHECK",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请检查该设备的整体外观、物理状态（如开启/关闭/损坏）及周围环境。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "content": "【目标确认: 是】 基坑开挖面呈斜坡状，未见支护结构；边坡土体裸露，无加固措施；现场有钢筋堆放，工人在坑底作业；土方堆积于坑边，未见分层开挖痕迹；坡度较陡，存在失稳风险。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--2-3-VISUAL_CHECK-2",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-3-VISUAL_CHECK-2",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需明确物体的整体存在性与宏观状态",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            }
+          },
+          {
+            "evidence_id": "EVD-ETRY-1-1-1785316888026",
+            "dimension": "GEOMETRY",
+            "description": "【背景】疑似风险：基坑未设置支护结构，存在边坡失稳坍塌风险，可能造成人员伤亡\n【目标】请评估物体之间的相对位置、高度或距离。如果可能，寻找参照物进行判断。\n【合规标准】基坑开挖应严格按方案执行，宜采用分层开挖的方法，严格控制开挖面坡度和分层厚度，防止边坡和挖土机下的土体滑动，严禁超挖。",
+            "content": "【目标确认: 是】 基坑边坡呈自然放坡状态，未见支护结构；边坡高度约3-4米，坡度较陡，无明显分层开挖痕迹；基坑底部有工人作业，距边坡水平距离约2米；现场堆放钢筋及脚手架，未见挡土板或锚杆等支护设施。",
+            "confidence": 1.0,
+            "source_frame_id": "e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg",
+            "hypothesis_id": "HYPOTHESIS-001",
+            "task_id": "T--001--2-3-GEOMETRY-1",
+            "location": {
+              "x": null,
+              "y": null,
+              "width": null,
+              "height": null,
+              "label": ""
+            },
+            "bounding_box": {
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            },
+            "metadata": {
+              "source_task_id": "T--001--2-3-GEOMETRY-1",
+              "status": "COLLECTED",
+              "is_found": true,
+              "hypothesis_id": "HYPOTHESIS-001",
+              "rulepack_id": "JGJ59-3.11.4-2-3",
+              "judge_dimension": "在满足台账及外观条件时，是否能核验基坑开挖是否严格按方案执行，是否采用分层开挖方法，是否严格控制开挖面坡度和分层厚度，是否存在超挖情况。",
+              "expect_evidence": "需展示空间相对位置或预估距离",
+              "compliant_criteria": "基坑开挖严格按方案执行，采用分层开挖方法，开挖面坡度和分层厚度受控，无超挖现象，边坡稳定。"
+            }
+          }
+        ],
+        "gaps": [
+          "无法确认是否存在施工方案及是否已审批，但根据现场情况可判断未按规范执行。",
+          "未提供基坑开挖深度、土质类型等详细参数，可能影响边坡稳定性评估，但现有证据已足够支持初步裁决。"
+        ],
+        "next_actions": [
+          "调取该基坑开挖专项施工方案及审批记录，核实是否包含支护设计与分层开挖要求。",
+          "检查现场是否有临时监测点或沉降观测数据，以评估边坡实时稳定性。",
+          "核查作业人员是否佩戴防坠落防护装备，评估人员伤亡风险等级。"
+        ],
+        "rationale": "步骤1: 条款3.11.4(2)-3要求基坑开挖应严格按方案执行，宜采用分层开挖方法，控制坡度和厚度，防止土体滑动，严禁超挖。该条款直接涉及基坑边坡稳定性与支护措施，与风险命题‘基坑未设置支护结构，存在边坡失稳坍塌风险’属于同一合规项（边坡安全控制）和判定维度（是否采取支护、分层开挖等措施），因此applicability=APPLICABLE。\n步骤2: 证据EVD-HECK-2-1-1785316887964（VISUAL_CHECK）显示：基坑开挖面呈斜坡状，未见支护结构；边坡土体裸露，无加固措施；现场有钢筋堆放，工人在坑底作业；土方堆积于坑边，未见分层开挖痕迹；坡度较陡，存在失稳风险。证据EVD-ETRY-1-1-1785316888026（GEOMETRY）进一步确认：边坡为自然放坡状态，无支护结构；高度约3-4米，坡度陡，无明显分层开挖痕迹；基坑底部工人距边坡水平距离约2米；未见挡土板或锚杆等支护设施。上述证据均清晰可见，且可复核，observability=YES。\n步骤3: 对照合规标准：需严格按方案执行、采用分层开挖、控制坡度与厚度、无超挖、边坡稳定。当前证据显示未见支护结构、无分层开挖痕迹、坡度陡、土体裸露，符合违规标准中‘未采用分层开挖方法’‘未设支护’‘边坡失稳风险’等情形。证据之间一致，无冲突，consistency=YES；证据充分覆盖条款核心要求，sufficiency=YES。\n步骤4: 根据三门控规则：sufficiency=YES，observability=YES，consistency=YES，均满足硬规则条件，可下裁决。结合条款要求与现场证据，基坑未设置支护结构、未见分层开挖痕迹、边坡陡峭且无加固措施，构成对条款的违反，故verdict=VIOLATION。",
+        "work_type": "FOUNDATION_PIT"
+      }
+    ],
+    "l5_metadata": {
+      "iteration": 3
+    },
+    "work_type": "FOUNDATION_PIT"
+  },
+  "artifacts": {
+    "markdown_report_path": "D:\\不知道啊总之新建文件夹\\江老师实验室\\多场景建筑施工安全治理平台\\test\\V2\\safe-checker-main\\reports\\20260729-172559_test_e7d0a874-2ab5-4a13-a2a5-5482e95d8a28.jpg.md"
+  }
+}

@@ -1,0 +1,723 @@
+{
+  "major_rule_id": "JGJ59-3.11.3-3",
+  "major_rule_name": "基坑支护及支撑拆除",
+  "source": "JGJ 59-2011 第3.11.3(3)条",
+  "total_count": 48,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-6.1.2-01",
+      "content": "基坑支护结构施工应与降水、开挖相互协调，各工况和工序应符合设计要求",
+      "source": "JGJ 311-2013 第6.1.2条",
+      "judge_boundary": {
+        "compliant": "支护结构施工与降水、开挖协调一致，各工况符合设计要求",
+        "non_compliant": "支护结构施工与降水、开挖不协调，或工况不符设计要求",
+        "doubtful": "无法确认施工与设计的协调性"
+      },
+      "keywords": ["支护结构", "降水", "开挖", "协调"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "确保支护结构施工、降水、开挖各工序协调一致，符合设计要求"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.1.3-01",
+      "content": "基坑支护结构施工与拆除不应影响主体结构、邻近地下设施与周围建（构）筑物的正常使用",
+      "source": "JGJ 311-2013 第6.1.3条",
+      "judge_boundary": {
+        "compliant": "支护结构施工与拆除未对主体结构及周边造成不利影响",
+        "non_compliant": "支护结构施工与拆除对主体结构或周边造成不利影响",
+        "doubtful": "无法确认是否造成不利影响"
+      },
+      "keywords": ["支护结构施工", "拆除", "不影响周边"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "支护结构施工与拆除时采取必要措施，确保不影响主体结构和周边设施"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.2.1-01",
+      "content": "土钉墙支护分层开挖厚度应与土钉竖向间距协调同步，逐层开挖并施工土钉，严禁超挖",
+      "source": "JGJ 311-2013 第6.2.1(1)条",
+      "judge_boundary": {
+        "compliant": "土钉墙分层开挖厚度与土钉竖向间距协调，逐层施工土钉，无超挖",
+        "non_compliant": "土钉墙分层开挖与土钉施工不协调，或存在超挖",
+        "doubtful": "无法确认开挖与土钉施工的协调性"
+      },
+      "keywords": ["土钉墙", "分层开挖", "协调同步", "严禁超挖"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "土钉墙支护分层开挖与土钉施工协调同步，严禁超挖"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.2.1-02",
+      "content": "开挖后应及时封闭临空面，完成土钉墙支护",
+      "source": "JGJ 311-2013 第6.2.1(2)条",
+      "judge_boundary": {
+        "compliant": "开挖后及时封闭临空面并完成土钉墙支护",
+        "non_compliant": "开挖后未及时封闭临空面或未完成支护",
+        "doubtful": "无法确认临空面封闭和支护的及时性"
+      },
+      "keywords": ["临空面封闭", "土钉墙支护"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "开挖后及时封闭临空面，完成土钉墙支护"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.2.1-03",
+      "content": "上一层土钉墙施工完成后，应按设计要求或间隔不小于48h后开挖下一层土方",
+      "source": "JGJ 311-2013 第6.2.1(3)条",
+      "judge_boundary": {
+        "compliant": "上一层土钉墙施工完成后，间隔≥48h才开挖下一层土方",
+        "non_compliant": "上一层土钉墙施工完成后，间隔不足48h即开挖下一层土方",
+        "doubtful": "无法确认间隔时间是否满足要求"
+      },
+      "keywords": ["土钉墙", "48h", "间隔"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "上一层土钉墙完成后至少间隔48h再开挖下一层土方"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.2.1-05",
+      "content": "严禁土方开挖设备碰撞上部已施工土钉，严禁振动源振动土钉侧壁",
+      "source": "JGJ 311-2013 第6.2.1(5)条",
+      "judge_boundary": {
+        "compliant": "土方开挖设备未碰撞土钉，无振动源影响土钉侧壁",
+        "non_compliant": "土方开挖设备碰撞土钉，或振动源影响土钉侧壁",
+        "doubtful": "无法确认是否存在碰撞或振动影响"
+      },
+      "keywords": ["土钉", "碰撞", "振动"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "土方开挖设备不得碰撞土钉，避免振动源影响土钉侧壁"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.2.2-01",
+      "content": "干作业法施工土钉时，应先降低地下水位，严禁在地下水位以下成孔施工",
+      "source": "JGJ 311-2013 第6.2.2(1)条",
+      "judge_boundary": {
+        "compliant": "干作业法施工土钉前已降低地下水位，地下水位以下未成孔施工",
+        "non_compliant": "干作业法施工土钉时地下水位以下成孔施工",
+        "doubtful": "无法确认地下水位是否已降低"
+      },
+      "keywords": ["干作业法", "地下水位", "成孔施工"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "干作业法施工土钉前先降低地下水位，严禁在地下水位以下成孔"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.2.2-02",
+      "content": "对灵敏度较高的粉土、粉质黏土及可能产生液化的土体，严禁采用振动法施工土钉",
+      "source": "JGJ 311-2013 第6.2.2(3)条",
+      "judge_boundary": {
+        "compliant": "对高灵敏度土体未采用振动法施工土钉",
+        "non_compliant": "对高灵敏度土体采用了振动法施工土钉",
+        "doubtful": "无法确认土体类型或施工方法"
+      },
+      "keywords": ["粉土", "粉质黏土", "液化", "振动法", "严禁"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "灵敏度较高的粉土、粉质黏土及可能液化的土体严禁采用振动法施工土钉"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.2.2-03",
+      "content": "土钉应采用孔底注浆施工，严禁采用孔口重力式注浆",
+      "source": "JGJ 311-2013 第6.2.2(5)条",
+      "judge_boundary": {
+        "compliant": "土钉采用孔底注浆施工",
+        "non_compliant": "土钉采用孔口重力式注浆",
+        "doubtful": "无法确认注浆方式"
+      },
+      "keywords": ["土钉", "孔底注浆", "重力式注浆"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "土钉应采用孔底注浆施工，严禁孔口重力式注浆"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.3.1-01",
+      "content": "重力式水泥土墙应通过试验性施工，调整施工参数减小对周边环境的影响",
+      "source": "JGJ 311-2013 第6.3.1条",
+      "judge_boundary": {
+        "compliant": "重力式水泥土墙已进行试验性施工并调整参数",
+        "non_compliant": "重力式水泥土墙未进行试验性施工",
+        "doubtful": "试验性施工记录不完整"
+      },
+      "keywords": ["重力式水泥土墙", "试验性施工", "施工参数"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "重力式水泥土墙施工前进行试验性施工，调整参数减小环境影响"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.3.6-01",
+      "content": "水泥土搅拌桩搭接施工的间隔时间不宜大于24h",
+      "source": "JGJ 311-2013 第6.3.6条",
+      "judge_boundary": {
+        "compliant": "水泥土搅拌桩搭接施工间隔≤24h",
+        "non_compliant": "水泥土搅拌桩搭接施工间隔>24h且未采取补救措施",
+        "doubtful": "无法确认间隔时间"
+      },
+      "keywords": ["水泥土搅拌桩", "搭接", "24h"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "水泥土搅拌桩搭接施工间隔不宜大于24h，超过时应采取补救措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.4.1-01",
+      "content": "地下连续墙成槽前应设置钢筋混凝土导墙及施工道路",
+      "source": "JGJ 311-2013 第6.4.1(1)条",
+      "judge_boundary": {
+        "compliant": "地下连续墙成槽前已设置导墙和施工道路",
+        "non_compliant": "地下连续墙成槽前未设置导墙或施工道路",
+        "doubtful": "导墙或施工道路设置不满足要求"
+      },
+      "keywords": ["地下连续墙", "导墙", "施工道路"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "地下连续墙成槽前设置钢筋混凝土导墙及施工道路"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.4.1-02",
+      "content": "地下连续墙成槽前应进行槽壁稳定性验算",
+      "source": "JGJ 311-2013 第6.4.1(2)条",
+      "judge_boundary": {
+        "compliant": "地下连续墙成槽前已进行槽壁稳定性验算",
+        "non_compliant": "地下连续墙成槽前未进行槽壁稳定性验算",
+        "doubtful": "槽壁稳定性验算资料不完整"
+      },
+      "keywords": ["地下连续墙", "槽壁稳定性", "验算"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "地下连续墙成槽前进行槽壁稳定性验算"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.4.1-03",
+      "content": "地下连续墙单元槽段成槽施工宜采用跳幅间隔的施工顺序",
+      "source": "JGJ 311-2013 第6.4.1(4)条",
+      "judge_boundary": {
+        "compliant": "地下连续墙采用跳幅间隔施工顺序",
+        "non_compliant": "地下连续墙未采用跳幅间隔施工顺序",
+        "doubtful": "无法确认施工顺序"
+      },
+      "keywords": ["地下连续墙", "跳幅间隔", "施工顺序"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "地下连续墙单元槽段成槽采用跳幅间隔施工顺序"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.4.2-01",
+      "content": "槽内泥浆面不应低于导墙面0.3m，同时应高于地下水位0.5m以上",
+      "source": "JGJ 311-2013 第6.4.2(2)条",
+      "judge_boundary": {
+        "compliant": "槽内泥浆面高于导墙面≥0.3m，高于地下水位≥0.5m",
+        "non_compliant": "槽内泥浆面低于导墙面0.3m，或低于地下水位0.5m",
+        "doubtful": "无法确认泥浆面高度"
+      },
+      "keywords": ["泥浆面", "导墙面", "地下水位"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "保持槽内泥浆面不低于导墙面0.3m，高于地下水位0.5m以上"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.4.4-01",
+      "content": "钢筋笼吊装前必须进行全面检查，防止有剩余的钢筋断头、焊接接头等遗留在钢筋笼上",
+      "source": "JGJ 311-2013 第6.4.4(2)条",
+      "judge_boundary": {
+        "compliant": "钢筋笼吊装前已进行全面检查，无遗留物",
+        "non_compliant": "钢筋笼吊装前未进行检查，或存在遗留物",
+        "doubtful": "检查记录不完整"
+      },
+      "keywords": ["钢筋笼", "吊装前检查"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "钢筋笼吊装前进行全面检查，清除钢筋断头、焊接接头等遗留物"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.5.1-01",
+      "content": "人工挖孔桩孔内必须设置应急软爬梯供人员上下",
+      "source": "JGJ 311-2013 第6.5.1(1)条",
+      "judge_boundary": {
+        "compliant": "人工挖孔桩孔内已设置应急软爬梯",
+        "non_compliant": "人工挖孔桩孔内未设置应急软爬梯",
+        "doubtful": "爬梯不牢固或不满足要求"
+      },
+      "keywords": ["人工挖孔桩", "应急软爬梯"],
+      "triggers": ["基坑-触发器3", "基坑-触发器7"],
+      "disposal_suggestion": "人工挖孔桩孔内设置应急软爬梯供人员上下"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.5.1-02",
+      "content": "每日开工前必须检测井下的有毒有害气体；开挖深度超过10m时，应有专门向井下送风的装备",
+      "source": "JGJ 311-2013 第6.5.1(2)条",
+      "judge_boundary": {
+        "compliant": "每日开工前检测有毒有害气体，深度>10m时配备送风装备",
+        "non_compliant": "未检测有毒有害气体，或深度>10m未配备送风装备",
+        "doubtful": "检测记录不完整"
+      },
+      "keywords": ["有毒有害气体", "检测", "送风装备", "10m"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "每日开工前检测井下有毒有害气体，深度超过10m时配备送风装备"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.5.1-04",
+      "content": "挖出的土石方应及时运离孔口，不得堆放在孔口周边1m范围内",
+      "source": "JGJ 311-2013 第6.5.1(5)条",
+      "judge_boundary": {
+        "compliant": "土石方及时运离孔口，孔口周边1m内无堆载",
+        "non_compliant": "土石方堆放在孔口周边1m范围内",
+        "doubtful": "无法确认堆载距离"
+      },
+      "keywords": ["土石方堆放", "孔口", "1m"],
+      "triggers": ["基坑-触发器3", "基坑-触发器6"],
+      "disposal_suggestion": "挖出的土石方及时运离孔口，不得堆放在孔口周边1m范围内"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.5.2-01",
+      "content": "相邻桩应间隔施工，完成浇筑混凝土的桩与邻桩间距不应小于4倍桩径，或间隔施工时间宜大于36h",
+      "source": "JGJ 311-2013 第6.5.2(5)条",
+      "judge_boundary": {
+        "compliant": "相邻桩间隔施工，间距≥4倍桩径或间隔>36h",
+        "non_compliant": "相邻桩间距<4倍桩径且间隔≤36h",
+        "doubtful": "无法确认间距或间隔时间"
+      },
+      "keywords": ["相邻桩", "间隔施工", "4倍桩径", "36h"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "相邻桩应间隔施工，间距不小于4倍桩径或间隔时间大于36h"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.5.2-02",
+      "content": "泥浆护壁成孔时发生斜孔、塌孔或护筒周围冒浆以及地面沉陷等情况应停止钻进，处理后方可继续施工",
+      "source": "JGJ 311-2013 第6.5.2(6)条",
+      "judge_boundary": {
+        "compliant": "发生异常情况时已停止钻进并处理",
+        "non_compliant": "发生异常情况时未停止钻进或未处理",
+        "doubtful": "无法确认是否发生异常情况"
+      },
+      "keywords": ["泥浆护壁", "斜孔", "塌孔", "冒浆", "停止钻进"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "泥浆护壁成孔时发生斜孔、塌孔、冒浆或地面沉陷时应停止钻进，处理后方可继续"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.5.7-01",
+      "content": "基坑土方开挖过程中，宜采用喷射混凝土等方法对灌注排桩的桩间土体进行加固",
+      "source": "JGJ 311-2013 第6.5.7条",
+      "judge_boundary": {
+        "compliant": "灌注排桩桩间土体已进行喷射混凝土等加固处理",
+        "non_compliant": "灌注排桩桩间土体未进行加固处理",
+        "doubtful": "加固措施不完善"
+      },
+      "keywords": ["灌注排桩", "桩间土", "喷射混凝土", "加固"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "基坑土方开挖过程中对灌注排桩桩间土体采用喷射混凝土等方法加固"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.6.3-01",
+      "content": "打桩机严禁吊桩、吊锤、回转或行走等动作同时进行",
+      "source": "JGJ 311-2013 第6.6.3(1)条",
+      "judge_boundary": {
+        "compliant": "打桩机各动作分开进行，未同时操作",
+        "non_compliant": "打桩机同时进行吊桩、吊锤、回转或行走",
+        "doubtful": "无法确认操作过程"
+      },
+      "keywords": ["打桩机", "严禁同时操作"],
+      "triggers": ["基坑-触发器3", "基坑-触发器8"],
+      "disposal_suggestion": "打桩机严禁吊桩、吊锤、回转或行走等动作同时进行"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.6.3-02",
+      "content": "当桩入土3m以上时，严禁用打桩机行走或回转动作来纠正桩的垂直度",
+      "source": "JGJ 311-2013 第6.6.3(4)条",
+      "judge_boundary": {
+        "compliant": "桩入土3m以上时未用行走或回转纠正垂直度",
+        "non_compliant": "桩入土3m以上时用行走或回转纠正垂直度",
+        "doubtful": "无法确认纠正方式"
+      },
+      "keywords": ["桩入土3m", "纠正垂直度", "严禁"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "桩入土3m以上时严禁用打桩机行走或回转动作纠正垂直度"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.6.4-01",
+      "content": "当板桩围护墙基坑有邻近建（构）筑物及地下管线时，应采用静力压桩法施工",
+      "source": "JGJ 311-2013 第6.6.4条",
+      "judge_boundary": {
+        "compliant": "邻近建（构）筑物及管线时采用静力压桩法施工",
+        "non_compliant": "邻近建（构）筑物及管线时未采用静力压桩法",
+        "doubtful": "无法确认施工方法"
+      },
+      "keywords": ["板桩围护墙", "邻近建（构）筑物", "静力压桩法"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "邻近建（构）筑物及地下管线时采用静力压桩法施工"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.7.5-01",
+      "content": "型钢吊装过程中，型钢不得拖地；起重机械回转半径内不应有障碍物，吊臂下严禁站人",
+      "source": "JGJ 311-2013 第6.7.5条",
+      "judge_boundary": {
+        "compliant": "型钢吊装无拖地，回转半径内无障碍物，吊臂下无人",
+        "non_compliant": "型钢吊装拖地，或回转半径内有障碍物，或吊臂下有人",
+        "doubtful": "无法确认吊装过程"
+      },
+      "keywords": ["型钢吊装", "拖地", "回转半径", "吊臂下"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "型钢吊装过程中不得拖地，回转半径内无障碍物，吊臂下严禁站人"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.7.6-01",
+      "content": "型钢宜依靠自重插入，严禁采用多次重复起吊型钢并松钩下落的插入方法",
+      "source": "JGJ 311-2013 第6.7.6(1)条",
+      "judge_boundary": {
+        "compliant": "型钢依靠自重插入，未采用重复起吊松钩下落方法",
+        "non_compliant": "型钢采用多次重复起吊松钩下落方法插入",
+        "doubtful": "无法确认插入方法"
+      },
+      "keywords": ["型钢插入", "自重插入", "严禁重复起吊"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "型钢宜依靠自重插入，严禁采用多次重复起吊松钩下落的插入方法"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.7.7-01",
+      "content": "型钢拔除应采取跳拔方式，拔出后应对型钢留下的空隙进行注浆填充",
+      "source": "JGJ 311-2013 第6.7.7(1)条",
+      "judge_boundary": {
+        "compliant": "型钢采用跳拔方式拔除，拔除后已注浆填充空隙",
+        "non_compliant": "型钢未采用跳拔方式，或拔除后未注浆填充",
+        "doubtful": "拔除及填充记录不完整"
+      },
+      "keywords": ["型钢拔除", "跳拔", "注浆填充"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "型钢拔除采取跳拔方式，拔出后对空隙进行注浆填充"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.7.7-02",
+      "content": "周边环境复杂、环境保护要求高时，型钢不应回收",
+      "source": "JGJ 311-2013 第6.7.7(3)条",
+      "judge_boundary": {
+        "compliant": "环保要求高时型钢未回收",
+        "non_compliant": "环保要求高时型钢已回收",
+        "doubtful": "无法确认环保要求等级"
+      },
+      "keywords": ["型钢回收", "环境保护"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "周边环境复杂、环境保护要求高时型钢不应回收"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.8.1-01",
+      "content": "基坑周边存在既有建（构）筑物、管线或环境保护要求严格时，不宜采用沉井施工工法",
+      "source": "JGJ 311-2013 第6.8.1条",
+      "judge_boundary": {
+        "compliant": "周边环境复杂时未采用沉井施工工法",
+        "non_compliant": "周边环境复杂时采用沉井施工工法",
+        "doubtful": "无法确认周边环境条件"
+      },
+      "keywords": ["沉井施工", "周边建（构）筑物"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "基坑周边有建（构）筑物、管线或环保要求严格时不宜采用沉井施工"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.8.2-01",
+      "content": "沉井挖土下沉应分层、均匀、对称进行，应及时纠偏",
+      "source": "JGJ 311-2013 第6.8.2(3)条",
+      "judge_boundary": {
+        "compliant": "沉井挖土下沉分层、均匀、对称进行，及时纠偏",
+        "non_compliant": "沉井挖土下沉不均匀或未及时纠偏",
+        "doubtful": "无法确认下沉过程"
+      },
+      "keywords": ["沉井", "分层", "均匀", "对称", "纠偏"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "沉井挖土下沉应分层、均匀、对称进行，及时纠偏"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.8.2-02",
+      "content": "沉井不排水下沉时，井内水位不得低于井外水位",
+      "source": "JGJ 311-2013 第6.8.2(4)条",
+      "judge_boundary": {
+        "compliant": "不排水下沉时井内水位≥井外水位",
+        "non_compliant": "不排水下沉时井内水位<井外水位",
+        "doubtful": "无法确认水位情况"
+      },
+      "keywords": ["沉井", "不排水下沉", "井内水位"],
+      "triggers": ["基坑-触发器3", "基坑-触发器5"],
+      "disposal_suggestion": "沉井不排水下沉时井内水位不得低于井外水位"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.9.1-01",
+      "content": "支撑系统的施工与拆除，应按先撑后挖、先托后拆的顺序",
+      "source": "JGJ 311-2013 第6.9.1条",
+      "judge_boundary": {
+        "compliant": "支撑施工与拆除按先撑后挖、先托后拆顺序进行",
+        "non_compliant": "支撑施工与拆除未按先撑后挖、先托后拆顺序进行",
+        "doubtful": "无法确认施工顺序"
+      },
+      "keywords": ["先撑后挖", "先托后拆", "支撑系统"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "支撑系统的施工与拆除按先撑后挖、先托后拆顺序进行"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.9.2-01",
+      "content": "支撑体系上不应堆放材料或运行施工机械",
+      "source": "JGJ 311-2013 第6.9.2条",
+      "judge_boundary": {
+        "compliant": "支撑体系上无材料堆放或施工机械运行",
+        "non_compliant": "支撑体系上堆放材料或运行施工机械",
+        "doubtful": "无法确认支撑体系上情况"
+      },
+      "keywords": ["支撑体系", "堆载", "施工机械"],
+      "triggers": ["基坑-触发器3", "基坑-触发器6"],
+      "disposal_suggestion": "支撑体系上不应堆放材料或运行施工机械"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.9.5-01",
+      "content": "钢支撑吊装就位时，吊车及钢支撑下方严禁人员入内",
+      "source": "JGJ 311-2013 第6.9.5条",
+      "judge_boundary": {
+        "compliant": "钢支撑吊装时下方无人员",
+        "non_compliant": "钢支撑吊装时下方有人员",
+        "doubtful": "无法确认吊装时下方情况"
+      },
+      "keywords": ["钢支撑", "吊装", "严禁人员"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "钢支撑吊装就位时吊车及钢支撑下方严禁人员入内"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.9.6-01",
+      "content": "支撑安装完毕后，应及时检查各节点的连接状况",
+      "source": "JGJ 311-2013 第6.9.6(1)条",
+      "judge_boundary": {
+        "compliant": "支撑安装后已检查各节点连接状况",
+        "non_compliant": "支撑安装后未检查各节点连接状况",
+        "doubtful": "检查记录不完整"
+      },
+      "keywords": ["支撑安装", "节点连接检查"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "支撑安装完毕后及时检查各节点连接状况"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.9.6-02",
+      "content": "钢支撑使用过程应定期进行预应力监测",
+      "source": "JGJ 311-2013 第6.9.6(3)条",
+      "judge_boundary": {
+        "compliant": "钢支撑使用中定期进行预应力监测",
+        "non_compliant": "钢支撑使用中未进行预应力监测",
+        "doubtful": "监测记录不完整"
+      },
+      "keywords": ["钢支撑", "预应力监测", "定期"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "钢支撑使用过程定期进行预应力监测"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.9.8-01",
+      "content": "拆撑作业施工范围严禁非操作人员入内，拆除的零部件严禁随意抛落",
+      "source": "JGJ 311-2013 第6.9.8(2)条",
+      "judge_boundary": {
+        "compliant": "拆撑作业区无闲杂人员，零部件无抛落",
+        "non_compliant": "拆撑作业区有非操作人员，或零部件随意抛落",
+        "doubtful": "无法确认拆撑作业区情况"
+      },
+      "keywords": ["拆撑作业", "非操作人员", "严禁抛落"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "拆撑作业施工范围严禁非操作人员入内，零部件严禁随意抛落"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.9.8-02",
+      "content": "支撑拆除施工过程中应加强对支撑轴力和支护结构位移的监测",
+      "source": "JGJ 311-2013 第6.9.8(5)条",
+      "judge_boundary": {
+        "compliant": "支撑拆除过程中已监测支撑轴力和支护结构位移",
+        "non_compliant": "支撑拆除过程中未监测支撑轴力和支护结构位移",
+        "doubtful": "监测数据不完整"
+      },
+      "keywords": ["支撑拆除", "轴力监测", "位移监测"],
+      "triggers": ["基坑-触发器3", "基坑-触发器4"],
+      "disposal_suggestion": "支撑拆除施工过程中加强支撑轴力和支护结构位移监测"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.9.8-03",
+      "content": "钢支撑拆除应采用分步卸载预应力的方法",
+      "source": "JGJ 311-2013 第6.9.8(7)条",
+      "judge_boundary": {
+        "compliant": "钢支撑拆除采用分步卸载预应力方法",
+        "non_compliant": "钢支撑拆除未采用分步卸载预应力方法",
+        "doubtful": "无法确认拆除方法"
+      },
+      "keywords": ["钢支撑拆除", "分步卸载", "预应力"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "钢支撑拆除采用分步卸载预应力的方法"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.10.1-01",
+      "content": "锚杆穿过的地层附近有地下管线时，应查明其位置后方可施工",
+      "source": "JGJ 311-2013 第6.10.1条",
+      "judge_boundary": {
+        "compliant": "锚杆施工前已查明地下管线位置",
+        "non_compliant": "锚杆施工前未查明地下管线位置",
+        "doubtful": "管线调查资料不完整"
+      },
+      "keywords": ["锚杆", "地下管线", "查明"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "锚杆施工前查明附近地下管线的位置、尺寸、走向"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.10.2-01",
+      "content": "锚杆施工前宜通过试验性施工评估对环境的影响",
+      "source": "JGJ 311-2013 第6.10.2条",
+      "judge_boundary": {
+        "compliant": "锚杆施工前已进行试验性施工并评估环境影响",
+        "non_compliant": "锚杆施工前未进行试验性施工",
+        "doubtful": "试验性施工记录不完整"
+      },
+      "keywords": ["锚杆", "试验性施工", "环境影响"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "锚杆施工前通过试验性施工确定参数并评估环境影响"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.10.4-01",
+      "content": "在有地下承压水地层钻进时，孔口必须设置可靠的防喷装置",
+      "source": "JGJ 311-2013 第6.10.4条",
+      "judge_boundary": {
+        "compliant": "承压水地层钻进时孔口已设置防喷装置",
+        "non_compliant": "承压水地层钻进时孔口未设置防喷装置",
+        "doubtful": "无法确认是否设置防喷装置"
+      },
+      "keywords": ["承压水", "孔口", "防喷装置"],
+      "triggers": ["基坑-触发器3", "基坑-触发器5"],
+      "disposal_suggestion": "有地下承压水地层钻进时孔口设置可靠的防喷装置"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.10.7-01",
+      "content": "预应力锚杆张拉作业前应检查高压油泵与千斤顶之间的连接件",
+      "source": "JGJ 311-2013 第6.10.7(1)条",
+      "judge_boundary": {
+        "compliant": "张拉作业前已检查连接件，完好紧固",
+        "non_compliant": "张拉作业前未检查连接件，或连接件不完好",
+        "doubtful": "检查记录不完整"
+      },
+      "keywords": ["预应力锚杆", "张拉", "连接件检查"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "预应力锚杆张拉前检查高压油泵与千斤顶连接件"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.10.7-02",
+      "content": "张拉过程中，孔口前方严禁站人，操作人员应站在千斤顶侧面",
+      "source": "JGJ 311-2013 第6.10.7(3)条",
+      "judge_boundary": {
+        "compliant": "张拉时孔口前方无人员，操作人员站千斤顶侧面",
+        "non_compliant": "张拉时孔口前方有人，或操作人员站千斤顶前方",
+        "doubtful": "无法确认张拉时人员位置"
+      },
+      "keywords": ["张拉", "孔口前方", "千斤顶侧面"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "张拉过程中孔口前方严禁站人，操作人员应站在千斤顶侧面"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.11.4-01",
+      "content": "逆作法梁板混凝土强度达到设计强度等级的90%及以上后方可进行下层土方开挖",
+      "source": "JGJ 311-2013 第6.11.4(4)条",
+      "judge_boundary": {
+        "compliant": "梁板混凝土强度达设计强度90%以上后进行下层土方开挖",
+        "non_compliant": "梁板混凝土强度未达90%即进行下层土方开挖",
+        "doubtful": "强度检测报告不完整"
+      },
+      "keywords": ["逆作法", "混凝土强度", "90%", "下层土方开挖"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "逆作法梁板混凝土强度达设计强度90%以上后方可进行下层土方开挖"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.11.4-02",
+      "content": "梁板下土方开挖应在混凝土强度达到设计要求后进行",
+      "source": "JGJ 311-2013 第6.11.4(6)条",
+      "judge_boundary": {
+        "compliant": "混凝土强度达设计要求后进行梁板下土方开挖",
+        "non_compliant": "混凝土强度未达设计要求即进行梁板下土方开挖",
+        "doubtful": "强度检测报告不完整"
+      },
+      "keywords": ["梁板下土方开挖", "混凝土强度"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "梁板下土方开挖应在混凝土强度达到设计要求后进行"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.11.4-03",
+      "content": "挖出的土方应及时运走，严禁堆放在楼板上及基坑周边",
+      "source": "JGJ 311-2013 第6.11.4(6)条",
+      "judge_boundary": {
+        "compliant": "土方及时运走，楼板及基坑周边无堆土",
+        "non_compliant": "土方堆放在楼板或基坑周边",
+        "doubtful": "无法确认土方堆放位置"
+      },
+      "keywords": ["土方堆放", "严禁", "楼板", "基坑周边"],
+      "triggers": ["基坑-触发器6"],
+      "disposal_suggestion": "挖出的土方及时运走，严禁堆放在楼板上及基坑周边"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.12.1-01",
+      "content": "安全等级为一级的基坑工程进行坑内土体加固时，应先进行基坑围护施工",
+      "source": "JGJ 311-2013 第6.12.1条",
+      "judge_boundary": {
+        "compliant": "一级基坑先完成围护施工再进行土体加固",
+        "non_compliant": "一级基坑围护施工未完成即进行土体加固",
+        "doubtful": "无法确认施工顺序"
+      },
+      "keywords": ["基坑安全等级一级", "坑内土体加固", "围护施工"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "一级基坑先完成围护施工，再进行坑内土体加固"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.12.4-01",
+      "content": "高压喷射注浆法进行坑内土体加固时，相邻两桩施工间隔时间不应小于48h",
+      "source": "JGJ 311-2013 第6.12.4(3)条",
+      "judge_boundary": {
+        "compliant": "高压喷射注浆相邻桩施工间隔≥48h",
+        "non_compliant": "高压喷射注浆相邻桩施工间隔<48h",
+        "doubtful": "无法确认间隔时间"
+      },
+      "keywords": ["高压喷射注浆", "相邻桩", "48h"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "高压喷射注浆法坑内土体加固相邻两桩施工间隔不应小于48h"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.2.2-01",
+      "content": "围护结构施工质量检查应包含原材料质量、施工过程和施工完成后的检查",
+      "source": "JGJ 311-2013 第10.2.2条",
+      "judge_boundary": {
+        "compliant": "围护结构已进行原材料、施工过程和完成后三级检查",
+        "non_compliant": "围护结构检查不完整",
+        "doubtful": "检查记录不完整"
+      },
+      "keywords": ["围护结构", "质量检查"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "围护结构施工进行原材料、施工过程和完成后三级质量检查"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.2.3-01",
+      "content": "安全等级为一级的基坑工程，开挖前应通过坑内预降水措施检查帷幕截水效果",
+      "source": "JGJ 311-2013 第10.2.3条",
+      "judge_boundary": {
+        "compliant": "一级基坑已通过预降水检查帷幕截水效果",
+        "non_compliant": "一级基坑未检查帷幕截水效果",
+        "doubtful": "检查记录不完整"
+      },
+      "keywords": ["安全等级一级", "预降水", "帷幕截水效果"],
+      "triggers": ["基坑-触发器3", "基坑-触发器5"],
+      "disposal_suggestion": "一级基坑开挖前通过坑内预降水措施检查帷幕截水效果"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.2.5-01",
+      "content": "土方开挖及支护结构施工工况检查应包含开挖深度、土方高差及坡率、支撑施工及养护时间",
+      "source": "JGJ 311-2013 第10.2.5条",
+      "judge_boundary": {
+        "compliant": "已检查开挖深度、土方高差及坡率、支撑施工及养护时间",
+        "non_compliant": "工况检查不完整",
+        "doubtful": "检查记录不完整"
+      },
+      "keywords": ["施工工况", "检查"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "施工工况检查应包含开挖深度、土方高差及坡率、支撑施工及养护时间"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.1.5-01",
+      "content": "主体结构施工过程中，不应损坏基坑支护结构",
+      "source": "JGJ 311-2013 第11.1.5条",
+      "judge_boundary": {
+        "compliant": "主体结构施工未损坏支护结构",
+        "non_compliant": "主体结构施工损坏支护结构",
+        "doubtful": "无法确认是否损坏"
+      },
+      "keywords": ["主体结构施工", "损坏支护结构"],
+      "triggers": ["基坑-触发器3"],
+      "disposal_suggestion": "主体结构施工过程中不应损坏基坑支护结构"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.3.5-01",
+      "content": "基坑围护结构出现损伤时，应编制加固修复方案并及时组织实施",
+      "source": "JGJ 311-2013 第11.3.5条",
+      "judge_boundary": {
+        "compliant": "围护结构损伤已编制加固修复方案并实施",
+        "non_compliant": "围护结构损伤未编制加固修复方案或未实施",
+        "doubtful": "修复方案及记录不完整"
+      },
+      "keywords": ["围护结构损伤", "加固修复"],
+      "triggers": ["基坑-触发器3", "基坑-触发器4"],
+      "disposal_suggestion": "围护结构损伤时编制加固修复方案并及时实施"
+    }
+  ]
+}

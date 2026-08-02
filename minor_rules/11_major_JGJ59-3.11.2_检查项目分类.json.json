@@ -1,0 +1,47 @@
+{
+  "major_rule_id": "JGJ59-3.11.2",
+  "major_rule_name": "基坑工程检查项目分类",
+  "source": "JGJ 59-2011 第3.11.2条",
+  "total_count": 3,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-5.2.2-01",
+      "content": "安全专项方案应包含危险源分析（基坑本体安全、周边环境安全、施工设备及人员安全）",
+      "source": "JGJ 311-2013 第5.2.2(3)条",
+      "judge_boundary": {
+        "compliant": "安全专项方案包含完整危险源分析",
+        "non_compliant": "安全专项方案未包含危险源分析",
+        "doubtful": "危险源分析不全面"
+      },
+      "keywords": ["危险源分析", "基坑本体", "周边环境"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "安全专项方案包含基坑本体、周边环境、施工设备及人员安全危险源分析"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.1.5-01",
+      "content": "基坑施工过程应按GB50497进行专业监测，施工方应同时编制施工监测方案",
+      "source": "JGJ 311-2013 第10.1.5条",
+      "judge_boundary": {
+        "compliant": "已按GB50497进行专业监测，并编制施工监测方案",
+        "non_compliant": "未进行专业监测或未编制施工监测方案",
+        "doubtful": "监测方案不完整"
+      },
+      "keywords": ["GB50497", "专业监测", "施工监测方案"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "按GB50497进行专业监测，施工方编制施工监测方案"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.1.5-02",
+      "content": "施工监测方案应包含监测项目、监测方法、测点布置、监测频率、监测报警值、异常处理措施",
+      "source": "JGJ 311-2013 第10.1.5条",
+      "judge_boundary": {
+        "compliant": "施工监测方案内容完整",
+        "non_compliant": "施工监测方案内容不完整",
+        "doubtful": "监测方案缺少关键要素"
+      },
+      "keywords": ["监测项目", "监测方法", "测点布置", "监测频率", "报警值"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "施工监测方案应包含监测项目、方法、测点布置、频率、报警值、异常处理措施"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "major_rule_id": "JGJ59-3.11.3-5",
+  "major_rule_name": "坑边荷载",
+  "source": "JGJ 59-2011 第3.11.3(5)条",
+  "total_count": 6,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-6.1.6-01",
+      "content": "施工现场道路布置、材料堆放、车辆行走路线等应符合设计荷载控制要求",
+      "source": "JGJ 311-2013 第6.1.6条",
+      "judge_boundary": {
+        "compliant": "道路布置、材料堆放、车辆路线符合设计荷载控制要求",
+        "non_compliant": "道路布置、材料堆放、车辆路线不符合设计荷载控制要求",
+        "doubtful": "无法确认是否符合设计荷载控制要求"
+      },
+      "keywords": ["道路布置", "材料堆放", "荷载控制"],
+      "triggers": ["基坑-触发器6"],
+      "disposal_suggestion": "道路布置、材料堆放、车辆行走路线应符合设计荷载控制要求"
+    },
+    {
+      "minor_rule_id": "JGJ311-6.2.1-04",
+      "content": "施工期间坡顶应按超载值设计要求控制施工荷载",
+      "source": "JGJ 311-2013 第6.2.1(4)条",
+      "judge_boundary": {
+        "compliant": "坡顶施工荷载符合超载值设计要求",
+        "non_compliant": "坡顶施工荷载超过超载值设计要求",
+        "doubtful": "无法确认坡顶施工荷载"
+      },
+      "keywords": ["坡顶", "施工荷载", "超载值"],
+      "triggers": ["基坑-触发器6"],
+      "disposal_suggestion": "施工期间坡顶按超载值设计要求控制施工荷载"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.1.2-03",
+      "content": "基坑周边、放坡平台的施工荷载应按设计要求进行控制",
+      "source": "JGJ 311-2013 第8.1.2(2)条",
+      "judge_boundary": {
+        "compliant": "基坑周边、放坡平台施工荷载符合设计要求",
+        "non_compliant": "基坑周边、放坡平台施工荷载超过设计要求",
+        "doubtful": "无法确认施工荷载"
+      },
+      "keywords": ["基坑周边", "放坡平台", "施工荷载"],
+      "triggers": ["基坑-触发器6"],
+      "disposal_suggestion": "基坑周边、放坡平台的施工荷载应按设计要求控制"
+    },
+    {
+      "minor_rule_id": "JGJ311-8.1.2-04",
+      "content": "基坑开挖的土方不应在邻近建筑及基坑周边影响范围内堆放",
+      "source": "JGJ 311-2013 第8.1.2(3)条",
+      "judge_boundary": {
+        "compliant": "土方未在邻近建筑及基坑周边影响范围内堆放",
+        "non_compliant": "土方在邻近建筑及基坑周边影响范围内堆放",
+        "doubtful": "无法确认土方堆放位置"
+      },
+      "keywords": ["土方堆放", "邻近建筑", "基坑周边"],
+      "triggers": ["基坑-触发器6"],
+      "disposal_suggestion": "土方不应在邻近建筑及基坑周边影响范围内堆放"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.2.2-01",
+      "content": "基坑周边使用荷载不应超过设计限值",
+      "source": "JGJ 311-2013 第11.2.2条",
+      "judge_boundary": {
+        "compliant": "基坑周边使用荷载未超过设计限值",
+        "non_compliant": "基坑周边使用荷载超过设计限值",
+        "doubtful": "无法确认基坑周边使用荷载"
+      },
+      "keywords": ["基坑周边", "使用荷载", "设计限值"],
+      "triggers": ["基坑-触发器6"],
+      "disposal_suggestion": "基坑周边使用荷载不应超过设计限值"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.2.3-01",
+      "content": "在基坑周边破裂面以内不宜建造临时设施；必须建造时应经设计复核",
+      "source": "JGJ 311-2013 第11.2.3条",
+      "judge_boundary": {
+        "compliant": "基坑周边破裂面以内未建造临时设施，或已建造并经设计复核",
+        "non_compliant": "基坑周边破裂面以内建造临时设施且未经设计复核",
+        "doubtful": "无法确认是否在破裂面以内建造临时设施"
+      },
+      "keywords": ["破裂面", "临时设施", "设计复核"],
+      "triggers": ["基坑-触发器6"],
+      "disposal_suggestion": "基坑周边破裂面以内不宜建造临时设施，必须建造时应经设计复核"
+    }
+  ]
+}

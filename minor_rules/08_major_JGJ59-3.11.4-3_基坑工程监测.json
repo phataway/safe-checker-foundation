@@ -1,0 +1,216 @@
+{
+  "major_rule_id": "JGJ59-3.11.4-3",
+  "major_rule_name": "基坑工程监测",
+  "source": "JGJ 59-2011 第3.11.4(3)条",
+  "total_count": 16,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-3.0.7-01",
+      "content": "基坑工程应实施信息施工法，施工准备阶段应建立基坑安全监测系统",
+      "source": "JGJ 311-2013 第3.0.7(1)条",
+      "judge_boundary": {
+        "compliant": "施工准备阶段已建立基坑安全监测系统",
+        "non_compliant": "施工准备阶段未建立基坑安全监测系统",
+        "doubtful": "监测系统不完善"
+      },
+      "keywords": ["信息施工法", "安全监测系统"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "施工准备阶段建立基坑安全监测系统"
+    },
+    {
+      "minor_rule_id": "JGJ311-3.0.7-02",
+      "content": "土方开挖、降水施工前，监测设备与元器件应安装调试完成",
+      "source": "JGJ 311-2013 第3.0.7(2)条",
+      "judge_boundary": {
+        "compliant": "土方开挖和降水施工前监测设备已安装调试完成",
+        "non_compliant": "土方开挖和降水施工前监测设备未安装调试完成",
+        "doubtful": "无法确认设备安装调试状态"
+      },
+      "keywords": ["监测设备", "安装调试", "土方开挖", "降水"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "土方开挖、降水施工前完成监测设备安装调试"
+    },
+    {
+      "minor_rule_id": "JGJ311-3.0.7-03",
+      "content": "应对变形控制指标按实施阶段和工况节点进行控制目标分解",
+      "source": "JGJ 311-2013 第3.0.7(5)条",
+      "judge_boundary": {
+        "compliant": "变形控制指标已按阶段和工况节点分解",
+        "non_compliant": "变形控制指标未按阶段和工况节点分解",
+        "doubtful": "分解不完整"
+      },
+      "keywords": ["变形控制指标", "阶段分解", "工况节点"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "变形控制指标按阶段和工况节点进行分解"
+    },
+    {
+      "minor_rule_id": "JGJ311-3.0.7-04",
+      "content": "应建立基坑安全巡查制度，并有专业技术人员参与",
+      "source": "JGJ 311-2013 第3.0.7(6)条",
+      "judge_boundary": {
+        "compliant": "已建立基坑安全巡查制度，有专业技术人员参与",
+        "non_compliant": "未建立基坑安全巡查制度或无不专业技术人员参与",
+        "doubtful": "巡查制度不完善"
+      },
+      "keywords": ["安全巡查", "专业技术人员"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "建立基坑安全巡查制度，由专业技术人员参与"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.5-01",
+      "content": "基坑变形监测数据超过报警值或出现失稳破坏征兆时，应立即停止施工作业，撤离人员",
+      "source": "JGJ 311-2013 第5.4.5条",
+      "judge_boundary": {
+        "compliant": "监测数据超报警值或出现失稳征兆时已立即停止作业、撤离人员",
+        "non_compliant": "监测数据超报警值或出现失稳征兆时未停止作业或未撤离人员",
+        "doubtful": "无法确认是否及时响应"
+      },
+      "keywords": ["监测报警值", "失稳征兆", "停止作业", "撤离人员"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "监测数据超报警值或出现失稳征兆时立即停止作业、撤离人员"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.1.2-01",
+      "content": "基坑土方开挖前，应复核设计条件，对围护结构质量进行检查",
+      "source": "JGJ 311-2013 第10.1.2条",
+      "judge_boundary": {
+        "compliant": "土方开挖前已复核设计条件并检查围护结构质量",
+        "non_compliant": "土方开挖前未复核设计条件或未检查围护结构质量",
+        "doubtful": "检查记录不完整"
+      },
+      "keywords": ["复核设计条件", "围护结构质量检查"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "土方开挖前复核设计条件，检查围护结构质量"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.1.3-01",
+      "content": "每个工序施工结束后，应对该工序的施工质量进行检查",
+      "source": "JGJ 311-2013 第10.1.3条",
+      "judge_boundary": {
+        "compliant": "每个工序结束后已进行质量检查",
+        "non_compliant": "工序结束后未进行质量检查",
+        "doubtful": "检查记录不完整"
+      },
+      "keywords": ["工序检查", "施工质量"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "每个工序施工结束后进行质量检查"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.1.7-01",
+      "content": "施工过程中，应根据监测结果及时分析评估基坑的安全状况",
+      "source": "JGJ 311-2013 第10.1.7条",
+      "judge_boundary": {
+        "compliant": "施工过程中根据监测结果及时分析评估安全状况",
+        "non_compliant": "施工过程中未根据监测结果分析评估安全状况",
+        "doubtful": "分析评估记录不完整"
+      },
+      "keywords": ["监测结果", "安全评估"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "根据监测结果及时分析评估基坑安全状况"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.1.9-01",
+      "content": "当遇到连续降雨等不利天气时，监测工作不得中断",
+      "source": "JGJ 311-2013 第10.1.9条",
+      "judge_boundary": {
+        "compliant": "连续降雨等不利天气时监测工作持续进行",
+        "non_compliant": "连续降雨等不利天气时监测工作中断",
+        "doubtful": "无法确认监测工作状态"
+      },
+      "keywords": ["连续降雨", "监测工作", "不得中断"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "连续降雨等不利天气时监测工作不得中断"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.3.1-01",
+      "content": "施工监测应采用仪器监测与巡视相结合的方法",
+      "source": "JGJ 311-2013 第10.3.1条",
+      "judge_boundary": {
+        "compliant": "施工监测采用仪器监测与巡视相结合的方法",
+        "non_compliant": "施工监测仅采用单一方法",
+        "doubtful": "无法确认监测方法"
+      },
+      "keywords": ["仪器监测", "巡视", "相结合"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "施工监测采用仪器监测与巡视相结合的方法"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.3.3-01",
+      "content": "施工监测应包括基坑周边地面沉降、周边建筑沉降、支护结构裂缝、坑内外地下水位、地下管线渗漏",
+      "source": "JGJ 311-2013 第10.3.3(1)-(6)条",
+      "judge_boundary": {
+        "compliant": "施工监测包含地面沉降、建筑沉降、支护结构裂缝、地下水位、管线渗漏",
+        "non_compliant": "施工监测内容不完整",
+        "doubtful": "无法确认是否涵盖所有必要监测项目"
+      },
+      "keywords": ["地面沉降", "建筑沉降", "支护裂缝", "地下水位", "管线渗漏"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "施工监测应包含地面沉降、建筑沉降、支护结构裂缝、地下水位、管线渗漏"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.3.3-02",
+      "content": "安全等级为一级的基坑工程施工监测尚应包含围护墙顶部水平和竖向位移、坑底隆起",
+      "source": "JGJ 311-2013 第10.3.3(7)条",
+      "judge_boundary": {
+        "compliant": "一级基坑监测包含围护墙顶水平和竖向位移、坑底隆起",
+        "non_compliant": "一级基坑监测缺少围护墙顶位移或坑底隆起监测",
+        "doubtful": "监测项目不完整"
+      },
+      "keywords": ["围护墙顶位移", "坑底隆起", "一级基坑"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "一级基坑监测应包含围护墙顶水平和竖向位移、坑底隆起"
+    },
+    {
+      "minor_rule_id": "JGJ311-10.3.4-01",
+      "content": "基坑工程施工过程中每天应有专人进行巡视检查",
+      "source": "JGJ 311-2013 第10.3.4条",
+      "judge_boundary": {
+        "compliant": "每天有专人进行基坑巡视检查",
+        "non_compliant": "基坑巡视检查未每天进行",
+        "doubtful": "巡视记录不完整"
+      },
+      "keywords": ["巡视检查", "每天"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "基坑工程施工过程中每天有专人进行巡视检查"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.1.4-01",
+      "content": "基坑使用中应针对暴雨、冰雹、台风等灾害天气，及时对基坑安全进行现场检查",
+      "source": "JGJ 311-2013 第11.1.4条",
+      "judge_boundary": {
+        "compliant": "灾害天气后已进行基坑安全现场检查",
+        "non_compliant": "灾害天气后未进行基坑安全现场检查",
+        "doubtful": "检查记录不完整"
+      },
+      "keywords": ["灾害天气", "暴雨", "台风", "现场检查"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "暴雨、冰雹、台风等灾害天气后及时进行基坑安全现场检查"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.2.8-01",
+      "content": "当基坑周边地面产生裂缝时，应采取灌浆措施封闭裂缝",
+      "source": "JGJ 311-2013 第11.2.8条",
+      "judge_boundary": {
+        "compliant": "基坑周边地面裂缝已采取灌浆封闭措施",
+        "non_compliant": "基坑周边地面裂缝未处理",
+        "doubtful": "无法确认裂缝处理情况"
+      },
+      "keywords": ["地面裂缝", "灌浆", "封闭"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "基坑周边地面产生裂缝时采取灌浆措施封闭"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.3.1-01",
+      "content": "使用单位应有专人对基坑安全进行定期巡查，雨期应增加巡查次数",
+      "source": "JGJ 311-2013 第11.3.1条",
+      "judge_boundary": {
+        "compliant": "有专人进行基坑安全定期巡查，雨期增加巡查次数",
+        "non_compliant": "无专人巡查或雨期未增加巡查次数",
+        "doubtful": "巡查记录不完整"
+      },
+      "keywords": ["定期巡查", "雨期", "增加巡查"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "有专人对基坑安全进行定期巡查，雨期增加巡查次数"
+    }
+  ]
+}

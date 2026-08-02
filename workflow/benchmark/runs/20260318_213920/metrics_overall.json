@@ -1,0 +1,251 @@
+{
+  "generated_at": "2026-03-18T21:42:41.026883",
+  "benchmark_name": "SafeChecker-Bench v2",
+  "section_weights": {
+    "B1": 35,
+    "B2": 25,
+    "B3": 20,
+    "B4": 10,
+    "B5": 10
+  },
+  "weighted_total_score": 83.42214433146886,
+  "sections": {
+    "B1": {
+      "macro_f1": 0.8,
+      "balanced_accuracy": 0.6666666666666666,
+      "violation_recall": 0.6666666666666666,
+      "per_class": {
+        "Violation": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 3
+        },
+        "Pass": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": null,
+          "support": 0
+        }
+      },
+      "confusion_matrix_rows": [
+        {
+          "true_label": "Violation",
+          "predicted_label": "Violation",
+          "count": 2
+        },
+        {
+          "true_label": "Violation",
+          "predicted_label": "Pass",
+          "count": 0
+        },
+        {
+          "true_label": "Violation",
+          "predicted_label": "Uncertain",
+          "count": 1
+        },
+        {
+          "true_label": "Pass",
+          "predicted_label": "Violation",
+          "count": 0
+        },
+        {
+          "true_label": "Pass",
+          "predicted_label": "Pass",
+          "count": 0
+        },
+        {
+          "true_label": "Pass",
+          "predicted_label": "Uncertain",
+          "count": 0
+        },
+        {
+          "true_label": "Uncertain",
+          "predicted_label": "Violation",
+          "count": 0
+        },
+        {
+          "true_label": "Uncertain",
+          "predicted_label": "Pass",
+          "count": 0
+        },
+        {
+          "true_label": "Uncertain",
+          "predicted_label": "Uncertain",
+          "count": 0
+        }
+      ],
+      "support": 3,
+      "violation_misses": [
+        {
+          "sample_id": "tutorial_full_before_001",
+          "rulepack_id": "GB50194-2-6.3.14",
+          "gold_verdict": "Violation",
+          "predicted_verdict": "Uncertain"
+        }
+      ]
+    },
+    "B2": {
+      "citation_coverage": 1.0,
+      "evidence_precision": null,
+      "evidence_recall": null,
+      "map_at_0_5": null,
+      "high_value_citation_rate": null,
+      "citation_redundancy_index": null,
+      "counts": {
+        "rules_requiring_citation": 3,
+        "predicted_citations": 0,
+        "gold_evidence_points": 0
+      }
+    },
+    "B3": {
+      "final_result_consistency": 1.0,
+      "statistics_reconciliation": 1.0,
+      "list_integrity": {
+        "duplicate_free_rate": 1.0,
+        "membership_precision": 1.0,
+        "membership_recall": 1.0,
+        "overall": 1.0
+      },
+      "final_result_inconsistencies": [],
+      "statistics_inconsistencies": [],
+      "rmr": null,
+      "rrr": null,
+      "rule_set_churn_rate": {
+        "mean": null,
+        "p95": null
+      },
+      "dual_risk_delta": {
+        "pair_count": 0,
+        "average_delta_risk_all": null,
+        "average_delta_risk_wo_ledger": null,
+        "rmr_all": null,
+        "rmr_wo_ledger": null,
+        "ledger_dominant_regression_count": 0,
+        "ledger_dominant_regression_rate": null
+      },
+      "scope_drift_impact": null
+    },
+    "B4": {
+      "delta_macro_f1_mean_drop": 0.0,
+      "uncertain_reasonableness": {
+        "ur_shortage": null,
+        "ur_sufficient": 0.6666666666666666,
+        "overall": 0.6666666666666666
+      },
+      "metrics_by_slice": {
+        "clean_baseline_macro_f1": 0.8,
+        "slices": {
+          "clean": {
+            "macro_f1": 0.8,
+            "delta_macro_f1": 0.0,
+            "uncertain_reasonableness": {
+              "ur_shortage": null,
+              "ur_sufficient": 0.6666666666666666,
+              "overall": 0.6666666666666666
+            },
+            "support": 3
+          },
+          "daytime": {
+            "macro_f1": 0.8,
+            "delta_macro_f1": 0.0,
+            "uncertain_reasonableness": {
+              "ur_shortage": null,
+              "ur_sufficient": 0.6666666666666666,
+              "overall": 0.6666666666666666
+            },
+            "support": 3
+          },
+          "outdoor": {
+            "macro_f1": 0.8,
+            "delta_macro_f1": 0.0,
+            "uncertain_reasonableness": {
+              "ur_shortage": null,
+              "ur_sufficient": 0.6666666666666666,
+              "overall": 0.6666666666666666
+            },
+            "support": 3
+          }
+        }
+      }
+    },
+    "B5": {
+      "e2e_success_rate": 1.0,
+      "execution_status_counts": {
+        "full_success": 1,
+        "fallback_success": 0,
+        "failed": 0
+      },
+      "latency_ms": {
+        "p50": 200077.921100019,
+        "p95": 200077.921100019,
+        "sla_p95_ms": 8000
+      },
+      "fallback_completeness": {
+        "key_field_completeness": null,
+        "readability": null,
+        "fallback_sample_count": 0
+      },
+      "cost_per_sample": null
+    }
+  },
+  "section_scores": {
+    "B1": 0.7111111111111111,
+    "B2": 1.0,
+    "B3": 1.0,
+    "B4": 0.8333333333333333,
+    "B5": 0.5199922109246646
+  },
+  "hard_gates": {
+    "passed": false,
+    "checks": {
+      "violation_recall_gte_0_90": {
+        "passed": false,
+        "value": 0.6666666666666666,
+        "threshold": 0.9
+      },
+      "final_result_consistency_eq_1_00": {
+        "passed": true,
+        "value": 1.0,
+        "threshold": 1.0
+      },
+      "e2e_success_rate_gte_0_97": {
+        "passed": true,
+        "value": 1.0,
+        "threshold": 0.97
+      }
+    }
+  },
+  "soft_warnings": {
+    "rule_set_churn_mean_gt_0_25": {
+      "triggered": false,
+      "value": null,
+      "threshold": 0.25
+    },
+    "rrr_gt_0": {
+      "triggered": false,
+      "value": null,
+      "threshold": 0.0
+    },
+    "citation_redundancy_index_gt_0_50": {
+      "triggered": false,
+      "value": null,
+      "threshold": 0.5
+    },
+    "ledger_uncertain_share_gt_0_50": {
+      "triggered": false,
+      "value": 0.0,
+      "threshold": 0.5
+    }
+  },
+  "diagnostics": {
+    "ledger_uncertain_share": 0.0,
+    "scope_drift_impact": null
+  }
+}

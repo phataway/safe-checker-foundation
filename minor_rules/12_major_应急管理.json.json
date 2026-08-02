@@ -1,0 +1,203 @@
+{
+  "major_rule_id": "JGJ59-应急管理",
+  "major_rule_name": "应急预案与应急响应",
+  "source": "JGJ 311-2013 第5.4条",
+  "total_count": 15,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-5.4.2-01",
+      "content": "基坑变形超过报警值时，应调整施工方案，并宜采取坑内回填反压后增加临时支撑",
+      "source": "JGJ 311-2013 第5.4.2(1)条",
+      "judge_boundary": {
+        "compliant": "基坑变形超报警值时已调整方案并采取回填反压、增加支撑等措施",
+        "non_compliant": "基坑变形超报警值时未采取有效措施",
+        "doubtful": "无法确认是否采取有效措施"
+      },
+      "keywords": ["变形报警值", "回填反压", "临时支撑"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "基坑变形超报警值时调整施工方案，采取回填反压后增加临时支撑等措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.2-02",
+      "content": "周围地表或建筑物变形速率急剧加大时，宜采取卸载、局部或全部回填反压",
+      "source": "JGJ 311-2013 第5.4.2(2)条",
+      "judge_boundary": {
+        "compliant": "变形速率急剧加大时已采取卸载或回填反压措施",
+        "non_compliant": "变形速率急剧加大时未采取措施",
+        "doubtful": "无法确认是否采取措施"
+      },
+      "keywords": ["变形速率", "卸载", "回填反压"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "地表或建筑物变形速率急剧加大时采取卸载、局部或全部回填反压"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.2-03",
+      "content": "坑底隆起变形过大时，应采取坑内加载反压、调整分区开挖、及时浇筑垫层等措施",
+      "source": "JGJ 311-2013 第5.4.2(3)条",
+      "judge_boundary": {
+        "compliant": "坑底隆起过大时已采取加载反压、调整开挖、及时浇筑垫层等措施",
+        "non_compliant": "坑底隆起过大时未采取措施",
+        "doubtful": "无法确认是否采取措施"
+      },
+      "keywords": ["坑底隆起", "加载反压", "调整开挖", "垫层"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "坑底隆起过大时采取坑内加载反压、调整分区开挖、及时浇筑垫层等措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.2-04",
+      "content": "坑外地下水位下降过快引起周边沉降超过警戒值，应调整抽水速度或回灌",
+      "source": "JGJ 311-2013 第5.4.2(4)条",
+      "judge_boundary": {
+        "compliant": "水位下降过快引起沉降超警戒值时已调整抽水速度或回灌",
+        "non_compliant": "水位下降过快引起沉降超警戒值时未采取措施",
+        "doubtful": "无法确认是否采取措施"
+      },
+      "keywords": ["地下水位", "沉降警戒值", "回灌"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "坑外水位下降过快引起沉降超警戒值时调整抽水速度或回灌"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.2-05",
+      "content": "围护结构渗水、流土，可采用坑内引流、封堵或坑外注浆堵漏；情况严重时应立即回填",
+      "source": "JGJ 311-2013 第5.4.2(5)条",
+      "judge_boundary": {
+        "compliant": "围护结构渗水流土已采取引流、封堵或注浆堵漏措施",
+        "non_compliant": "围护结构渗水流土未采取措施",
+        "doubtful": "无法确认是否采取有效措施"
+      },
+      "keywords": ["渗水", "流土", "引流", "封堵", "注浆堵漏", "回填"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "围护结构渗水流土采取坑内引流、封堵或坑外注浆堵漏，情况严重时立即回填"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.2-06",
+      "content": "开挖底面出现流砂、管涌时，应立即停止挖土施工，采取回填、降低水头差等措施",
+      "source": "JGJ 311-2013 第5.4.2(6)条",
+      "judge_boundary": {
+        "compliant": "出现流砂管涌时已立即停止挖土并采取回填、降低水头差等措施",
+        "non_compliant": "出现流砂管涌时未停止挖土或未采取措施",
+        "doubtful": "无法确认是否及时处理"
+      },
+      "keywords": ["流砂", "管涌", "停止挖土", "回填", "降低水头"],
+      "triggers": ["基坑-触发器5"],
+      "disposal_suggestion": "开挖底面出现流砂管涌时立即停止挖土，采取回填、降低水头差等措施"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.3-01",
+      "content": "基坑施工引起邻近建筑物开裂及倾斜时，应立即停止基坑开挖，回填反压",
+      "source": "JGJ 311-2013 第5.4.3(1)条",
+      "judge_boundary": {
+        "compliant": "邻近建筑物开裂倾斜时已立即停止开挖并回填反压",
+        "non_compliant": "邻近建筑物开裂倾斜时未停止开挖或未回填反压",
+        "doubtful": "无法确认是否及时处理"
+      },
+      "keywords": ["建筑物开裂", "倾斜", "停止开挖", "回填反压"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "基坑施工引起邻近建筑物开裂倾斜时立即停止开挖，回填反压"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.3-02",
+      "content": "基坑施工引起邻近建筑物开裂及倾斜时，应增设锚杆或支撑",
+      "source": "JGJ 311-2013 第5.4.3(2)条",
+      "judge_boundary": {
+        "compliant": "邻近建筑物开裂倾斜时已增设锚杆或支撑",
+        "non_compliant": "邻近建筑物开裂倾斜时未增设锚杆或支撑",
+        "doubtful": "无法确认是否增设支撑"
+      },
+      "keywords": ["建筑物开裂", "锚杆", "支撑"],
+      "triggers": ["基坑-触发器4", "基坑-触发器3"],
+      "disposal_suggestion": "基坑施工引起邻近建筑物开裂倾斜时增设锚杆或支撑"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.3-03",
+      "content": "基坑施工引起邻近建筑物开裂及倾斜时，应采取回灌、降水等措施调整降深",
+      "source": "JGJ 311-2013 第5.4.3(3)条",
+      "judge_boundary": {
+        "compliant": "邻近建筑物开裂倾斜时已通过回灌、降水等措施调整降深",
+        "non_compliant": "邻近建筑物开裂倾斜时未采取措施调整降深",
+        "doubtful": "无法确认是否调整降深"
+      },
+      "keywords": ["回灌", "降水", "降深"],
+      "triggers": ["基坑-触发器4", "基坑-触发器5"],
+      "disposal_suggestion": "基坑施工引起邻近建筑物开裂倾斜时采取回灌、降水等措施调整降深"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.3-04",
+      "content": "基坑施工引起邻近建筑物开裂及倾斜时，应在建筑物基础周围采用注浆加固土体",
+      "source": "JGJ 311-2013 第5.4.3(4)条",
+      "judge_boundary": {
+        "compliant": "邻近建筑物开裂倾斜时已进行注浆加固土体",
+        "non_compliant": "邻近建筑物开裂倾斜时未进行注浆加固",
+        "doubtful": "无法确认是否进行注浆加固"
+      },
+      "keywords": ["建筑物开裂", "注浆加固"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "基坑施工引起邻近建筑物开裂倾斜时在基础周围采用注浆加固土体"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.4-01",
+      "content": "基坑工程引起邻近地下管线破裂时，应立即关闭危险管道阀门",
+      "source": "JGJ 311-2013 第5.4.4(1)条",
+      "judge_boundary": {
+        "compliant": "管线破裂时已立即关闭危险管道阀门",
+        "non_compliant": "管线破裂时未关闭危险管道阀门",
+        "doubtful": "无法确认是否关闭阀门"
+      },
+      "keywords": ["管线破裂", "关闭阀门"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "基坑工程引起邻近地下管线破裂时立即关闭危险管道阀门"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.4-02",
+      "content": "基坑工程引起邻近地下管线破裂时，应停止基坑开挖，回填反压",
+      "source": "JGJ 311-2013 第5.4.4(2)条",
+      "judge_boundary": {
+        "compliant": "管线破裂时已停止开挖并回填反压",
+        "non_compliant": "管线破裂时未停止开挖或未回填反压",
+        "doubtful": "无法确认是否及时处理"
+      },
+      "keywords": ["管线破裂", "停止开挖", "回填反压"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "基坑工程引起邻近地下管线破裂时停止开挖，回填反压"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.4.4-03",
+      "content": "基坑工程引起邻近地下管线破裂时，应及时加固、修复或更换破裂管线",
+      "source": "JGJ 311-2013 第5.4.4(3)条",
+      "judge_boundary": {
+        "compliant": "管线破裂后已及时加固、修复或更换",
+        "non_compliant": "管线破裂后未及时修复或更换",
+        "doubtful": "无法确认修复情况"
+      },
+      "keywords": ["管线破裂", "加固", "修复", "更换"],
+      "triggers": ["基坑-触发器4"],
+      "disposal_suggestion": "基坑工程引起邻近地下管线破裂时及时加固、修复或更换"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.6.2-01",
+      "content": "施工过程中各工序开工前，必须向所有参加作业的人员进行安全技术交底",
+      "source": "JGJ 311-2013 第5.6.2条",
+      "judge_boundary": {
+        "compliant": "各工序开工前已进行安全技术交底",
+        "non_compliant": "各工序开工前未进行安全技术交底",
+        "doubtful": "交底记录不完整"
+      },
+      "keywords": ["安全技术交底", "工序开工前"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "各工序开工前向所有作业人员进行安全技术交底"
+    },
+    {
+      "minor_rule_id": "JGJ311-5.6.3-01",
+      "content": "安全技术交底应包括环境调查报告、施工组织设计、危险源分析结果与安全技术措施、应急预案",
+      "source": "JGJ 311-2013 第5.6.3条",
+      "judge_boundary": {
+        "compliant": "安全技术交底内容完整",
+        "non_compliant": "安全技术交底内容不完整",
+        "doubtful": "交底缺少关键内容"
+      },
+      "keywords": ["安全技术交底", "环境调查报告", "施工组织设计", "危险源", "应急预案"],
+      "triggers": ["基坑-触发器1"],
+      "disposal_suggestion": "安全技术交底包括环境调查报告、施工组织设计、危险源分析结果与安全技术措施、应急预案"
+    }
+  ]
+}

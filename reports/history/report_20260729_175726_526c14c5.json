@@ -1,0 +1,55 @@
+{
+  "history_id": "526c14c5-dbd4-4926-8df1-a321659fb2e2",
+  "saved_at": "2026-07-29T17:57:26.097079",
+  "input": {
+    "user_id": "4be0643f-1d98-573b-97cd-ca98a65347dd",
+    "user_name": "test",
+    "question": "图中哪里有安全隐患",
+    "uploaded_image_path": "uploaded_images\\3c396687-4bf9-40eb-bb21-d1d3aaf91566.jpg",
+    "uploaded_image_filename": "3c396687-4bf9-40eb-bb21-d1d3aaf91566.jpg",
+    "original_image_filename": "before_inspection_472965422975721472_img_1.jpg"
+  },
+  "experiment": {
+    "experiment_name": "472965422975721472",
+    "version": "v1",
+    "note": ""
+  },
+  "workflow": {
+    "query": {
+      "query_id": "query_5fc689b9062c",
+      "image_frames": [
+        "uploaded_images\\3c396687-4bf9-40eb-bb21-d1d3aaf91566.jpg"
+      ],
+      "video_frame": "[base64 image data omitted]",
+      "camera_info": {},
+      "timestamp": "2026-07-29T17:57:23.053540",
+      "work_area_info": {},
+      "work_type": "TEMPORARY_ELECTRICITY",
+      "additional_info": {
+        "frame_id": "3c396687-4bf9-40eb-bb21-d1d3aaf91566.jpg"
+      }
+    },
+    "work_type": "TEMPORARY_ELECTRICITY",
+    "trigger_hits": [],
+    "hypotheses": [],
+    "planner": {
+      "pending_tasks": [],
+      "executed_task_traces_from_evidence": []
+    },
+    "rulepack_check_results": [],
+    "evidence": [],
+    "critic_report_path": null,
+    "error": "未找到rulepack"
+  },
+  "final_report": {
+    "final_result": "DOUBTFUL",
+    "priority_level": "LOW",
+    "priority_basis": "未执行检查",
+    "result_statistics": {},
+    "comprehensive_suggestion": "系统未返回有效检查结果。",
+    "rule_adjudications": []
+  },
+  "artifacts": {
+    "markdown_report_path": ""
+  }
+}

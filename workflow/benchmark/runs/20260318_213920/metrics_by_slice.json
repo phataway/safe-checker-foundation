@@ -1,0 +1,35 @@
+{
+  "clean_baseline_macro_f1": 0.8,
+  "slices": {
+    "clean": {
+      "macro_f1": 0.8,
+      "delta_macro_f1": 0.0,
+      "uncertain_reasonableness": {
+        "ur_shortage": null,
+        "ur_sufficient": 0.6666666666666666,
+        "overall": 0.6666666666666666
+      },
+      "support": 3
+    },
+    "daytime": {
+      "macro_f1": 0.8,
+      "delta_macro_f1": 0.0,
+      "uncertain_reasonableness": {
+        "ur_shortage": null,
+        "ur_sufficient": 0.6666666666666666,
+        "overall": 0.6666666666666666
+      },
+      "support": 3
+    },
+    "outdoor": {
+      "macro_f1": 0.8,
+      "delta_macro_f1": 0.0,
+      "uncertain_reasonableness": {
+        "ur_shortage": null,
+        "ur_sufficient": 0.6666666666666666,
+        "overall": 0.6666666666666666
+      },
+      "support": 3
+    }
+  }
+}

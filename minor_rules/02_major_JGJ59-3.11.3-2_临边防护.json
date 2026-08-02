@@ -1,0 +1,60 @@
+{
+  "major_rule_id": "JGJ59-3.11.3-2",
+  "major_rule_name": "临边防护",
+  "source": "JGJ 59-2011 第3.11.3(2)条",
+  "total_count": 4,
+  "minor_rules": [
+    {
+      "minor_rule_id": "JGJ311-6.5.1-03",
+      "content": "孔口周边必须设置护栏，护壁高度不应小于0.8m",
+      "source": "JGJ 311-2013 第6.5.1(3)条",
+      "judge_boundary": {
+        "compliant": "孔口周边已设置护栏，护壁高度≥0.8m",
+        "non_compliant": "孔口周边未设置护栏，或护壁高度不足0.8m",
+        "doubtful": "无法确认护栏高度是否满足要求"
+      },
+      "keywords": ["孔口护栏", "护壁高度", "0.8m"],
+      "triggers": ["基坑-触发器2"],
+      "disposal_suggestion": "孔口周边设置高度不小于0.8m的护栏"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.2.1-01",
+      "content": "基坑工程应按设计要求进行地面硬化，并在周边设置防水围挡和防护栏杆",
+      "source": "JGJ 311-2013 第11.2.1条",
+      "judge_boundary": {
+        "compliant": "基坑周边已按设计要求设置地面硬化、防水围挡和防护栏杆",
+        "non_compliant": "基坑周边未设置地面硬化、防水围挡或防护栏杆",
+        "doubtful": "无法确认地面硬化、防水围挡或防护栏杆是否满足要求"
+      },
+      "keywords": ["地面硬化", "防水围挡", "防护栏杆"],
+      "triggers": ["基坑-触发器2"],
+      "disposal_suggestion": "按设计要求完成地面硬化，设置防水围挡和高度不低于1.2m的防护栏杆"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.2.5-01",
+      "content": "基坑临边、临空位置及周边危险部位，应设置明显的安全警示标识，并应安装可靠围挡和防护",
+      "source": "JGJ 311-2013 第11.2.5条",
+      "judge_boundary": {
+        "compliant": "基坑临边已设置安全警示标识和可靠围挡防护",
+        "non_compliant": "基坑临边未设置安全警示标识或围挡防护",
+        "doubtful": "警示标识或围挡防护不完善"
+      },
+      "keywords": ["安全警示标识", "临边围挡"],
+      "triggers": ["基坑-触发器2"],
+      "disposal_suggestion": "基坑临边设置安全警示标识和可靠围挡防护"
+    },
+    {
+      "minor_rule_id": "JGJ311-11.2.6-01",
+      "content": "基坑内应设置作业人员上下坡道或爬梯，数量不应少于2个",
+      "source": "JGJ 311-2013 第11.2.6条",
+      "judge_boundary": {
+        "compliant": "基坑内设置了不少于2个上下坡道或爬梯",
+        "non_compliant": "基坑内上下通道少于2个，或通道不满足安全要求",
+        "doubtful": "无法确认通道数量或安全性"
+      },
+      "keywords": ["上下通道", "坡道", "爬梯", "2个"],
+      "triggers": ["基坑-触发器7"],
+      "disposal_suggestion": "基坑内设置不少于2个上下坡道或爬梯"
+    }
+  ]
+}

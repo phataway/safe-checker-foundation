@@ -1,0 +1,860 @@
+[
+  {
+    "rulepack_id": "MCC-HW-STD-CJ-001@T21",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "1.0.1",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "高处作业应先识别作业类型和危险边界，按照临边、洞口、操作平台、悬空、攀登等类别选择对应防护措施。",
+    "judge_dimension": "是否能从画面确认高处作业类别，并据此进入对应的专项防护判断。",
+    "judge_boundary": {
+      "compliant": "画面可明确判断作业类型，且对应的主要防护对象可见或已有明确防护措施。",
+      "non_compliant": "画面可明确属于高处作业，但无法看到与该类别匹配的基本防护对象或防护措施。",
+      "doubtful": "仅能看到疑似离地作业，缺少作业高度、边界或设施细节，不能可靠归类。"
+    },
+    "keywords": [
+      "高处作业",
+      "临边",
+      "洞口",
+      "操作平台",
+      "悬空作业",
+      "攀登作业"
+    ],
+    "similar_words": [
+      "高空作业",
+      "登高作业",
+      "离地作业",
+      "高处施工"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器21",
+        "trigger_name": "高处作业场景",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "补拍作业全景、作业面边界和人员站位；先完成作业类型识别，再调用对应专项规则复核。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-LB-001@T29",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "1.1.1",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "楼层边、屋面边、阳台边、坑槽沟边、楼梯边及各类作业面临边，应设置可靠防护栏杆、水平防护或等效隔离措施。",
+    "judge_dimension": "临边位置是否设置连续、可靠、能阻止人员坠落的实体防护。",
+    "judge_boundary": {
+      "compliant": "临边有连续栏杆、围挡、水平防护或等效硬质隔离，缺口和端部风险可控。",
+      "non_compliant": "临边敞开、栏杆缺失或明显不连续，人员可直接暴露在坠落边缘。",
+      "doubtful": "临边区域被遮挡或距离过远，无法确认栏杆连续性、高度或端部封闭情况。"
+    },
+    "keywords": [
+      "临边",
+      "防护栏杆",
+      "水平防护",
+      "围挡",
+      "楼层边",
+      "屋面边",
+      "阳台边"
+    ],
+    "similar_words": [
+      "护栏",
+      "栏杆",
+      "边缘防护",
+      "临空边",
+      "硬质隔离"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器29",
+        "trigger_name": "临边洞口防护",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "立即补齐临边防护栏杆或硬质围挡；无法即时完成时停止临边作业并设置警戒隔离。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-LB-002@T34-T33-T29",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "1.1.2",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "楼层边、斜屋面边、金属屋面边、阳台边、坑槽沟边等无固定栏杆作业场景，应通过预埋锚环、膨胀螺栓、夹具、立柱或拉结件设置安全绳及可靠挂点。",
+    "judge_dimension": "临边作业的生命线、安全绳、锚固点和安全带挂设是否构成可靠防坠系统。",
+    "judge_boundary": {
+      "compliant": "可见安全绳连续布设，锚固点可靠，人员安全带挂设到生命线或固定挂点。",
+      "non_compliant": "临边作业人员未挂设安全带，或安全绳缺失、锚固点松散、挂点明显不可靠。",
+      "doubtful": "能看到安全带或绳索，但挂点、锚固方式或连接路径不清晰，需补拍确认。"
+    },
+    "keywords": [
+      "安全绳",
+      "生命线",
+      "锚环",
+      "膨胀螺栓",
+      "花篮螺栓",
+      "自锁器",
+      "挂点"
+    ],
+    "similar_words": [
+      "水平生命线",
+      "竖向生命线",
+      "钢丝绳",
+      "防坠绳",
+      "安全带系挂点"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器34",
+        "trigger_name": "生命线/防坠系统",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器33",
+        "trigger_name": "安全带挂设",
+        "visibility_tag": "行为",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器29",
+        "trigger_name": "临边洞口防护",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "按作业面设置独立生命线和可靠锚固点，复核绳夹、花篮螺栓、夹具和挂设路径后再作业。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-LB-003@T29-T30",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "1.1.3",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "垂直运输设备停层平台与建筑物之间的临边空隙，宜采用停层翻板装置，并对平台临边实施硬质全封闭防护。",
+    "judge_dimension": "停层平台、卸料平台或垂直运输通道临边是否存在空隙坠落风险。",
+    "judge_boundary": {
+      "compliant": "平台通道与建筑物之间有翻板、盖板或硬质封闭，人员通行路径连续可靠。",
+      "non_compliant": "平台与建筑物之间存在明显空隙，未见翻板、盖板或硬质封闭防护。",
+      "doubtful": "仅能看到平台局部，空隙、翻板或封闭措施被遮挡，无法判断。"
+    },
+    "keywords": [
+      "停层平台",
+      "垂直运输",
+      "翻板装置",
+      "卸料平台",
+      "通道临边",
+      "全封闭"
+    ],
+    "similar_words": [
+      "施工升降机平台",
+      "物料提升机平台",
+      "平台空隙",
+      "硬质封闭"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器29",
+        "trigger_name": "临边洞口防护",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器30",
+        "trigger_name": "上下通道/爬梯",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "补装停层翻板或硬质封闭，消除平台与结构之间空隙；封闭前限制人员通过。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-DK-001@T29",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "2.1.1",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "预留洞口应按短边尺寸选择盖板、防护栏杆或安全平网；小洞口盖板应固定，较大洞口应设置栏杆并封闭洞口。",
+    "judge_dimension": "预留洞口是否根据洞口尺寸设置固定盖板、栏杆或安全平网封闭。",
+    "judge_boundary": {
+      "compliant": "洞口盖板固定可靠，或洞口周边有栏杆且洞内采用安全平网等封闭措施。",
+      "non_compliant": "洞口敞开，盖板未固定、缺失，或大洞口无栏杆和洞内封闭措施。",
+      "doubtful": "洞口尺寸、盖板固定状态或洞内封闭措施不可见，不能可靠判断。"
+    },
+    "keywords": [
+      "预留洞口",
+      "洞口盖板",
+      "安全平网",
+      "洞口栏杆",
+      "洞口封闭"
+    ],
+    "similar_words": [
+      "楼板洞",
+      "孔洞",
+      "洞口防护",
+      "盖板固定",
+      "水平洞口"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器29",
+        "trigger_name": "临边洞口防护",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "按洞口尺寸补设固定盖板、栏杆和安全平网；洞口未封闭前设置警戒并禁止靠近。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-DK-002@T29",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "2.1.2",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "电梯井口临空侧应设置固定工具式防护栏或防护门，底部设置挡脚板，并控制底端离地间隙。",
+    "judge_dimension": "电梯井口是否通过固定防护门、栏杆和挡脚板形成封闭防护。",
+    "judge_boundary": {
+      "compliant": "井口防护门或栏杆固定可靠，封闭连续，底部有挡脚板或等效挡物措施。",
+      "non_compliant": "井口防护门缺失、打开未管控、栏杆不连续，或底部明显无挡脚防护。",
+      "doubtful": "只能看到井口局部，防护门固定、封闭高度或挡脚板状态不清楚。"
+    },
+    "keywords": [
+      "电梯井口",
+      "防护门",
+      "工具式防护栏",
+      "挡脚板",
+      "井口封闭"
+    ],
+    "similar_words": [
+      "电梯洞口",
+      "井道口",
+      "井口防护",
+      "防护栏门",
+      "踢脚板"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器29",
+        "trigger_name": "临边洞口防护",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "关闭并固定井口防护门，补齐挡脚板和封闭措施；井口未封闭前严禁临边作业。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-PT-001@T27-T22",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "3.1.1",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "落地式、悬挑式、移动式操作平台应进行设计计算并编制专项方案；平台尺寸、高宽比、悬挑长度和限载应受控。",
+    "judge_dimension": "操作平台结构、稳定性、限载和专项方案线索是否满足平台类高处作业要求。",
+    "judge_boundary": {
+      "compliant": "平台结构完整稳定，防护齐全，可见限载或方案管理线索，未见超限或失稳迹象。",
+      "non_compliant": "平台结构明显不稳、支撑缺失、超高超宽、悬挑过长，或无可见限载和方案管理线索。",
+      "doubtful": "仅能看到平台局部，无法确认支撑体系、尺寸比例、限载或方案资料。"
+    },
+    "keywords": [
+      "操作平台",
+      "落地式平台",
+      "悬挑平台",
+      "移动平台",
+      "专项方案",
+      "限载",
+      "高宽比"
+    ],
+    "similar_words": [
+      "作业平台",
+      "施工平台",
+      "移动脚手架",
+      "悬挑式操作平台",
+      "平台稳定性"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器27",
+        "trigger_name": "脚手架/平台结构",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器22",
+        "trigger_name": "作业许可与交底台账",
+        "visibility_tag": "台账",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "核验平台专项方案、设计计算和限载标识；发现失稳或超限迹象时立即停止平台作业。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-PT-002@T30-T23",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "3.1.2",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "高空作业车应配置超高限位等安全装置，操作人员经厂家培训考核合格后上岗；登高通道应稳定、连续、便于安全进出。",
+    "judge_dimension": "高空作业车、登高通道或爬梯是否具备安全限位、稳定通行和人员培训条件。",
+    "judge_boundary": {
+      "compliant": "高空作业车或通道稳定可靠，进出路径清晰，限位装置或培训记录有证据支撑。",
+      "non_compliant": "作业车支腿、通道或爬梯明显不稳，进出路径中断，或操作人员培训合格证据缺失。",
+      "doubtful": "设备关键部位或台账不可见，无法判断限位、稳定性或培训状态。"
+    },
+    "keywords": [
+      "高空作业车",
+      "超高限位",
+      "上下通道",
+      "爬梯",
+      "厂家培训",
+      "通行路径"
+    ],
+    "similar_words": [
+      "登高车",
+      "升降车",
+      "作业车",
+      "安全限位",
+      "人员培训"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器30",
+        "trigger_name": "上下通道/爬梯",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器23",
+        "trigger_name": "资质培训记录",
+        "visibility_tag": "台账",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "检查作业车限位、支腿和通道稳定性；补齐厂家培训考核资料后安排人员操作。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-CX-001@T34-T36",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "4.1.1",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "构件安装等悬空作业应编制专项方案，预设竖向或水平安全绳，必要时挂设安全网，并对作业过程进行监控和巡查。",
+    "judge_dimension": "构件安装悬空作业是否同时具备生命线、防坠安全网和过程管控措施。",
+    "judge_boundary": {
+      "compliant": "可见竖向或水平安全绳，构件下方或周边有安全网/防坠措施，作业组织受控。",
+      "non_compliant": "人员在构件上悬空作业但未见生命线、安全网或其他防坠措施。",
+      "doubtful": "构件作业区域可见，但生命线走向、安全网挂设或监控巡查证据不足。"
+    },
+    "keywords": [
+      "构件安装",
+      "悬空作业",
+      "竖向安全绳",
+      "水平安全绳",
+      "安全网",
+      "防坠措施"
+    ],
+    "similar_words": [
+      "钢结构安装",
+      "梁上作业",
+      "柱上作业",
+      "防坠网",
+      "生命线"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器34",
+        "trigger_name": "生命线/防坠系统",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器36",
+        "trigger_name": "坠物风险控制",
+        "visibility_tag": "行为",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "作业前预设生命线和安全网，确认挂点、网钩间距及过程监护；防坠系统未完成不得上构件作业。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-CX-002@T34-T33",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "4.1.2",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "管道安装、电气安装等无可靠操作平台的高处作业，应预设安全绳或等效防坠系统，人员安全带应可靠挂设。",
+    "judge_dimension": "无操作平台条件下的安装作业是否提供独立防坠系统和有效挂设。",
+    "judge_boundary": {
+      "compliant": "无平台作业位置已设置安全绳或固定挂点，人员安全带连接路径清晰可靠。",
+      "non_compliant": "人员在无平台或平台不足条件下作业，未见安全绳、挂点或安全带有效连接。",
+      "doubtful": "能看到安装作业和安全带局部，但无法确认是否无平台、挂点是否可靠。"
+    },
+    "keywords": [
+      "管道安装",
+      "电气安装",
+      "无操作平台",
+      "安全绳",
+      "固定挂点",
+      "安全带挂设"
+    ],
+    "similar_words": [
+      "机电安装",
+      "管线安装",
+      "设备安装",
+      "临空安装",
+      "防坠系统"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器34",
+        "trigger_name": "生命线/防坠系统",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器33",
+        "trigger_name": "安全带挂设",
+        "visibility_tag": "行为",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "为无平台安装点增设独立安全绳或固定挂点，复核安全带连接后再继续作业。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-CX-003@T34-T33",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "4.1.3",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "外墙作业、涂装作业和竖向井道作业应独立设置安全绳；外墙和设备面宜布置两条竖向安全绳，人员通过自锁器系挂，井道内可设置防坠器或生命绳。",
+    "judge_dimension": "竖向作业面是否设置独立生命绳、自锁器或防坠器，并与人员安全带有效连接。",
+    "judge_boundary": {
+      "compliant": "竖向安全绳、自锁器或防坠器清晰可见，人员连接到独立防坠系统。",
+      "non_compliant": "外墙、涂装或井道竖向作业未见独立生命绳、自锁器、防坠器或可靠挂设。",
+      "doubtful": "竖向作业场景可见，但绳索数量、独立性或自锁器连接状态不清晰。"
+    },
+    "keywords": [
+      "外墙作业",
+      "涂装作业",
+      "竖向井道",
+      "自锁器",
+      "防坠器",
+      "生命绳"
+    ],
+    "similar_words": [
+      "外立面作业",
+      "刷漆作业",
+      "井道作业",
+      "速差器",
+      "竖向生命线"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器34",
+        "trigger_name": "生命线/防坠系统",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器33",
+        "trigger_name": "安全带挂设",
+        "visibility_tag": "行为",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "独立设置竖向生命绳，配置自锁器或防坠器；未确认独立防坠系统前停止竖向面作业。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-JSJ-001@T27-T28-T34",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "4.1.4",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "脚手架搭拆应编制专项方案并设置安全绳；脚手板应铺设可靠，水平安全绳固定点间距和连接方式应满足防坠要求。",
+    "judge_dimension": "脚手架结构、脚手板和水平安全绳是否共同满足搭拆及平台作业防坠要求。",
+    "judge_boundary": {
+      "compliant": "架体稳定，脚手板铺设连续可靠，搭拆或临边位置设置水平安全绳。",
+      "non_compliant": "架体失稳、脚手板缺失/探头/缝隙明显，或搭拆作业未见安全绳。",
+      "doubtful": "架体、脚手板或生命线仅局部可见，无法确认连续性和固定点可靠性。"
+    },
+    "keywords": [
+      "脚手架",
+      "脚手板",
+      "探头板",
+      "缺板",
+      "水平安全绳",
+      "搭拆作业"
+    ],
+    "similar_words": [
+      "架体",
+      "操作层",
+      "板面",
+      "架子搭拆",
+      "钢管脚手架"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器27",
+        "trigger_name": "脚手架/平台结构",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器28",
+        "trigger_name": "脚手板状态",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器34",
+        "trigger_name": "生命线/防坠系统",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "按专项方案复核架体和脚手板，补齐水平安全绳；脚手板缺失或探头时立即停止该作业面使用。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-TZ-001@T31-T40",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "5.1.1",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "便携式梯子不应用于2m以上高处作业，禁止使用自制木梯；使用梯子时应避免多人同梯、攀爬异常等不安全行为。",
+    "judge_dimension": "便携式梯子是否被用于禁止场景，以及使用行为是否稳定可控。",
+    "judge_boundary": {
+      "compliant": "梯子用于低风险短时通行或辅助作业，结构正规，人员攀登姿态稳定。",
+      "non_compliant": "2m以上作业仍使用便携式梯子，使用自制木梯，或存在多人同梯、跨越、站顶等禁止行为。",
+      "doubtful": "梯子高度、材质或人员站位不清楚，无法确认是否属于禁止使用情形。"
+    },
+    "keywords": [
+      "便携式梯子",
+      "自制木梯",
+      "多人同梯",
+      "站顶",
+      "梯子角度",
+      "禁止行为"
+    ],
+    "similar_words": [
+      "移动梯",
+      "人字梯",
+      "直梯",
+      "木梯",
+      "梯子作业"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器31",
+        "trigger_name": "梯子使用行为",
+        "visibility_tag": "行为",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器40",
+        "trigger_name": "禁止行为",
+        "visibility_tag": "行为",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "停止使用不合格或超范围梯具，改用操作平台、脚手架或合规固定爬梯；纠正多人同梯等行为。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-TZ-002@T30-T34",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "5.1.2",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "固定式直梯高度超过3m时应设置护笼，攀登高度超过8m时应设置梯间平台，并配置防坠器等防坠措施。",
+    "judge_dimension": "固定直梯的护笼、梯间平台和防坠系统是否随攀登高度配置到位。",
+    "judge_boundary": {
+      "compliant": "固定梯结构完整，按高度设置护笼、梯间平台和防坠器，通行路径清晰。",
+      "non_compliant": "高直梯无护笼、无梯间平台，或攀登高度较大但未见防坠器/生命线。",
+      "doubtful": "直梯高度、护笼连续性、平台或防坠器细节不可见，无法判断。"
+    },
+    "keywords": [
+      "固定式直梯",
+      "护笼",
+      "梯间平台",
+      "防坠器",
+      "攀登高度",
+      "爬梯"
+    ],
+    "similar_words": [
+      "固定爬梯",
+      "钢直梯",
+      "笼梯",
+      "休息平台",
+      "速差防坠器"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器30",
+        "trigger_name": "上下通道/爬梯",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器34",
+        "trigger_name": "生命线/防坠系统",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "按直梯高度补设护笼、梯间平台和防坠器；高直梯防坠措施未确认前禁止攀登。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-AQD-001@T32-T38",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "6.1.1",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "高处作业人员应按作业类别正确佩戴安全带、安全帽、防滑鞋等个体防护用品，个体防护状态应能支撑防坠和防滑要求。",
+    "judge_dimension": "人员是否佩戴必要个体防护用品，尤其是安全带本体是否正确穿戴。",
+    "judge_boundary": {
+      "compliant": "人员安全带穿戴完整，安全帽、防滑鞋等PPE状态可见且无明显缺失。",
+      "non_compliant": "人员未佩戴安全带或安全带穿戴明显错误，或关键PPE缺失并影响高处作业安全。",
+      "doubtful": "人员身体或PPE被遮挡，无法确认安全带穿戴完整性或关键PPE状态。"
+    },
+    "keywords": [
+      "安全带佩戴",
+      "安全帽",
+      "防滑鞋",
+      "PPE",
+      "个体防护",
+      "穿戴状态"
+    ],
+    "similar_words": [
+      "个人防护",
+      "劳保用品",
+      "全身式安全带",
+      "安全鞋",
+      "防护用品"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器32",
+        "trigger_name": "安全带佩戴",
+        "visibility_tag": "行为",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器38",
+        "trigger_name": "PPE佩戴",
+        "visibility_tag": "行为",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "纠正安全带和PPE穿戴，补齐安全帽、防滑鞋等用品；穿戴不合格人员不得进入高处作业面。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-AQD-002@T33-T34",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "6.1.2",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "高处作业安全带应挂设在可靠锚固点、生命线或防坠器上，连接路径应清晰有效，避免低挂高用、挂设在不可靠构件或未闭锁连接。",
+    "judge_dimension": "安全带挂点、挂设方向、连接器闭锁和生命线连接是否有效可靠。",
+    "judge_boundary": {
+      "compliant": "安全带挂设到可靠挂点或生命线，连接器闭锁，挂设方向和受力路径合理。",
+      "non_compliant": "安全带未挂设、低挂高用、挂在临时薄弱构件上，或连接器未闭锁/连接路径中断。",
+      "doubtful": "可见安全带或挂钩，但挂点、闭锁状态、受力路径无法从画面确认。"
+    },
+    "keywords": [
+      "安全带挂设",
+      "高挂低用",
+      "挂点",
+      "连接器",
+      "闭锁",
+      "生命线"
+    ],
+    "similar_words": [
+      "系挂",
+      "挂钩",
+      "锚固点",
+      "安全扣",
+      "防坠挂点"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器33",
+        "trigger_name": "安全带挂设",
+        "visibility_tag": "行为",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器34",
+        "trigger_name": "生命线/防坠系统",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "重新选择可靠挂点或生命线，确认连接器闭锁和受力路径；挂设不明时要求补拍并现场复核。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-ZW-001@T36",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "6.1.3",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "构件安装等高处作业应结合安全网、工具系挂、材料固定和规范传递方式控制坠人坠物风险。",
+    "judge_dimension": "工具、材料、构件边角料和安全网是否控制坠物风险。",
+    "judge_boundary": {
+      "compliant": "工具或材料有系挂、固定或收纳措施，安全网或下方隔离能降低坠物后果。",
+      "non_compliant": "工具材料散放在临边或高处，未见固定、系挂、挡脚或下方隔离，存在坠物风险。",
+      "doubtful": "高处作业面可见但工具材料细节、固定状态或下方隔离不可见。"
+    },
+    "keywords": [
+      "坠物",
+      "工具系挂",
+      "材料固定",
+      "安全网",
+      "挡脚板",
+      "传递物料"
+    ],
+    "similar_words": [
+      "落物",
+      "物体打击",
+      "工具防坠",
+      "材料防坠",
+      "防护网"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器36",
+        "trigger_name": "坠物风险控制",
+        "visibility_tag": "行为",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "清理临边散放物，工具材料实施系挂或固定，必要时设置安全网、挡脚板和下方警戒区。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-HJ-001@T25-T26-T35-T37",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "7.1.1",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "恶劣天气、临水、夜间低照度、积水油污冰雪和杂物等环境条件会放大高处坠落风险，应通过停工、照明、防滑、清洁和救生措施控制。",
+    "judge_dimension": "天气、临水、照明和作业面清洁防滑条件是否支持安全高处作业。",
+    "judge_boundary": {
+      "compliant": "作业环境光照充足，作业面干净防滑，临水或天气风险已有隔离、照明、救生或停工控制。",
+      "non_compliant": "大风雨雪、临水无防护、照明不足、作业面积水油污冰雪或杂物明显，仍继续作业。",
+      "doubtful": "环境风险线索存在但强度、范围或控制措施不清晰，需要结合现场补充信息。"
+    },
+    "keywords": [
+      "恶劣天气",
+      "临水",
+      "夜间照明",
+      "低照度",
+      "防滑",
+      "积水",
+      "杂物"
+    ],
+    "similar_words": [
+      "大风",
+      "雨雪",
+      "水边作业",
+      "照明不足",
+      "油污",
+      "冰雪",
+      "清洁状态"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器25",
+        "trigger_name": "恶劣天气作业迹象",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器26",
+        "trigger_name": "临水高处作业",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器35",
+        "trigger_name": "低照度/夜间照明条件",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器37",
+        "trigger_name": "防滑与清洁状态",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "恶劣天气或照明、防滑条件不满足时暂停高处作业；临水作业补充隔离、防坠和救生措施。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-GL-001@T22",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "8.1.1",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "操作平台、构件安装、挂篮、工具式脚手架、脚手架搭拆等高处作业应编制专项方案，并在作业前完成作业许可和技术交底。",
+    "judge_dimension": "作业许可、专项方案、设计计算和技术交底台账是否能支撑当前高处作业。",
+    "judge_boundary": {
+      "compliant": "可见作业票、专项方案、设计计算或交底记录，且关键字段部分清晰可读。",
+      "non_compliant": "当前高处作业需要方案或交底，但无任何作业票、方案、设计计算或交底证据。",
+      "doubtful": "存在台账载体但日期、人员、签字、作业内容等关键字段不可读或不匹配。"
+    },
+    "keywords": [
+      "作业许可",
+      "专项方案",
+      "技术交底",
+      "设计计算",
+      "作业票",
+      "方案台账"
+    ],
+    "similar_words": [
+      "施工方案",
+      "安全交底",
+      "审批表",
+      "作业证",
+      "交底记录"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器22",
+        "trigger_name": "作业许可与交底台账",
+        "visibility_tag": "台账",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "补齐作业许可、专项方案、设计计算和技术交底；台账字段不可读时要求重新拍照或现场核验。"
+  },
+  {
+    "rulepack_id": "MCC-HW-STD-GL-002@T23-T39-T24",
+    "spec_code": "MCC-HW-STD",
+    "spec_clause": "8.1.2",
+    "spec_name": "中国中冶高处作业安全防护标准化手册",
+    "clause_text": "构件安装、挂篮、固定直梯等高处作业应落实巡查、巡检、旁站、视频监控或执法记录；作业人员应具备培训考核和体检适岗证明。",
+    "judge_dimension": "人员资格培训、健康适岗和现场监护记录是否与当前高处作业匹配。",
+    "judge_boundary": {
+      "compliant": "可见培训、资格、体检适岗、旁站巡查或视频记录证据，且与作业人员或作业内容有关。",
+      "non_compliant": "需监护或持证适岗的作业场景中，无培训资格、体检适岗或监护巡查证据。",
+      "doubtful": "存在记录或监护人员线索，但人员、日期、结论或对应作业内容不清晰。"
+    },
+    "keywords": [
+      "资质培训",
+      "体检适岗",
+      "旁站",
+      "巡查",
+      "视频监控",
+      "执法记录仪",
+      "监护"
+    ],
+    "similar_words": [
+      "培训记录",
+      "资格证",
+      "健康证明",
+      "现场监护",
+      "巡检",
+      "旁站记录"
+    ],
+    "triggers": [
+      {
+        "trigger_id": "触发器23",
+        "trigger_name": "资质培训记录",
+        "visibility_tag": "台账",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器39",
+        "trigger_name": "健康适岗记录",
+        "visibility_tag": "台账",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      },
+      {
+        "trigger_id": "触发器24",
+        "trigger_name": "现场组织监护",
+        "visibility_tag": "外观",
+        "pull_all_clauses_note": "命中该触发器后，应结合本条规则的关键词和判断维度筛选适用条款。"
+      }
+    ],
+    "disposal_suggestion": "补齐人员培训、体检适岗和现场监护记录；高风险作业安排旁站巡查或视频记录。"
+  }
+]
